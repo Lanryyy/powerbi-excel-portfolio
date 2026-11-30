@@ -21,6 +21,8 @@ Portfólio público de freelancer (GitHub `Lanryyy`, ainda **sem push**) com pro
 
 ## 2. Situação
 
+> Em 30/11/2026 o histórico Git foi consolidado num único commit antes da publicação. Os códigos de commit citados nesta tabela referem-se ao histórico anterior e não existem mais neste repositório.
+
 | Etapa | Situação |
 |---|---|
 | 0–1 Kit, protótipos P1/P2 | Prontas e aprovadas |

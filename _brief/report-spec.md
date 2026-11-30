@@ -253,6 +253,8 @@ Arquivos em `_brief/prototipo/` (gerados por `gerar_prototipos.py` e `gerar_capa
 
 ## 13. Andamento da implementação (30/11/2026)
 
+> Em 30/11/2026 o histórico Git foi consolidado num único commit antes da publicação. Os códigos de commit citados nesta tabela referem-se ao histórico anterior e não existem mais neste repositório.
+
 | Etapa | Situação |
 |---|---|
 | 0 Kit e varredor | Pronta |
