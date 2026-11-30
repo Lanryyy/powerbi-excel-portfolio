@@ -1,0 +1,713 @@
+table Medidas
+	lineageTag: ee0fd8b2-5b01-5233-8463-5f52a9c6fdbf
+
+	/// Colaboradores ativos ao final da última competência no filtro ativo
+	measure 'Quadro Ativo' =
+			VAR UltComp = MAX(dCompetencia[Competência])
+			RETURN
+			CALCULATE(SUM(fQuadroMensal[Ativo Fim]), dCompetencia[Competência] = UltComp)
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: a9956c3a-7daa-5a2a-99f2-2535cc608fa4
+
+	/// Soma de colaboradores ativos ao final de cada competência (uso em gráficos mensais)
+	measure 'Quadro Fim Mês' = SUM(fQuadroMensal[Ativo Fim])
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 95ba73b5-42b5-547d-adc5-bc5def83a1c4
+
+	/// Colaboradores ativos no início da primeira competência no filtro ativo
+	measure 'Quadro Início' =
+			VAR PrimComp = MIN(dCompetencia[Competência])
+			RETURN
+			CALCULATE(SUM(fQuadroMensal[Ativo Início]), dCompetencia[Competência] = PrimComp)
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 9ed6a087-25cd-56fa-8aaf-fcbf1652c94f
+
+	/// Quantidade de admissões registradas no período
+	measure Admissões = CALCULATE(COUNTROWS(fMovimentos), fMovimentos[Tipo Movimento] = "Admissão") + 0
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 266cbf0f-cf08-52cc-a8ca-a2aa556e072a
+
+	/// Total de desligamentos (voluntários e involuntários) no período
+	measure Desligamentos = CALCULATE(COUNTROWS(fMovimentos), fMovimentos[Tipo Movimento] IN {"Desligamento voluntário", "Desligamento involuntário"}) + 0
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 2b1ff30f-600d-5512-bd20-84b01f5defc7
+
+	/// Desligamentos por iniciativa do colaborador
+	measure 'Desligamentos Voluntários' = CALCULATE(COUNTROWS(fMovimentos), fMovimentos[Tipo Movimento] = "Desligamento voluntário") + 0
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 897e1144-9a97-5a0d-9b5f-f54b44aa1e15
+
+	/// Desligamentos por iniciativa da empresa
+	measure 'Desligamentos Involuntários' = CALCULATE(COUNTROWS(fMovimentos), fMovimentos[Tipo Movimento] = "Desligamento involuntário") + 0
+		formatString: #,0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: fba9dba4-53e3-5a85-a95c-08904594d87c
+
+	/// Taxa mensal ((admissões + desligamentos) ÷ 2) ÷ quadro no início do mês
+	measure 'Turnover Mensal %' =
+			AVERAGEX(
+			VALUES(dCompetencia[Competência]),
+			VAR QI = CALCULATE(SUM(fQuadroMensal[Ativo Início]))
+			VAR Adm = [Admissões]
+			VAR Desl = [Desligamentos]
+			RETURN DIVIDE((Adm + Desl) / 2, QI)
+			)
+		formatString: 0.00%
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 53fb26d7-b21c-566b-8838-2b8b3b8b67a5
+
+	/// Turnover acumulado dos últimos 12 meses até a competência selecionada
+	measure 'Turnover 12M %' =
+			VAR Ult = MAX(dCompetencia[Competência])
+			VAR UltAno = VALUE(LEFT(Ult, 4))
+			VAR UltMes = VALUE(RIGHT(Ult, 2))
+			VAR UltIdx = UltAno * 12 + UltMes
+			VAR Comps12 =
+			FILTER(
+			ALL(dCompetencia),
+			(dCompetencia[Ano] * 12 + dCompetencia[Mês Número]) > (UltIdx - 12)
+			&& (dCompetencia[Ano] * 12 + dCompetencia[Mês Número]) <= UltIdx
+			)
+			RETURN
+			SUMX(Comps12, [Turnover Mensal %])
+		formatString: 0.0%
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 24cf158b-63b4-5809-b321-5ac1257a8f39
+
+	/// Tempo médio de empresa (em meses) na última competência do filtro
+	measure 'Tempo Médio de Casa' =
+			VAR UltComp = MAX(dCompetencia[Competência])
+			RETURN
+			CALCULATE(AVERAGE(fQuadroMensal[Tempo Casa (meses)]), dCompetencia[Competência] = UltComp, fQuadroMensal[Ativo Fim] = 1)
+		formatString: 0.0
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: b1711215-b028-5a6a-8aed-679206229fd6
+
+	/// Participação feminina (%) no quadro ativo por faixa etária
+	measure 'Quadro Pirâmide Fem %' =
+			VAR BaseTot = CALCULATE([Quadro Ativo], ALLSELECTED(dColaboradores[Faixa Etária]), ALLSELECTED(dColaboradores[Sexo]))
+			VAR Fem = CALCULATE([Quadro Ativo], dColaboradores[Sexo] = "F")
+			RETURN -DIVIDE(Fem, BaseTot)
+		formatString: 0.0%
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 3878c012-da9f-5262-9767-1b8170d9bef5
+
+	/// Participação masculina (%) no quadro ativo por faixa etária
+	measure 'Quadro Pirâmide Masc %' =
+			VAR BaseTot = CALCULATE([Quadro Ativo], ALLSELECTED(dColaboradores[Faixa Etária]), ALLSELECTED(dColaboradores[Sexo]))
+			VAR Masc = CALCULATE([Quadro Ativo], dColaboradores[Sexo] = "M")
+			RETURN DIVIDE(Masc, BaseTot)
+		formatString: 0.0%
+		displayFolder: 1 Quadro e Turnover
+		lineageTag: 69e589ad-cc4f-557a-9f89-5aea7566986b
+
+	/// Total de horas previstas na jornada (dias úteis do quadro ativo)
+	measure 'Horas Previstas' = SUM(fJornadaMensal[Horas Previstas])
+		formatString: #,0.0
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: 98e580c3-b614-5a92-a4fc-7fcfd4d69e45
+
+	/// Total de horas efetivamente trabalhadas no período
+	measure 'Horas Trabalhadas' = SUM(fJornadaMensal[Horas Trabalhadas])
+		formatString: #,0.0
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: 0a3699d3-3120-5f97-8b57-3f7a85f94946
+
+	/// Total de horas ausentes (atestados, faltas e licenças)
+	measure 'Horas Ausentes' = SUM(fJornadaMensal[Horas Ausentes])
+		formatString: #,0.0
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: 98789607-0391-5d94-8d27-9bdfc9d009c2
+
+	/// Percentual de horas ausentes sobre as horas previstas
+	measure 'Absenteísmo %' = DIVIDE([Horas Ausentes], [Horas Previstas])
+		formatString: 0.00%
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: 5b5d27be-8036-5bbc-92a9-ae842d5deaa9
+
+	/// Total de horas extras (50% e 100%) realizadas
+	measure 'Horas Extras' = SUM(fJornadaMensal[Horas Extras])
+		formatString: #,0.0
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: f42dbe00-250d-5621-a57d-398a183e8c07
+
+	/// Percentual de horas extras sobre as horas trabalhadas
+	measure 'HE %' = DIVIDE([Horas Extras], [Horas Trabalhadas])
+		formatString: 0.00%
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: d3945e13-c61e-5e8c-8011-89824620120e
+
+	/// Soma de horas registradas nos eventos detalhados de ausência
+	measure 'Horas Ausência Eventos' = SUM(fAusencias[Horas])
+		formatString: #,0.0
+		displayFolder: 2 Jornada e Absenteísmo
+		lineageTag: 9da3f658-c20d-5446-b1a8-a5b5d2c4bbc0
+
+	/// Custo total com horas extras (HE 50% + HE 100%)
+	measure 'Custo HE' = SUM(fFolha[HE 50]) + SUM(fFolha[HE 100])
+		formatString: "R$"\ #,0.00
+		displayFolder: 3 Folha e Custos
+		lineageTag: daacf500-1489-5da6-84df-c31d12a783b4
+
+	/// Custo total da folha (salários, adicionais, encargos e provisões)
+	measure 'Custo de Folha' = SUM(fFolha[Custo Total])
+		formatString: "R$"\ #,0.00
+		displayFolder: 3 Folha e Custos
+		lineageTag: 715102c1-0b18-58fa-9d5b-6c56618c0e76
+
+	/// Soma de INSS patronal e FGTS no período
+	measure Encargos = SUM(fFolha[INSS Patronal]) + SUM(fFolha[FGTS])
+		formatString: "R$"\ #,0.00
+		displayFolder: 3 Folha e Custos
+		lineageTag: 84e42cc3-b779-5716-9243-9095a9c539e0
+
+	/// Soma das provisões de férias e 13º salário
+	measure Provisões = SUM(fFolha[Provisão Férias]) + SUM(fFolha[Provisão 13º])
+		formatString: "R$"\ #,0.00
+		displayFolder: 3 Folha e Custos
+		lineageTag: 9104bd4c-7631-5626-8cb8-116bec106457
+
+	/// Custo médio mensal da folha por colaborador ativo
+	measure 'Custo por Colaborador' = DIVIDE([Custo de Folha], SUM(fQuadroMensal[Ativo Fim]))
+		formatString: "R$"\ #,0.00
+		displayFolder: 3 Folha e Custos
+		lineageTag: fccc7de4-928c-56d5-87a3-ec8a1d99c553
+
+	/// Quantidade de períodos aquisitivos vencidos em 31/12/2025 sem gozo
+	measure 'Férias Vencidas' = CALCULATE(COUNTROWS(fFerias), fFerias[Situação] = "Vencida") + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: 347b9808-d4bd-5e3c-b0aa-2558ee3e9a07
+
+	/// Quantidade de férias com limite de concessão nos próximos 60 dias
+	measure 'Férias a Vencer' = CALCULATE(COUNTROWS(fFerias), fFerias[Situação] = "A vencer 60d") + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: 6ba7a4f5-373b-5b84-8810-a72aa64194f7
+
+	/// Quantidade de colaboradores com férias regulares
+	measure 'Férias Em Dia' = CALCULATE(COUNTROWS(fFerias), fFerias[Situação] = "Em dia") + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: dc5c5a37-1bf9-567f-85a5-f21f120c9681
+
+	/// Quantidade de exames ocupacionais com validade expirada
+	measure 'Exames Vencidos' = CALCULATE(COUNTROWS(fExames), fExames[Situação] = "Vencido") + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: 451e32c7-7047-5212-b5ef-4d47219af25a
+
+	/// Quantidade de exames ocupacionais vencendo em até 90 dias
+	measure 'Exames a Vencer' = CALCULATE(COUNTROWS(fExames), fExames[Situação] = "A vencer 90d") + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: a9701835-7f49-58c6-879c-b3d5c56310f8
+
+	/// Quantidade de colaboradores com exame ocupacional regular
+	measure 'Exames Em Dia' = CALCULATE(COUNTROWS(fExames), fExames[Situação] = "Em dia") + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: 70f15184-652e-574f-8bae-ea3568524c59
+
+	/// Exames ocupacionais vencendo em março/2026 (coorte de mar/2025)
+	measure 'Exames Mar/2026' = CALCULATE(COUNTROWS(fExames), YEAR(fExames[Data Validade]) = 2026, MONTH(fExames[Data Validade]) = 3) + 0
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: eb162a76-3d17-503f-9833-146df5e2e818
+
+	/// Indicador para tabela de pendências (1 = férias/exame vencido ou a vencer)
+	measure 'Pendências Críticas' =
+			VAR FV = CALCULATE(COUNTROWS(fFerias), fFerias[Situação] IN {"Vencida", "A vencer 60d"})
+			VAR EX = CALCULATE(COUNTROWS(fExames), fExames[Situação] IN {"Vencido", "A vencer 90d"})
+			RETURN IF(FV + EX > 0, FV + EX, BLANK())
+		formatString: #,0
+		displayFolder: 4 Conformidade
+		lineageTag: 2e896cd4-bce9-57e7-b322-a7dc8e860e56
+
+	/// Descrição da pendência crítica do colaborador
+	measure 'Tipo Pendência' =
+			VAR F_V = CALCULATE(COUNTROWS(fFerias), fFerias[Situação] = "Vencida")
+			VAR F_AV = CALCULATE(COUNTROWS(fFerias), fFerias[Situação] = "A vencer 60d")
+			VAR E_V = CALCULATE(COUNTROWS(fExames), fExames[Situação] = "Vencido")
+			VAR E_AV = CALCULATE(COUNTROWS(fExames), fExames[Situação] = "A vencer 90d")
+			RETURN
+			SWITCH(
+			TRUE(),
+			F_V > 0, "Férias vencidas",
+			E_V > 0, "Exame vencido",
+			E_AV > 0, "Exame a vencer",
+			F_AV > 0, "Férias 60d",
+			BLANK()
+			)
+		displayFolder: 4 Conformidade
+		lineageTag: c985e313-188a-5768-9938-b8cef1cd0ad0
+
+	/// Data limite ou validade da pendência crítica do colaborador
+	measure 'Prazo Limite Pendência' =
+			VAR F_V = CALCULATE(MIN(fFerias[Limite Concessão]), fFerias[Situação] IN {"Vencida", "A vencer 60d"})
+			VAR E_V = CALCULATE(MIN(fExames[Data Validade]), fExames[Situação] IN {"Vencido", "A vencer 90d"})
+			RETURN COALESCE(F_V, E_V)
+		formatString: dd/mm/yyyy
+		displayFolder: 4 Conformidade
+		lineageTag: a2435b2b-54de-53d0-ada1-9a0252469d48
+
+	/// Quantidade total de solicitações de ponto
+	measure Solicitações = COUNTROWS(fSolicitacoes) + 0
+		formatString: #,0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 7d38c9ee-6c33-575a-86cd-24e6059412ae
+
+	/// Solicitações atualmente paradas aguardando aprovação do gestor
+	measure 'Pendentes Gestor' = CALCULATE(COUNTROWS(fSolicitacoes), fSolicitacoes[Situação] = "Pendente gestor") + 0
+		formatString: #,0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 4e670815-8626-51c0-b23f-50f81065048b
+
+	/// Solicitações atualmente paradas aguardando aprovação do RH
+	measure 'Pendentes RH' = CALCULATE(COUNTROWS(fSolicitacoes), fSolicitacoes[Situação] = "Pendente RH") + 0
+		formatString: #,0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 88a3d46e-67c4-5f76-a012-4421d31c32db
+
+	/// Solicitações aprovadas no fluxo
+	measure Aprovadas = CALCULATE(COUNTROWS(fSolicitacoes), fSolicitacoes[Situação] = "Aprovada") + 0
+		formatString: #,0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: c4e12d2e-b9c1-5e3d-aa8d-72ffe850b2cd
+
+	/// Solicitações reprovadas no fluxo
+	measure Reprovadas = CALCULATE(COUNTROWS(fSolicitacoes), fSolicitacoes[Situação] = "Reprovada") + 0
+		formatString: #,0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: f6ab90e5-387d-5864-9fc7-9358ffc5f9e0
+
+	/// Percentual de solicitações concluídas/tratadas dentro do SLA (≤ 2 d gestor e ≤ 2 d RH)
+	measure '% no Prazo' = DIVIDE(CALCULATE(COUNTROWS(fSolicitacoes), fSolicitacoes[No Prazo] = "sim"), [Solicitações])
+		formatString: 0.0%
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 6fe67c6b-b64d-59b6-b7a5-c8eb8c628fc4
+
+	/// Quantidade de solicitações com estouro de SLA
+	measure 'Solicitações Fora SLA' = CALCULATE(COUNTROWS(fSolicitacoes), fSolicitacoes[No Prazo] = "não") + 0
+		formatString: #,0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 243389bd-49eb-5e72-9f46-1b7aea48a547
+
+	/// Média de dias úteis na etapa do gestor
+	measure 'Tempo Médio Gestor' = AVERAGE(fSolicitacoes[Dias Úteis Gestor])
+		formatString: 0.0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: c3b2be7f-ab95-5918-a1a2-b54964667854
+
+	/// Média de dias úteis na etapa do RH
+	measure 'Tempo Médio RH' = AVERAGE(fSolicitacoes[Dias Úteis RH])
+		formatString: 0.0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 819fdc8f-251e-5729-b931-8f65f9dc3d6f
+
+	/// Soma dos tempos médios (gestor + RH) em dias úteis
+	measure 'Tempo Médio por Etapa' = [Tempo Médio Gestor] + [Tempo Médio RH]
+		formatString: 0.0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: 76d8a9b7-7eff-57ab-955b-43d0e7ac3cbe
+
+	/// Flag para filtrar apenas solicitações em aberto na tabela de fila atual
+	measure 'Fila Aberta Flag' = IF(SELECTEDVALUE(fSolicitacoes[Situação]) IN {"Pendente gestor", "Pendente RH"}, 1, BLANK())
+		formatString: 0
+		displayFolder: 5 Solicitações e SLA
+		lineageTag: df41677d-e186-56d2-a569-0c5dc92e48f8
+
+	/// Título dinâmico da página Visão de pessoas
+	measure 'Título Pessoas' =
+			VAR AnoSel = SELECTEDVALUE(dCompetencia[Ano])
+			VAR AnoTxt = IF(ISBLANK(AnoSel), "2024–2025", FORMAT(AnoSel, "0"))
+			VAR Q = [Quadro Ativo]
+			VAR T = [Turnover Mensal %]
+			VAR F = [Custo de Folha]
+			RETURN
+			AnoTxt & " — " & FORMAT(Q, "#,0") & " ativos, turnover " & FORMAT(T, "0.0%") & "/mês e folha de R$ " & FORMAT(DIVIDE(F, 1000000), "#,0.0") & " mi"
+		displayFolder: 6 Textos
+		lineageTag: 8da8fac4-d57d-5259-87fd-b8c20ecd9111
+
+	/// Título dinâmico da página Jornada e conformidade
+	measure 'Título Jornada' = "Jornada e conformidade — HE " & FORMAT([HE %], "0.0%") & ", " & FORMAT([Férias Vencidas], "#,0") & " férias e " & FORMAT([Exames Vencidos], "#,0") & " exames vencidos"
+		displayFolder: 6 Textos
+		lineageTag: f4cda3bd-d7c5-582a-a33d-9700d8592a2b
+
+	/// Título dinâmico da página Solicitações e SLA
+	measure 'Título Solicitações' = "Solicitações e SLA — " & FORMAT([% no Prazo], "0.0%") & " no prazo · " & FORMAT([Pendentes Gestor] + [Pendentes RH], "#,0") & " pendentes em aberto"
+		displayFolder: 6 Textos
+		lineageTag: 514887ca-25ea-5b03-8857-1e3c082997b4
+
+	/// Texto de competência e nota sintética do rodapé
+	measure 'Data Atualização' = "Competência até 12/2025 · Empresa fictícia, dados sintéticos"
+		displayFolder: 6 Textos
+		lineageTag: e6aa843a-a95e-586f-9636-0ebca8b37c31
+
+	/// Card HTML de KPI do Quadro Ativo
+	measure 'Card Quadro' =
+			VAR ValStr = IF(ISBLANK([Quadro Ativo]), "", FORMAT([Quadro Ativo], "#,0"))
+			VAR ChipCls = "kpi-chip kpi-bom"
+			VAR ChipTxt = FORMAT([Admissões], "#,0") & " adm"
+			VAR ChipLab = "vs " & FORMAT([Desligamentos], "#,0") & " desl"
+			VAR CtxTxt = FORMAT(DISTINCTCOUNT(dCentroCusto[ID Centro Custo]), "#,0") & " centros · " & FORMAT(DISTINCTCOUNT(dFilial[ID Filial]), "#,0") & " filiais"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ tempo médio de casa: " & FORMAT([Tempo Médio de Casa], "0.0") & " m</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Quadro Fim Mês], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>QUADRO ATIVO</span></div><span class='kpi-origem'>Quadro</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>QUADRO ATIVO</span></div><span class='kpi-origem'>Quadro</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 5eca3912-df25-5670-89c5-89bdb07c67e9
+
+	/// Card HTML de KPI do Turnover Médio Mensal
+	measure 'Card Turnover' =
+			VAR ValStr = IF(ISBLANK([Turnover Mensal %]), "", FORMAT([Turnover Mensal %], "0.0%"))
+			VAR ChipCls = IF([Turnover Mensal %] <= 0.025, "kpi-chip kpi-bom", "kpi-chip kpi-warn")
+			VAR ChipTxt = "12M: " & FORMAT([Turnover 12M %], "0.0%")
+			VAR ChipLab = "acumulado"
+			VAR CtxTxt = FORMAT([Desligamentos Voluntários], "#,0") & " vol. · " & FORMAT([Desligamentos Involuntários], "#,0") & " invol."
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-good'>■ Campinas: 5,8% (24) → 2,1% (25)</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Turnover Mensal %], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>TURNOVER MENSAL</span></div><span class='kpi-origem'>Movim.</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>TURNOVER MENSAL</span></div><span class='kpi-origem'>Movim.</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 5e054dcf-6e51-54ad-8ae7-09b7b068b1b3
+
+	/// Card HTML de KPI do Absenteísmo %
+	measure 'Card Absenteísmo' =
+			VAR ValStr = IF(ISBLANK([Absenteísmo %]), "", FORMAT([Absenteísmo %], "0.0%"))
+			VAR ChipCls = IF([Absenteísmo %] <= 0.03, "kpi-chip kpi-bom", "kpi-chip kpi-warn")
+			VAR ChipTxt = FORMAT([Horas Ausentes], "#,0") & " h"
+			VAR ChipLab = "ausentes"
+			VAR CtxTxt = FORMAT([Horas Previstas], "#,0") & " h previstas"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-warn'>! pico jun–ago no Sul (5,5%)</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Absenteísmo %], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>ABSENTEÍSMO</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>ABSENTEÍSMO</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 7b84d62b-2e7f-5363-b5d8-cd375454acb0
+
+	/// Card HTML de KPI do Custo de Horas Extras
+	measure 'Card Custo HE' =
+			VAR ValStr = VAR C = [Custo HE] RETURN IF(ISBLANK(C), "", IF(C >= 1000000, "R$ " & FORMAT(DIVIDE(C, 1000000), "#,0.00") & " mi", "R$ " & FORMAT(DIVIDE(C, 1000), "#,0") & " mil"))
+			VAR ChipCls = IF([HE %] > 0.035, "kpi-chip kpi-ruim", "kpi-chip kpi-warn")
+			VAR ChipTxt = FORMAT([HE %], "0.0%") & " h"
+			VAR ChipLab = "s/ trabalhadas"
+			VAR CtxTxt = FORMAT([Horas Extras], "#,0") & " horas extras no filtro"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neg'>! dez/25 em Recife: 2,06× a média</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Custo HE], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>CUSTO DE HE / HE %</span></div><span class='kpi-origem'>Folha</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>CUSTO DE HE / HE %</span></div><span class='kpi-origem'>Folha</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 6851bf53-ea15-51ff-9354-532639e1c8d2
+
+	/// Card HTML de KPI do Custo de Folha
+	measure 'Card Folha' =
+			VAR ValStr = VAR F = [Custo de Folha] RETURN IF(ISBLANK(F), "", IF(F >= 1000000, "R$ " & FORMAT(DIVIDE(F, 1000000), "#,0.00") & " mi", "R$ " & FORMAT(DIVIDE(F, 1000), "#,0") & " mil"))
+			VAR ChipCls = "kpi-chip kpi-neutro"
+			VAR ChipTxt = "R$ " & FORMAT([Custo por Colaborador], "#,0")
+			VAR ChipLab = "por colaborador"
+			VAR CtxTxt = "encargos R$ " & FORMAT(DIVIDE([Encargos], 1000000), "#,0.0") & " mi"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ provisões de férias e 13º inclusas</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Custo de Folha], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>CUSTO DE FOLHA</span></div><span class='kpi-origem'>Folha</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>CUSTO DE FOLHA</span></div><span class='kpi-origem'>Folha</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 2c01e70a-0776-55fa-b912-c8d92fffb0cc
+
+	/// Card HTML de KPI de Horas Extras % (Pág. 2)
+	measure 'Card HE Pct' =
+			VAR ValStr = IF(ISBLANK([HE %]), "", FORMAT([HE %], "0.0%"))
+			VAR ChipCls = IF([HE %] > 0.035, "kpi-chip kpi-ruim", "kpi-chip kpi-warn")
+			VAR ChipTxt = FORMAT([Horas Extras], "#,0") & " h"
+			VAR ChipLab = "extras"
+			VAR CtxTxt = "custo HE: R$ " & FORMAT(DIVIDE([Custo HE], 1000), "#,0") & " mil"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neg'>! pico dez em Recife (~2,06× média)</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([HE %], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>HORAS EXTRAS %</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>HORAS EXTRAS %</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 3993aecb-bc13-5c1f-bf93-eb8cba327483
+
+	/// Card HTML de KPI de Absenteísmo % (Pág. 2)
+	measure 'Card Absenteísmo P2' =
+			VAR ValStr = IF(ISBLANK([Absenteísmo %]), "", FORMAT([Absenteísmo %], "0.0%"))
+			VAR ChipCls = IF([Absenteísmo %] <= 0.03, "kpi-chip kpi-bom", "kpi-chip kpi-warn")
+			VAR ChipTxt = FORMAT([Horas Ausentes], "#,0") & " h"
+			VAR ChipLab = "ausentes"
+			VAR CtxTxt = FORMAT([Horas Ausência Eventos], "#,0") & " h em eventos"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-warn'>! atestados de inverno no Sul</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Absenteísmo %], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>ABSENTEÍSMO</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>ABSENTEÍSMO</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 1628d2d9-1400-58d3-999c-d99fb7b90e03
+
+	/// Card HTML de KPI de Férias Vencidas (Pág. 2)
+	measure 'Card Férias Vencidas' =
+			VAR ValStr = FORMAT([Férias Vencidas], "#,0") & " pend."
+			VAR ChipCls = "kpi-chip kpi-ruim"
+			VAR ChipTxt = FORMAT([Férias a Vencer], "#,0") & " a vencer"
+			VAR ChipLab = "em 60 dias"
+			VAR CtxTxt = FORMAT([Férias Em Dia], "#,0") & " colaboradores em dia"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neg'>! maioria em Manutenção Industrial</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Quadro Fim Mês], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>FÉRIAS VENCIDAS</span></div><span class='kpi-origem'>DP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>FÉRIAS VENCIDAS</span></div><span class='kpi-origem'>DP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 8a2eeb77-93db-54c6-b5af-14e0212d85e7
+
+	/// Card HTML de KPI de Exames Ocupacionais (Pág. 2)
+	measure 'Card Exames' =
+			VAR ValStr = FORMAT([Exames Vencidos], "#,0") & " venc."
+			VAR ChipCls = "kpi-chip kpi-warn"
+			VAR ChipTxt = FORMAT([Exames a Vencer], "#,0") & " a vencer"
+			VAR ChipLab = "em 90 dias"
+			VAR CtxTxt = FORMAT([Exames Mar/2026], "#,0") & " vencem em mar/2026"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-warn'>! bloco de admissões mar/2025</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Quadro Fim Mês], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>EXAMES OCUPACIONAIS</span></div><span class='kpi-origem'>SESMT</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>EXAMES OCUPACIONAIS</span></div><span class='kpi-origem'>SESMT</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: f1bed652-6ce3-50a1-a6a7-e552299196cb
+
+	/// Card HTML de KPI Total de Solicitações (Pág. 3)
+	measure 'Card Solicitações' =
+			VAR ValStr = FORMAT([Solicitações], "#,0")
+			VAR ChipCls = "kpi-chip kpi-neutro"
+			VAR ChipTxt = FORMAT([Pendentes Gestor] + [Pendentes RH], "#,0") & " abertas"
+			VAR ChipLab = "agora"
+			VAR CtxTxt = FORMAT([Aprovadas], "#,0") & " aprov. · " & FORMAT([Reprovadas], "#,0") & " reprov."
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ marcações e abonos 2024–2025</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Solicitações], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>SOLICITAÇÕES</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>SOLICITAÇÕES</span></div><span class='kpi-origem'>Ponto</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: b0fb17fc-717d-5723-bcb7-74e2c4020668
+
+	/// Card HTML de KPI Pendentes do Gestor (Pág. 3)
+	measure 'Card Pendente Gestor' =
+			VAR ValStr = FORMAT([Pendentes Gestor], "#,0")
+			VAR ChipCls = "kpi-chip kpi-ruim"
+			VAR ChipTxt = FORMAT(DIVIDE([Pendentes Gestor], [Pendentes Gestor] + [Pendentes RH]), "0%")
+			VAR ChipLab = "da fila aberta"
+			VAR CtxTxt = "tempo médio gestor: " & FORMAT([Tempo Médio Gestor], "0.0") & " d"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neg'>! ~71% dos atrasos nesta etapa</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Pendentes Gestor], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>PENDENTE GESTOR</span></div><span class='kpi-origem'>Fila</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>PENDENTE GESTOR</span></div><span class='kpi-origem'>Fila</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 19e72701-df1e-53db-bd68-698b329c507b
+
+	/// Card HTML de KPI Pendentes do RH (Pág. 3)
+	measure 'Card Pendente RH' =
+			VAR ValStr = FORMAT([Pendentes RH], "#,0")
+			VAR ChipCls = "kpi-chip kpi-bom"
+			VAR ChipTxt = FORMAT(DIVIDE([Pendentes RH], [Pendentes Gestor] + [Pendentes RH]), "0%")
+			VAR ChipLab = "da fila aberta"
+			VAR CtxTxt = "tempo médio RH: " & FORMAT([Tempo Médio RH], "0.0") & " d"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-good'>■ etapa dentro do SLA (≤ 2 d)</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Pendentes RH], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>PENDENTE RH</span></div><span class='kpi-origem'>Fila</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>PENDENTE RH</span></div><span class='kpi-origem'>Fila</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: 61679e0d-55af-5a9d-ae7f-e4fc80996c28
+
+	/// Card HTML de KPI % no Prazo (Pág. 3)
+	measure 'Card SLA' =
+			VAR ValStr = IF(ISBLANK([% no Prazo]), "", FORMAT([% no Prazo], "0.0%"))
+			VAR ChipCls = IF([% no Prazo] >= 0.85, "kpi-chip kpi-bom", "kpi-chip kpi-warn")
+			VAR ChipTxt = FORMAT([Solicitações Fora SLA], "#,0") & " fora"
+			VAR ChipLab = "do SLA"
+			VAR CtxTxt = "SLA: 2 d úteis gestor + 2 d RH"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-warn'>! abonos atrasam 2× mais</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([% no Prazo], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>% NO PRAZO (SLA)</span></div><span class='kpi-origem'>SLA</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>% NO PRAZO (SLA)</span></div><span class='kpi-origem'>SLA</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: cc380d65-ca86-5b5e-a289-bd37d1b02fa4
+
+	/// Card HTML de KPI Taxa de Aprovação (Pág. 3)
+	measure 'Card Aprovadas' =
+			VAR ValStr = VAR Fin = [Aprovadas] + [Reprovadas] RETURN IF(Fin = 0, "", FORMAT(DIVIDE([Aprovadas], Fin), "0.0%"))
+			VAR ChipCls = "kpi-chip kpi-bom"
+			VAR ChipTxt = FORMAT([Aprovadas], "#,0") & " ok"
+			VAR ChipLab = "aprovadas"
+			VAR CtxTxt = FORMAT([Reprovadas], "#,0") & " reprovadas no filtro"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ líder reprov.: sem comprovante</div>"
+			VAR Comps = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabM = ADDCOLUMNS(Comps, "Val", VAR MM = [M] RETURN CALCULATE([Aprovadas], ALL(dCompetencia[Mês], dCompetencia[Mês Número], dCompetencia[Ano-Mês], dCompetencia[Competência]), dCompetencia[Mês Número] = MM))
+			VAR Mx = MAX(1, MAXX(TabM, [Val]))
+			VAR MiniHtml = CONCATENATEX(TabM, VAR V = [Val] VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / Mx, 0))) RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>", "", [M], ASC)
+			RETURN
+			IF(
+			ISBLANK(ValStr) || ValStr = "",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>TAXA DE APROVAÇÃO</span></div><span class='kpi-origem'>SLA</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+			"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>TAXA DE APROVAÇÃO</span></div><span class='kpi-origem'>SLA</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValStr & "</div><div class='kpi-linha-chip'><span class='" & ChipCls & "'>" & ChipTxt & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & CtxTxt & "</div>" & AlertaHtml & "</div>"
+			)
+		displayFolder: 7 HTML
+		lineageTag: d3681227-5f03-5c2f-b276-5fb9a8ed8221
+
+	/// Barra lateral 272×1080 com Página 1 ativa
+	measure 'Barra Lateral HTML Pág1' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+			"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>H</div><div class='side-logo-text'><span class='side-logo-nome'>Horizonte</span><span class='side-logo-sub'>Facilities · fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item side-item-ativo' style='top:114px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão de pessoas</span></div><div class='side-item' style='top:160px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Jornada e conformidade</span></div><div class='side-item' style='top:206px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Solicitações e SLA</span></div><div class='side-sec-filtros' style='top:270px;'>FILTROS</div><div class='side-label-filtro' style='top:296px;'>ANO</div><div class='side-label-filtro' style='top:366px;'>COMPETÊNCIA</div><div class='side-label-filtro' style='top:436px;'>EMPRESA</div><div class='side-label-filtro' style='top:506px;'>FILIAL</div><div class='side-label-filtro' style='top:576px;'>CENTRO DE CUSTO</div><div class='side-btn-limpar' style='top:656px;'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Horizonte Facilities · fictícia</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 7 HTML
+		lineageTag: b60ecc8c-dc20-5270-8d9a-a37aa8e82b83
+
+	/// Barra lateral 272×1080 com Página 2 ativa
+	measure 'Barra Lateral HTML Pág2' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+			"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>H</div><div class='side-logo-text'><span class='side-logo-nome'>Horizonte</span><span class='side-logo-sub'>Facilities · fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item' style='top:114px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão de pessoas</span></div><div class='side-item side-item-ativo' style='top:160px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Jornada e conformidade</span></div><div class='side-item' style='top:206px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Solicitações e SLA</span></div><div class='side-sec-filtros' style='top:270px;'>FILTROS</div><div class='side-label-filtro' style='top:296px;'>ANO</div><div class='side-label-filtro' style='top:366px;'>COMPETÊNCIA</div><div class='side-label-filtro' style='top:436px;'>EMPRESA</div><div class='side-label-filtro' style='top:506px;'>FILIAL</div><div class='side-label-filtro' style='top:576px;'>CENTRO DE CUSTO</div><div class='side-btn-limpar' style='top:656px;'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Horizonte Facilities · fictícia</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 7 HTML
+		lineageTag: 7b2e91cd-b151-5059-8c08-78010dff1b42
+
+	/// Barra lateral 272×1080 com Página 3 ativa
+	measure 'Barra Lateral HTML Pág3' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+			"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>H</div><div class='side-logo-text'><span class='side-logo-nome'>Horizonte</span><span class='side-logo-sub'>Facilities · fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item' style='top:114px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão de pessoas</span></div><div class='side-item' style='top:160px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Jornada e conformidade</span></div><div class='side-item side-item-ativo' style='top:206px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Solicitações e SLA</span></div><div class='side-sec-filtros' style='top:270px;'>FILTROS</div><div class='side-label-filtro' style='top:296px;'>ANO</div><div class='side-label-filtro' style='top:366px;'>COMPETÊNCIA</div><div class='side-label-filtro' style='top:436px;'>EMPRESA</div><div class='side-label-filtro' style='top:506px;'>FILIAL</div><div class='side-label-filtro' style='top:576px;'>CENTRO DE CUSTO</div><div class='side-btn-limpar' style='top:656px;'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Horizonte Facilities · fictícia</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 7 HTML
+		lineageTag: bf636ce1-37b5-5cbe-b725-b8916191b741
+
+	/// Trilho estreito retrátil 64×1080
+	measure 'Trilho HTML' =
+			VAR F_Ano = IF(ISFILTERED(dCompetencia[Ano]), 1, 0)
+			VAR F_Comp = IF(ISFILTERED(dCompetencia[Ano-Mês]) || ISFILTERED(dCompetencia[Competência]), 1, 0)
+			VAR F_Emp = IF(ISFILTERED(dEmpresa[Empresa]), 1, 0)
+			VAR F_Fil = IF(ISFILTERED(dFilial[Filial]), 1, 0)
+			VAR F_CC = IF(ISFILTERED(dCentroCusto[Centro de Custo]), 1, 0)
+			VAR QtdFiltros = F_Ano + F_Comp + F_Emp + F_Fil + F_CC
+			VAR BadgeHtml = IF(QtdFiltros > 0, "<span class='trilho-badge'>" & QtdFiltros & "</span>", "")
+			RETURN
+			"<div class='trilho-container'><div class='trilho-btn-expandir'><div class='side-btn-icon'><div class='side-btn-div-dir'></div><span class='side-btn-arrow-dir'>›</span></div></div><div class='trilho-item trilho-item-ativo' style='top:114px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:160px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:206px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:266px;'><div class='trilho-icon-funil'><span class='funil-l1'></span><span class='funil-l2'></span><span class='funil-l3'></span></div>" & BadgeHtml & "</div><div class='trilho-item trilho-btn-limpar' style='top:318px;'><span class='trilho-icon-limpar'>⟲</span></div></div>"
+		displayFolder: 7 HTML
+		lineageTag: a196c28c-b44e-587c-b41f-764737da5663
+
+	/// Cabeçalho superior fino 1856×60 para estado recolhido
+	measure 'Cabeçalho HTML' =
+			VAR AnoSel = SELECTEDVALUE(dCompetencia[Ano])
+			VAR AnoTxt = IF(NOT ISBLANK(AnoSel), "Ano: " & AnoSel, "Ano: todos")
+			VAR AnoCls = IF(NOT ISBLANK(AnoSel), "header-chip header-chip-ativo", "header-chip")
+			VAR CompSel = SELECTEDVALUE(dCompetencia[Ano-Mês])
+			VAR CompTxt = IF(NOT ISBLANK(CompSel), "Comp.: " & CompSel, "Comp.: todas")
+			VAR CompCls = IF(NOT ISBLANK(CompSel), "header-chip header-chip-ativo", "header-chip")
+			VAR EmpSel = SELECTEDVALUE(dEmpresa[Empresa])
+			VAR EmpTxt = IF(NOT ISBLANK(EmpSel), "Empresa: " & EmpSel, "Empresa: todas")
+			VAR EmpCls = IF(NOT ISBLANK(EmpSel), "header-chip header-chip-ativo", "header-chip")
+			VAR FilSel = SELECTEDVALUE(dFilial[Filial])
+			VAR FilTxt = IF(NOT ISBLANK(FilSel), "Filial: " & FilSel, "Filial: todas")
+			VAR FilCls = IF(NOT ISBLANK(FilSel), "header-chip header-chip-ativo", "header-chip")
+			VAR DataTexto = [Data Atualização]
+			RETURN
+			"<div class='header-container'><div class='header-logo'><div class='header-logo-icon'>H</div><div class='header-logo-text'><span class='header-logo-nome'>Horizonte</span><span class='header-logo-sub'>Facilities · fictícia</span></div></div><div class='header-espaco-vazio'></div><div class='header-chips'><span class='" & AnoCls & "'>" & AnoTxt & "</span><span class='" & CompCls & "'>" & CompTxt & "</span><span class='" & EmpCls & "'>" & EmpTxt & "</span><span class='" & FilCls & "'>" & FilTxt & "</span><span class='header-data'>" & DataTexto & "</span></div></div>"
+		displayFolder: 7 HTML
+		lineageTag: 9c81c6f8-e9da-5c15-a48e-5bebc87ec583
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+					Fonte = Table.RemoveColumns(#table(type table [Coluna = text], {}), {"Coluna"})
+				in
+					Fonte
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,1201 @@
+﻿id_titulo;tipo;parceiro;emissao;vencimento;pagamento;valor;status
+1;Pagar;Papéis e Caixas Tecnopol S.A.;2024-01-01;2024-01-23;2024-01-22;91381.21;Pago
+2;Receber;Cosméticos Aurora Sul Ltda;2024-01-02;2024-02-11;2024-02-09;117359.18;Pago
+3;Pagar;Logística Mecânica Precisão Ltda;2024-01-03;2024-01-24;2024-01-23;16561.82;Pago
+4;Pagar;Polímeros Norte Sul Ltda;2024-01-03;2024-02-05;2024-02-05;31958.04;Pago
+5;Pagar;Papéis e Caixas Plastiforte Ltda;2024-01-05;2024-01-31;2024-01-30;26002.61;Pago
+6;Receber;Distribuidora Monte Azul Ltda;2024-01-05;2024-02-06;2024-02-24;94896.76;Pago
+7;Pagar;Papéis e Caixas Eletrovale Ltda;2024-01-05;2024-02-08;2024-02-08;47701.85;Pago
+8;Receber;Alimentos Vale do Sol Ltda;2024-01-05;2024-02-09;2024-02-15;83813.02;Pago
+9;Receber;Atacadista Aurora Sul Ltda;2024-01-05;2024-02-16;2024-02-14;79875.42;Pago
+10;Receber;Bebidas Planalto S.A.;2024-01-05;2024-02-17;2024-02-10;119916.17;Pago
+11;Receber;Bebidas Monte Azul Ltda;2024-01-05;2024-02-23;2024-02-10;114310.43;Pago
+12;Pagar;Manutenção Industrial Mecânica Precisão Ltda;2024-01-06;2024-01-27;2024-01-27;61466.13;Pago
+13;Pagar;Química Industrial Rota Sul S.A.;2024-01-06;2024-02-01;2024-02-01;53825.54;Pago
+14;Receber;Comércio Nova Era S.A.;2024-01-06;2024-02-18;2024-02-05;120717.28;Pago
+15;Pagar;Resinas Eletrovale Ltda;2024-01-07;2024-01-28;2024-01-26;48853.26;Pago
+16;Receber;Laticínios Santa Clara S.A.;2024-01-07;2024-02-10;2024-02-21;124042.09;Pago
+17;Pagar;Polímeros Delta Pack S.A.;2024-01-09;2024-01-27;2024-01-25;45742.56;Pago
+18;Pagar;Manutenção Industrial Rota Sul S.A.;2024-01-09;2024-02-13;2024-02-11;52347.46;Pago
+19;Receber;Laticínios Fronteira Ltda;2024-01-11;2024-02-07;2024-02-22;104246.61;Pago
+20;Receber;Bebidas Horizonte S.A.;2024-01-11;2024-02-13;2024-02-14;126285.71;Pago
+21;Receber;Laticínios Planalto S.A.;2024-01-11;2024-02-13;2024-02-20;109705.19;Pago
+22;Receber;Indústria Vale do Sol Ltda;2024-01-11;2024-02-21;2024-02-17;112615.13;Pago
+23;Receber;Indústria Estrela do Norte S.A.;2024-01-13;2024-02-12;2024-02-08;86216.39;Pago
+24;Receber;Cooperativa Planalto S.A.;2024-01-13;2024-02-23;2024-02-23;121230.38;Pago
+25;Receber;Cooperativa Pioneira Ltda;2024-01-13;2024-02-24;2024-02-20;108744.80;Pago
+26;Pagar;Logística Delta Pack S.A.;2024-01-14;2024-02-01;2024-01-31;36633.96;Pago
+27;Receber;Cooperativa Pioneira Ltda;2024-01-14;2024-02-16;2024-02-23;72263.75;Pago
+28;Receber;Cooperativa Nova Era S.A.;2024-01-15;2024-02-05;2024-02-21;113816.40;Pago
+29;Receber;Distribuidora Atlântico S.A.;2024-01-15;2024-02-10;2024-02-08;75978.32;Pago
+30;Receber;Bebidas Nova Era S.A.;2024-01-15;2024-02-12;2024-02-21;97533.83;Pago
+31;Pagar;Química Industrial Rota Sul S.A.;2024-01-16;2024-02-01;2024-01-30;87276.33;Pago
+32;Pagar;Química Industrial Plastiforte Ltda;2024-01-16;2024-02-11;2024-02-11;40273.95;Pago
+33;Receber;Distribuidora Planalto S.A.;2024-01-17;2024-02-13;2024-02-05;88392.19;Pago
+34;Receber;Cosméticos Fronteira Ltda;2024-01-18;2024-02-09;2024-02-12;117896.93;Pago
+35;Pagar;Logística Mecânica Precisão Ltda;2024-01-19;2024-02-08;2024-02-06;74162.52;Pago
+36;Receber;Indústria Estrela do Norte S.A.;2024-01-19;2024-02-19;2024-02-23;110078.83;Pago
+37;Receber;Distribuidora Horizonte S.A.;2024-01-20;2024-02-18;2024-02-06;99829.27;Pago
+38;Pagar;Energia Comercializadora Eletrovale Ltda;2024-01-21;2024-02-15;2024-02-14;21430.13;Pago
+39;Receber;Atacadista Aurora Sul Ltda;2024-01-21;2024-02-17;2024-02-06;119371.28;Pago
+40;Receber;Alimentos Aurora Sul Ltda;2024-01-22;2024-02-17;2024-02-07;69589.77;Pago
+41;Pagar;Química Industrial Plastiforte Ltda;2024-01-22;2024-02-19;2024-02-18;43112.90;Pago
+42;Receber;Bebidas Nova Era S.A.;2024-01-23;2024-02-24;2024-02-13;94030.86;Pago
+43;Pagar;Papéis e Caixas Plastiforte Ltda;2024-01-24;2024-02-11;2024-02-11;57834.35;Pago
+44;Receber;Laticínios Nova Era S.A.;2024-01-25;2024-02-08;2024-02-24;96527.97;Pago
+45;Receber;Indústria Aurora Sul Ltda;2024-01-25;2024-02-25;2024-02-25;70716.04;Pago
+46;Pagar;Energia Comercializadora Tecnopol S.A.;2024-02-01;2024-02-22;2024-02-20;54809.23;Pago
+47;Pagar;Polímeros Viamar Ltda;2024-02-02;2024-03-07;2024-03-05;63256.72;Pago
+48;Receber;Química Estrela do Norte S.A.;2024-02-02;2024-03-20;2024-03-12;95588.62;Pago
+49;Receber;Indústria Horizonte S.A.;2024-02-02;2024-03-22;2024-03-08;101783.74;Pago
+50;Receber;Atacadista Monte Azul Ltda;2024-02-02;2024-03-25;2024-03-21;99705.19;Pago
+51;Receber;Laticínios Monte Azul Ltda;2024-02-02;2024-03-25;2024-03-24;96047.55;Pago
+52;Pagar;Sistemas Viamar Ltda;2024-02-03;2024-02-29;2024-02-28;35470.89;Pago
+53;Receber;Comércio Planalto S.A.;2024-02-03;2024-03-20;2024-03-17;121245.91;Pago
+54;Receber;Distribuidora Estrela do Norte S.A.;2024-02-03;2024-03-24;2024-03-12;109148.19;Pago
+55;Pagar;Química Industrial Mecânica Precisão Ltda;2024-02-04;2024-02-25;2024-02-24;48110.52;Pago
+56;Pagar;Papéis e Caixas Delta Pack S.A.;2024-02-05;2024-02-27;2024-02-27;81184.36;Pago
+57;Receber;Comércio Estrela do Norte S.A.;2024-02-05;2024-03-13;2024-03-23;99928.29;Pago
+58;Pagar;Energia Comercializadora Viamar Ltda;2024-02-06;2024-03-11;2024-03-11;55054.63;Pago
+59;Receber;Química Estrela do Norte S.A.;2024-02-06;2024-03-22;2024-03-19;128943.25;Pago
+60;Receber;Comércio Planalto S.A.;2024-02-06;2024-03-24;2024-03-16;88132.05;Pago
+61;Receber;Cooperativa Aurora Sul Ltda;2024-02-06;2024-03-24;2024-03-20;123883.62;Pago
+62;Receber;Laticínios Planalto S.A.;2024-02-07;2024-03-05;2024-03-21;114572.34;Pago
+63;Receber;Cosméticos Estrela do Norte S.A.;2024-02-07;2024-03-13;2024-03-22;93561.05;Pago
+64;Receber;Química Aurora Sul Ltda;2024-02-08;2024-03-12;2024-03-20;122507.03;Pago
+65;Receber;Comércio Aurora Sul Ltda;2024-02-08;2024-03-18;2024-03-05;111397.41;Pago
+66;Pagar;Polímeros Delta Pack S.A.;2024-02-09;2024-03-09;2024-03-09;18063.61;Pago
+67;Receber;Bebidas Estrela do Norte S.A.;2024-02-09;2024-03-09;2024-03-11;92585.27;Pago
+68;Pagar;Logística Eletrovale Ltda;2024-02-09;2024-03-10;2024-03-09;65761.44;Pago
+69;Receber;Atacadista Nova Era S.A.;2024-02-10;2024-03-05;2024-03-07;74720.01;Pago
+70;Receber;Distribuidora Vale do Sol Ltda;2024-02-10;2024-03-21;2024-03-14;125004.67;Pago
+71;Receber;Indústria Pioneira Ltda;2024-02-12;2024-03-07;2024-03-07;72013.96;Pago
+72;Pagar;Insumos Mecânica Precisão Ltda;2024-02-12;2024-03-09;2024-03-09;12633.87;Pago
+73;Pagar;Manutenção Industrial Eletrovale Ltda;2024-02-14;2024-03-05;2024-03-03;63477.70;Pago
+74;Receber;Laticínios Fronteira Ltda;2024-02-14;2024-03-19;2024-03-17;111404.26;Pago
+75;Receber;Distribuidora Atlântico S.A.;2024-02-14;2024-03-24;2024-03-12;98578.32;Pago
+76;Receber;Laticínios Estrela do Norte S.A.;2024-02-15;2024-03-06;2024-03-07;82836.13;Pago
+77;Pagar;Química Industrial Eletrovale Ltda;2024-02-16;2024-03-14;2024-03-12;77206.64;Pago
+78;Pagar;Manutenção Industrial Rota Sul S.A.;2024-02-18;2024-03-06;2024-03-06;42010.25;Pago
+79;Receber;Bebidas Vale do Sol Ltda;2024-02-18;2024-03-17;2024-03-10;116004.05;Pago
+80;Receber;Laticínios Planalto S.A.;2024-02-18;2024-03-20;2024-03-22;117342.88;Pago
+81;Pagar;Resinas Mecânica Precisão Ltda;2024-02-21;2024-03-11;2024-03-10;88118.96;Pago
+82;Receber;Cooperativa Pioneira Ltda;2024-02-21;2024-03-16;2024-03-14;72610.06;Pago
+83;Receber;Química Nova Era S.A.;2024-02-21;2024-03-21;2024-03-09;88490.01;Pago
+84;Receber;Laticínios Boa Vista Ltda;2024-02-22;2024-03-12;2024-03-24;102531.69;Pago
+85;Pagar;Resinas Mecânica Precisão Ltda;2024-02-22;2024-03-17;2024-03-17;90691.39;Pago
+86;Receber;Bebidas Boa Vista Ltda;2024-02-23;2024-03-16;2024-03-21;104535.39;Pago
+87;Pagar;Papéis e Caixas Tecnopol S.A.;2024-02-23;2024-03-19;2024-03-19;84684.52;Pago
+88;Receber;Cosméticos Planalto S.A.;2024-02-23;2024-03-19;2024-03-23;84899.06;Pago
+89;Pagar;Manutenção Industrial Eletrovale Ltda;2024-02-25;2024-03-14;2024-03-12;23224.03;Pago
+90;Pagar;Energia Comercializadora Tecnopol S.A.;2024-02-25;2024-03-29;2024-03-29;77928.52;Pago
+91;Receber;Laticínios Estrela do Norte S.A.;2024-03-03;2024-04-25;2024-04-08;100646.67;Pago
+92;Receber;Distribuidora Santa Clara S.A.;2024-03-04;2024-04-14;2024-04-21;85074.00;Pago
+93;Receber;Distribuidora Boa Vista Ltda;2024-03-04;2024-04-24;2024-04-09;129107.26;Pago
+94;Receber;Bebidas Planalto S.A.;2024-03-05;2024-04-16;2024-04-20;121014.29;Pago
+95;Receber;Laticínios Monte Azul Ltda;2024-03-05;2024-04-24;2024-04-18;76746.36;Pago
+96;Pagar;Manutenção Industrial Mecânica Precisão Ltda;2024-03-07;2024-03-29;2024-03-29;51523.42;Pago
+97;Receber;Cooperativa Estrela do Norte S.A.;2024-03-08;2024-04-10;2024-04-18;114641.02;Pago
+98;Receber;Cosméticos Fronteira Ltda;2024-03-08;2024-04-11;2024-04-22;94302.43;Pago
+99;Pagar;Polímeros Norte Sul Ltda;2024-03-09;2024-04-11;2024-04-11;27269.88;Pago
+100;Pagar;Resinas Viamar Ltda;2024-03-09;2024-04-13;2024-04-13;80265.60;Pago
+101;Receber;Distribuidora Pioneira Ltda;2024-03-09;2024-04-23;2024-04-18;84207.93;Pago
+102;Pagar;Manutenção Industrial Mecânica Precisão Ltda;2024-03-10;2024-04-03;2024-04-02;33217.97;Pago
+103;Pagar;Química Industrial Norte Sul Ltda;2024-03-11;2024-04-07;2024-04-07;50652.04;Pago
+104;Receber;Distribuidora Pioneira Ltda;2024-03-11;2024-04-20;2024-04-22;88263.57;Pago
+105;Pagar;Energia Comercializadora Eletrovale Ltda;2024-03-12;2024-04-07;2024-04-07;27481.77;Pago
+106;Receber;Alimentos Santa Clara S.A.;2024-03-12;2024-04-08;2024-04-24;98544.38;Pago
+107;Pagar;Transportadora Viamar Ltda;2024-03-12;2024-04-12;2024-04-12;74014.49;Pago
+108;Receber;Química Fronteira Ltda;2024-03-12;2024-04-13;2024-04-09;89922.38;Pago
+109;Pagar;Resinas Tecnopol S.A.;2024-03-12;2024-04-15;2024-04-13;26549.09;Pago
+110;Receber;Indústria Horizonte S.A.;2024-03-13;2024-04-13;2024-04-13;133240.31;Pago
+111;Receber;Laticínios Nova Era S.A.;2024-03-13;2024-04-18;2024-04-06;123350.15;Pago
+112;Receber;Laticínios Santa Clara S.A.;2024-03-13;2024-04-20;2024-04-13;135717.65;Pago
+113;Receber;Alimentos Aurora Sul Ltda;2024-03-13;2024-04-25;2024-04-07;97191.19;Pago
+114;Pagar;Química Industrial Norte Sul Ltda;2024-03-14;2024-04-10;2024-04-09;65835.29;Pago
+115;Receber;Cooperativa Boa Vista Ltda;2024-03-14;2024-04-10;2024-04-05;116548.12;Pago
+116;Pagar;Insumos Tecnopol S.A.;2024-03-14;2024-04-17;2024-04-17;31183.28;Pago
+117;Receber;Alimentos Fronteira Ltda;2024-03-15;2024-04-09;2024-04-10;117437.67;Pago
+118;Receber;Bebidas Estrela do Norte S.A.;2024-03-15;2024-04-12;2024-04-20;84361.06;Pago
+119;Receber;Laticínios Santa Clara S.A.;2024-03-15;2024-04-17;2024-04-23;129683.66;Pago
+120;Pagar;Manutenção Industrial Tecnopol S.A.;2024-03-16;2024-04-07;2024-04-07;58380.27;Pago
+121;Receber;Cooperativa Horizonte S.A.;2024-03-16;2024-04-11;2024-04-09;87818.56;Pago
+122;Receber;Cosméticos Fronteira Ltda;2024-03-16;2024-04-14;2024-04-11;88765.61;Pago
+123;Pagar;Polímeros Mecânica Precisão Ltda;2024-03-18;2024-04-09;2024-04-08;31005.40;Pago
+124;Receber;Química Vale do Sol Ltda;2024-03-18;2024-04-09;2024-04-24;86421.57;Pago
+125;Receber;Alimentos Vale do Sol Ltda;2024-03-19;2024-04-05;2024-04-19;94797.39;Pago
+126;Pagar;Manutenção Industrial Tecnopol S.A.;2024-03-19;2024-04-19;2024-04-18;87279.14;Pago
+127;Receber;Cosméticos Atlântico S.A.;2024-03-19;2024-04-24;2024-04-11;97943.63;Pago
+128;Receber;Distribuidora Fronteira Ltda;2024-03-20;2024-04-08;2024-04-12;75944.51;Pago
+129;Pagar;Logística Tecnopol S.A.;2024-03-23;2024-04-14;2024-04-12;83951.80;Pago
+130;Receber;Indústria Estrela do Norte S.A.;2024-03-23;2024-04-19;2024-04-25;107686.87;Pago
+131;Receber;Atacadista Pioneira Ltda;2024-03-24;2024-04-06;2024-04-17;104712.03;Pago
+132;Pagar;Manutenção Industrial Mecânica Precisão Ltda;2024-03-24;2024-04-09;2024-04-08;49356.16;Pago
+133;Pagar;Energia Comercializadora Viamar Ltda;2024-03-24;2024-04-23;2024-04-21;86296.44;Pago
+134;Pagar;Resinas Rota Sul S.A.;2024-03-24;2024-04-28;2024-04-26;82494.35;Pago
+135;Receber;Indústria Santa Clara S.A.;2024-03-25;2024-04-08;2024-04-21;85909.73;Pago
+136;Receber;Cooperativa Fronteira Ltda;2024-04-02;2024-05-11;2024-05-22;131163.71;Pago
+137;Pagar;Transportadora Norte Sul Ltda;2024-04-03;2024-04-18;2024-04-16;33217.65;Pago
+138;Pagar;Sistemas Tecnopol S.A.;2024-04-03;2024-04-28;2024-04-26;39978.53;Pago
+139;Receber;Química Santa Clara S.A.;2024-04-03;2024-05-11;2024-05-15;105311.73;Pago
+140;Receber;Atacadista Monte Azul Ltda;2024-04-04;2024-05-16;2024-05-07;105119.96;Pago
+141;Receber;Laticínios Monte Azul Ltda;2024-04-05;2024-05-20;2024-05-11;109440.24;Pago
+142;Pagar;Polímeros Rota Sul S.A.;2024-04-06;2024-04-27;2024-04-27;90910.41;Pago
+143;Pagar;Papéis e Caixas Eletrovale Ltda;2024-04-11;2024-05-06;2024-05-06;69370.61;Pago
+144;Receber;Indústria Atlântico S.A.;2024-04-11;2024-05-15;2024-05-10;108875.84;Pago
+145;Pagar;Sistemas Plastiforte Ltda;2024-04-13;2024-04-29;2024-04-29;58694.11;Pago
+146;Receber;Alimentos Pioneira Ltda;2024-04-13;2024-05-05;2024-05-10;97292.95;Pago
+147;Pagar;Logística Delta Pack S.A.;2024-04-13;2024-05-07;2024-05-05;17300.76;Pago
+148;Receber;Cosméticos Nova Era S.A.;2024-04-13;2024-05-14;2024-05-15;73832.00;Pago
+149;Receber;Cooperativa Santa Clara S.A.;2024-04-13;2024-05-19;2024-05-22;96889.64;Pago
+150;Pagar;Polímeros Tecnopol S.A.;2024-04-14;2024-04-29;2024-04-29;38490.05;Pago
+151;Pagar;Papéis e Caixas Plastiforte Ltda;2024-04-14;2024-05-03;2024-05-01;41545.65;Pago
+152;Receber;Cooperativa Horizonte S.A.;2024-04-14;2024-05-22;2024-05-05;101896.48;Pago
+153;Pagar;Química Industrial Viamar Ltda;2024-04-15;2024-04-30;2024-04-28;15809.94;Pago
+154;Receber;Laticínios Boa Vista Ltda;2024-04-15;2024-05-12;2024-05-11;115237.49;Pago
+155;Receber;Laticínios Horizonte S.A.;2024-04-15;2024-05-17;2024-05-13;128864.88;Pago
+156;Receber;Atacadista Estrela do Norte S.A.;2024-04-16;2024-05-14;2024-05-17;100135.03;Pago
+157;Receber;Distribuidora Aurora Sul Ltda;2024-04-17;2024-05-11;2024-05-12;84264.91;Pago
+158;Pagar;Insumos Plastiforte Ltda;2024-04-17;2024-05-18;2024-05-17;20410.56;Pago
+159;Pagar;Papéis e Caixas Mecânica Precisão Ltda;2024-04-18;2024-05-05;2024-05-04;26812.79;Pago
+160;Receber;Cosméticos Atlântico S.A.;2024-04-18;2024-05-23;2024-05-11;80173.53;Pago
+161;Receber;Indústria Aurora Sul Ltda;2024-04-18;2024-05-25;2024-05-08;89761.05;Pago
+162;Receber;Bebidas Horizonte S.A.;2024-04-19;2024-05-14;2024-05-08;102706.73;Pago
+163;Pagar;Insumos Tecnopol S.A.;2024-04-19;2024-05-16;2024-05-14;82407.93;Pago
+164;Receber;Comércio Pioneira Ltda;2024-04-20;2024-05-07;2024-05-21;114843.00;Pago
+165;Receber;Cooperativa Monte Azul Ltda;2024-04-20;2024-05-10;2024-05-08;125824.85;Pago
+166;Receber;Laticínios Aurora Sul Ltda;2024-04-20;2024-05-16;2024-05-10;91090.33;Pago
+167;Receber;Atacadista Boa Vista Ltda;2024-04-20;2024-05-23;2024-05-07;88277.01;Pago
+168;Pagar;Sistemas Eletrovale Ltda;2024-04-21;2024-05-19;2024-05-19;21618.07;Pago
+169;Receber;Cooperativa Fronteira Ltda;2024-04-22;2024-05-06;2024-05-09;79105.70;Pago
+170;Pagar;Insumos Mecânica Precisão Ltda;2024-04-22;2024-05-23;2024-05-21;14037.65;Pago
+171;Receber;Cooperativa Vale do Sol Ltda;2024-04-23;2024-05-05;2024-05-18;106307.05;Pago
+172;Pagar;Transportadora Tecnopol S.A.;2024-04-23;2024-05-18;2024-05-16;77650.24;Pago
+173;Receber;Cosméticos Boa Vista Ltda;2024-04-23;2024-05-20;2024-05-18;88650.43;Pago
+174;Receber;Distribuidora Nova Era S.A.;2024-04-23;2024-05-21;2024-05-24;94994.70;Pago
+175;Pagar;Papéis e Caixas Tecnopol S.A.;2024-04-24;2024-05-11;2024-05-11;41236.12;Pago
+176;Pagar;Manutenção Industrial Viamar Ltda;2024-04-24;2024-05-24;2024-05-22;40432.05;Pago
+177;Receber;Alimentos Monte Azul Ltda;2024-04-25;2024-05-10;2024-05-18;129157.64;Pago
+178;Receber;Atacadista Nova Era S.A.;2024-04-25;2024-05-11;2024-05-06;123336.30;Pago
+179;Receber;Alimentos Planalto S.A.;2024-04-25;2024-05-15;2024-05-06;76084.15;Pago
+180;Receber;Comércio Aurora Sul Ltda;2024-04-25;2024-05-17;2024-05-17;101362.67;Pago
+181;Pagar;Sistemas Delta Pack S.A.;2024-05-01;2024-05-24;2024-05-23;47919.82;Pago
+182;Pagar;Transportadora Norte Sul Ltda;2024-05-01;2024-05-28;2024-05-26;21858.44;Pago
+183;Pagar;Química Industrial Norte Sul Ltda;2024-05-02;2024-06-02;2024-06-02;39873.59;Pago
+184;Receber;Indústria Pioneira Ltda;2024-05-02;2024-06-11;2024-06-23;76387.91;Pago
+185;Pagar;Resinas Mecânica Precisão Ltda;2024-05-03;2024-05-31;2024-05-31;83028.71;Pago
+186;Receber;Atacadista Horizonte S.A.;2024-05-05;2024-06-11;2024-06-05;120748.14;Pago
+187;Receber;Bebidas Atlântico S.A.;2024-05-05;2024-06-15;2024-06-15;115632.95;Pago
+188;Receber;Distribuidora Santa Clara S.A.;2024-05-05;2024-06-17;2024-06-18;93379.85;Pago
+189;Receber;Comércio Pioneira Ltda;2024-05-06;2024-06-11;2024-06-22;115582.00;Pago
+190;Receber;Cooperativa Horizonte S.A.;2024-05-06;2024-06-14;2024-06-07;125482.35;Pago
+191;Receber;Distribuidora Monte Azul Ltda;2024-05-06;2024-06-18;2024-06-22;78523.80;Pago
+192;Receber;Comércio Pioneira Ltda;2024-05-07;2024-06-14;2024-06-06;108791.10;Pago
+193;Pagar;Polímeros Viamar Ltda;2024-05-11;2024-06-05;2024-06-03;53450.98;Pago
+194;Pagar;Resinas Mecânica Precisão Ltda;2024-05-11;2024-06-07;2024-06-06;52604.11;Pago
+195;Receber;Alimentos Boa Vista Ltda;2024-05-11;2024-06-10;2024-06-20;94914.70;Pago
+196;Receber;Bebidas Planalto S.A.;2024-05-11;2024-06-22;2024-06-20;118309.36;Pago
+197;Receber;Atacadista Boa Vista Ltda;2024-05-12;2024-06-21;2024-06-12;79933.15;Pago
+198;Pagar;Sistemas Rota Sul S.A.;2024-05-13;2024-05-28;2024-05-27;68333.10;Pago
+199;Receber;Cosméticos Atlântico S.A.;2024-05-13;2024-06-07;2024-06-23;107669.13;Pago
+200;Receber;Indústria Estrela do Norte S.A.;2024-05-13;2024-06-07;2024-06-19;97583.66;Pago
+201;Receber;Alimentos Pioneira Ltda;2024-05-13;2024-06-13;2024-06-18;95551.46;Pago
+202;Pagar;Sistemas Rota Sul S.A.;2024-05-13;2024-06-15;2024-06-15;64961.19;Pago
+203;Receber;Bebidas Planalto S.A.;2024-05-13;2024-06-15;2024-06-19;112259.07;Pago
+204;Receber;Cosméticos Estrela do Norte S.A.;2024-05-13;2024-06-17;2024-06-06;98537.85;Pago
+205;Receber;Distribuidora Fronteira Ltda;2024-05-13;2024-06-22;2024-06-10;70973.38;Pago
+206;Receber;Bebidas Pioneira Ltda;2024-05-13;2024-06-25;2024-06-10;92325.31;Pago
+207;Pagar;Transportadora Viamar Ltda;2024-05-15;2024-06-19;2024-06-17;69138.48;Pago
+208;Pagar;Sistemas Delta Pack S.A.;2024-05-16;2024-06-08;2024-06-07;31291.14;Pago
+209;Receber;Alimentos Monte Azul Ltda;2024-05-16;2024-06-08;2024-06-09;124546.09;Pago
+210;Pagar;Sistemas Eletrovale Ltda;2024-05-16;2024-06-11;2024-06-11;52170.36;Pago
+211;Receber;Cosméticos Santa Clara S.A.;2024-05-17;2024-06-09;2024-06-17;85989.56;Pago
+212;Receber;Cooperativa Vale do Sol Ltda;2024-05-17;2024-06-16;2024-06-17;80677.64;Pago
+213;Pagar;Polímeros Norte Sul Ltda;2024-05-18;2024-06-03;2024-06-01;54003.40;Pago
+214;Receber;Comércio Fronteira Ltda;2024-05-18;2024-06-16;2024-06-25;101687.27;Pago
+215;Receber;Alimentos Pioneira Ltda;2024-05-18;2024-06-18;2024-06-10;108333.62;Pago
+216;Receber;Comércio Atlântico S.A.;2024-05-18;2024-06-24;2024-06-17;117700.14;Pago
+217;Receber;Atacadista Boa Vista Ltda;2024-05-18;2024-06-25;2024-06-12;83049.71;Pago
+218;Pagar;Logística Eletrovale Ltda;2024-05-19;2024-06-17;2024-06-15;68344.93;Pago
+219;Receber;Alimentos Nova Era S.A.;2024-05-20;2024-06-08;2024-06-11;114787.33;Pago
+220;Pagar;Sistemas Mecânica Precisão Ltda;2024-05-20;2024-06-11;2024-06-09;54580.51;Pago
+221;Pagar;Química Industrial Tecnopol S.A.;2024-05-20;2024-06-22;2024-06-20;41934.92;Pago
+222;Pagar;Polímeros Delta Pack S.A.;2024-05-21;2024-06-15;2024-06-14;76503.53;Pago
+223;Receber;Cosméticos Fronteira Ltda;2024-05-21;2024-06-17;2024-06-13;108562.96;Pago
+224;Receber;Alimentos Aurora Sul Ltda;2024-05-23;2024-06-20;2024-06-20;122080.51;Pago
+225;Pagar;Sistemas Eletrovale Ltda;2024-05-25;2024-06-22;2024-06-21;24071.08;Pago
+226;Pagar;Insumos Norte Sul Ltda;2024-06-01;2024-06-20;2024-06-19;24006.36;Pago
+227;Pagar;Transportadora Plastiforte Ltda;2024-06-01;2024-06-24;2024-06-23;36536.31;Pago
+228;Pagar;Resinas Viamar Ltda;2024-06-01;2024-06-27;2024-06-27;38669.93;Pago
+229;Pagar;Logística Tecnopol S.A.;2024-06-02;2024-06-22;2024-06-22;85962.90;Pago
+230;Pagar;Resinas Delta Pack S.A.;2024-06-02;2024-06-22;2024-06-21;23194.98;Pago
+231;Receber;Química Fronteira Ltda;2024-06-02;2024-07-12;2024-07-10;107340.48;Pago
+232;Pagar;Papéis e Caixas Mecânica Precisão Ltda;2024-06-03;2024-06-23;2024-06-21;64973.53;Pago
+233;Pagar;Química Industrial Plastiforte Ltda;2024-06-04;2024-07-08;2024-07-06;38677.16;Pago
+234;Receber;Cosméticos Nova Era S.A.;2024-06-04;2024-07-17;2024-07-15;93992.82;Pago
+235;Receber;Distribuidora Monte Azul Ltda;2024-06-04;2024-07-22;2024-07-13;107417.25;Pago
+236;Receber;Laticínios Vale do Sol Ltda;2024-06-05;2024-07-11;2024-07-25;120384.52;Pago
+237;Receber;Comércio Estrela do Norte S.A.;2024-06-05;2024-07-21;2024-07-13;128143.33;Pago
+238;Pagar;Transportadora Eletrovale Ltda;2024-06-06;2024-07-03;2024-07-02;63615.66;Pago
+239;Receber;Alimentos Aurora Sul Ltda;2024-06-07;2024-07-20;2024-07-13;95200.35;Pago
+240;Receber;Cooperativa Monte Azul Ltda;2024-06-10;2024-07-06;2024-07-17;126401.58;Pago
+241;Receber;Distribuidora Monte Azul Ltda;2024-06-10;2024-07-09;2024-07-16;114418.21;Pago
+242;Receber;Bebidas Nova Era S.A.;2024-06-10;2024-07-19;2024-07-05;104316.24;Pago
+243;Pagar;Sistemas Tecnopol S.A.;2024-06-11;2024-07-16;2024-07-16;60319.02;Pago
+244;Receber;Bebidas Horizonte S.A.;2024-06-11;2024-07-17;2024-07-19;103319.10;Pago
+245;Receber;Laticínios Estrela do Norte S.A.;2024-06-11;2024-07-22;2024-07-14;104535.07;Pago
+246;Receber;Cosméticos Nova Era S.A.;2024-06-12;2024-07-05;2024-07-15;91605.93;Pago
+247;Receber;Cooperativa Fronteira Ltda;2024-06-12;2024-07-16;2024-07-17;113777.06;Pago
+248;Receber;Bebidas Santa Clara S.A.;2024-06-12;2024-07-23;2024-07-16;79417.35;Pago
+249;Pagar;Transportadora Norte Sul Ltda;2024-06-13;2024-07-11;2024-07-10;87735.48;Pago
+250;Receber;Cooperativa Boa Vista Ltda;2024-06-13;2024-07-13;2024-07-21;125678.77;Pago
+251;Receber;Distribuidora Pioneira Ltda;2024-06-13;2024-07-20;2024-07-20;89954.93;Pago
+252;Pagar;Sistemas Mecânica Precisão Ltda;2024-06-14;2024-07-15;2024-07-15;28318.78;Pago
+253;Receber;Cooperativa Nova Era S.A.;2024-06-14;2024-07-23;2024-07-17;83637.75;Pago
+254;Pagar;Polímeros Eletrovale Ltda;2024-06-15;2024-07-09;2024-07-07;21093.67;Pago
+255;Pagar;Papéis e Caixas Tecnopol S.A.;2024-06-15;2024-07-18;2024-07-18;21830.98;Pago
+256;Receber;Distribuidora Fronteira Ltda;2024-06-16;2024-07-13;2024-07-25;82344.91;Pago
+257;Receber;Atacadista Planalto S.A.;2024-06-16;2024-07-14;2024-07-14;91441.63;Pago
+258;Receber;Química Fronteira Ltda;2024-06-17;2024-07-17;2024-07-13;77025.72;Pago
+259;Receber;Alimentos Pioneira Ltda;2024-06-19;2024-07-08;2024-07-25;100746.26;Pago
+260;Receber;Alimentos Planalto S.A.;2024-06-19;2024-07-15;2024-07-20;101230.91;Pago
+261;Pagar;Resinas Mecânica Precisão Ltda;2024-06-19;2024-07-21;2024-07-20;18294.85;Pago
+262;Pagar;Química Industrial Rota Sul S.A.;2024-06-21;2024-07-16;2024-07-16;18941.69;Pago
+263;Receber;Alimentos Nova Era S.A.;2024-06-21;2024-07-25;2024-07-14;91642.25;Pago
+264;Receber;Laticínios Santa Clara S.A.;2024-06-22;2024-07-12;2024-07-15;108376.92;Pago
+265;Receber;Laticínios Aurora Sul Ltda;2024-06-23;2024-07-09;2024-07-07;76349.48;Pago
+266;Receber;Distribuidora Santa Clara S.A.;2024-06-23;2024-07-20;2024-07-08;94488.24;Pago
+267;Receber;Atacadista Horizonte S.A.;2024-06-24;2024-07-22;2024-07-22;121203.47;Pago
+268;Pagar;Manutenção Industrial Eletrovale Ltda;2024-06-25;2024-07-22;2024-07-20;39958.64;Pago
+269;Receber;Bebidas Atlântico S.A.;2024-06-25;2024-07-24;2024-07-11;115609.47;Pago
+270;Pagar;Resinas Tecnopol S.A.;2024-06-25;2024-07-29;2024-07-27;15437.33;Pago
+271;Pagar;Energia Comercializadora Rota Sul S.A.;2024-07-01;2024-07-25;2024-07-25;15397.53;Pago
+272;Pagar;Manutenção Industrial Plastiforte Ltda;2024-07-02;2024-08-06;2024-08-05;12083.06;Pago
+273;Receber;Cosméticos Boa Vista Ltda;2024-07-02;2024-08-13;2024-08-09;97615.20;Pago
+274;Receber;Atacadista Atlântico S.A.;2024-07-03;2024-08-15;2024-08-16;116405.83;Pago
+275;Pagar;Sistemas Mecânica Precisão Ltda;2024-07-04;2024-07-24;2024-07-24;64343.63;Pago
+276;Receber;Comércio Monte Azul Ltda;2024-07-05;2024-08-22;2024-08-13;136193.04;Pago
+277;Pagar;Energia Comercializadora Plastiforte Ltda;2024-07-07;2024-08-07;2024-08-06;53023.99;Pago
+278;Receber;Indústria Fronteira Ltda;2024-07-07;2024-08-17;2024-08-16;125691.21;Pago
+279;Receber;Alimentos Monte Azul Ltda;2024-07-07;2024-08-22;2024-08-12;96189.29;Pago
+280;Receber;Cooperativa Vale do Sol Ltda;2024-07-08;2024-08-05;2024-08-15;86752.29;Pago
+281;Pagar;Sistemas Eletrovale Ltda;2024-07-09;2024-07-29;2024-07-29;46504.01;Pago
+282;Pagar;Manutenção Industrial Delta Pack S.A.;2024-07-09;2024-08-01;2024-07-30;45103.51;Pago
+283;Pagar;Polímeros Delta Pack S.A.;2024-07-09;2024-08-02;2024-07-31;34485.85;Pago
+284;Pagar;Insumos Mecânica Precisão Ltda;2024-07-09;2024-08-13;2024-08-11;93646.15;Pago
+285;Receber;Cooperativa Monte Azul Ltda;2024-07-09;2024-08-15;2024-08-06;103192.83;Pago
+286;Receber;Laticínios Atlântico S.A.;2024-07-10;2024-08-19;2024-08-17;127020.24;Pago
+287;Receber;Indústria Pioneira Ltda;2024-07-10;2024-08-20;2024-08-21;104429.73;Pago
+288;Pagar;Energia Comercializadora Tecnopol S.A.;2024-07-11;2024-07-31;2024-07-31;41653.82;Pago
+289;Receber;Bebidas Vale do Sol Ltda;2024-07-11;2024-08-10;2024-08-17;119861.02;Pago
+290;Receber;Comércio Atlântico S.A.;2024-07-11;2024-08-21;2024-08-16;80411.41;Pago
+291;Pagar;Polímeros Rota Sul S.A.;2024-07-13;2024-08-15;2024-08-14;56544.22;Pago
+292;Receber;Distribuidora Horizonte S.A.;2024-07-13;2024-08-15;2024-08-10;78116.92;Pago
+293;Pagar;Sistemas Delta Pack S.A.;2024-07-14;2024-08-13;2024-08-11;72094.05;Pago
+294;Pagar;Manutenção Industrial Viamar Ltda;2024-07-14;2024-08-15;2024-08-14;48596.32;Pago
+295;Receber;Indústria Atlântico S.A.;2024-07-14;2024-08-22;2024-08-24;109510.63;Pago
+296;Receber;Laticínios Fronteira Ltda;2024-07-15;2024-08-15;2024-08-19;126837.75;Pago
+297;Receber;Distribuidora Planalto S.A.;2024-07-15;2024-08-16;2024-08-09;93693.77;Pago
+298;Receber;Bebidas Horizonte S.A.;2024-07-15;2024-08-22;2024-08-13;86159.95;Pago
+299;Receber;Distribuidora Aurora Sul Ltda;2024-07-16;2024-08-15;2024-08-09;90709.27;Pago
+300;Receber;Química Planalto S.A.;2024-07-17;2024-08-23;2024-08-11;95903.50;Pago
+301;Pagar;Química Industrial Viamar Ltda;2024-07-18;2024-08-18;2024-08-16;51156.41;Pago
+302;Receber;Cooperativa Atlântico S.A.;2024-07-19;2024-08-15;2024-08-06;95893.69;Pago
+303;Receber;Cooperativa Atlântico S.A.;2024-07-20;2024-08-14;2024-08-06;103102.25;Pago
+304;Receber;Indústria Santa Clara S.A.;2024-07-20;2024-08-15;2024-08-20;102622.62;Pago
+305;Receber;Bebidas Fronteira Ltda;2024-07-21;2024-08-07;2024-08-21;74581.19;Pago
+306;Receber;Comércio Atlântico S.A.;2024-07-21;2024-08-09;2024-08-20;108449.98;Pago
+307;Pagar;Polímeros Eletrovale Ltda;2024-07-21;2024-08-18;2024-08-17;19740.69;Pago
+308;Receber;Bebidas Nova Era S.A.;2024-07-23;2024-08-13;2024-08-06;87299.86;Pago
+309;Receber;Cosméticos Atlântico S.A.;2024-07-23;2024-08-25;2024-08-21;94436.78;Pago
+310;Receber;Atacadista Horizonte S.A.;2024-07-24;2024-08-13;2024-08-18;74727.52;Pago
+311;Receber;Laticínios Atlântico S.A.;2024-07-24;2024-08-14;2024-08-10;106931.90;Pago
+312;Receber;Química Monte Azul Ltda;2024-07-24;2024-08-20;2024-08-17;127260.33;Pago
+313;Pagar;Manutenção Industrial Tecnopol S.A.;2024-07-24;2024-08-21;2024-08-19;39368.54;Pago
+314;Pagar;Manutenção Industrial Viamar Ltda;2024-07-24;2024-08-28;2024-08-26;50770.61;Pago
+315;Pagar;Sistemas Tecnopol S.A.;2024-07-25;2024-08-28;2024-08-28;27589.79;Pago
+316;Pagar;Manutenção Industrial Eletrovale Ltda;2024-08-01;2024-08-16;2024-08-16;46506.40;Pago
+317;Receber;Distribuidora Boa Vista Ltda;2024-08-02;2024-09-13;2024-09-11;101687.45;Pago
+318;Receber;Cooperativa Santa Clara S.A.;2024-08-03;2024-09-05;2024-09-10;110977.87;Pago
+319;Receber;Cooperativa Vale do Sol Ltda;2024-08-03;2024-09-08;2024-09-23;125518.14;Pago
+320;Receber;Distribuidora Horizonte S.A.;2024-08-03;2024-09-08;2024-09-22;122333.82;Pago
+321;Receber;Cooperativa Horizonte S.A.;2024-08-03;2024-09-14;2024-09-10;105802.26;Pago
+322;Receber;Química Atlântico S.A.;2024-08-03;2024-09-24;2024-09-10;114719.53;Pago
+323;Pagar;Insumos Delta Pack S.A.;2024-08-04;2024-08-20;2024-08-18;74492.57;Pago
+324;Pagar;Resinas Rota Sul S.A.;2024-08-04;2024-08-20;2024-08-19;39150.75;Pago
+325;Receber;Cosméticos Horizonte S.A.;2024-08-05;2024-09-14;2024-09-06;100034.55;Pago
+326;Receber;Comércio Vale do Sol Ltda;2024-08-06;2024-09-05;2024-09-07;80570.47;Pago
+327;Receber;Bebidas Planalto S.A.;2024-08-07;2024-09-05;2024-09-06;120059.88;Pago
+328;Pagar;Transportadora Delta Pack S.A.;2024-08-08;2024-09-05;2024-09-03;28347.33;Pago
+329;Receber;Bebidas Atlântico S.A.;2024-08-08;2024-09-05;2024-09-15;87526.81;Pago
+330;Receber;Química Boa Vista Ltda;2024-08-09;2024-09-06;2024-09-10;100731.38;Pago
+331;Receber;Cosméticos Monte Azul Ltda;2024-08-09;2024-09-21;2024-09-12;120208.79;Pago
+332;Receber;Cooperativa Nova Era S.A.;2024-08-12;2024-09-11;2024-09-18;72090.22;Pago
+333;Pagar;Energia Comercializadora Norte Sul Ltda;2024-08-13;2024-09-09;2024-09-07;44679.12;Pago
+334;Receber;Alimentos Vale do Sol Ltda;2024-08-13;2024-09-10;2024-09-23;75627.84;Pago
+335;Receber;Química Monte Azul Ltda;2024-08-13;2024-09-10;2024-09-20;103913.60;Pago
+336;Receber;Atacadista Planalto S.A.;2024-08-14;2024-09-20;2024-09-16;112310.22;Pago
+337;Receber;Distribuidora Aurora Sul Ltda;2024-08-14;2024-09-20;2024-09-23;114875.06;Pago
+338;Receber;Alimentos Nova Era S.A.;2024-08-14;2024-09-21;2024-09-10;93116.24;Pago
+339;Pagar;Transportadora Tecnopol S.A.;2024-08-15;2024-09-05;2024-09-03;85332.57;Pago
+340;Pagar;Química Industrial Mecânica Precisão Ltda;2024-08-16;2024-09-03;2024-09-01;43219.03;Pago
+341;Receber;Comércio Aurora Sul Ltda;2024-08-16;2024-09-07;2024-09-13;92387.62;Pago
+342;Receber;Laticínios Atlântico S.A.;2024-08-16;2024-09-24;2024-09-21;99098.10;Pago
+343;Pagar;Química Industrial Rota Sul S.A.;2024-08-17;2024-09-07;2024-09-06;37534.72;Pago
+344;Receber;Atacadista Atlântico S.A.;2024-08-18;2024-09-09;2024-09-15;75375.59;Pago
+345;Pagar;Sistemas Eletrovale Ltda;2024-08-19;2024-09-06;2024-09-04;49344.14;Pago
+346;Receber;Química Santa Clara S.A.;2024-08-19;2024-09-23;2024-09-11;122009.80;Pago
+347;Pagar;Resinas Rota Sul S.A.;2024-08-21;2024-09-09;2024-09-07;61647.23;Pago
+348;Receber;Cosméticos Horizonte S.A.;2024-08-21;2024-09-16;2024-09-23;88716.41;Pago
+349;Pagar;Manutenção Industrial Plastiforte Ltda;2024-08-22;2024-09-11;2024-09-09;52746.81;Pago
+350;Pagar;Manutenção Industrial Tecnopol S.A.;2024-08-22;2024-09-11;2024-09-11;85853.06;Pago
+351;Receber;Cooperativa Aurora Sul Ltda;2024-08-22;2024-09-19;2024-09-07;92903.28;Pago
+352;Receber;Atacadista Vale do Sol Ltda;2024-08-23;2024-09-05;2024-09-08;99820.61;Pago
+353;Pagar;Sistemas Mecânica Precisão Ltda;2024-08-23;2024-09-10;2024-09-09;18513.71;Pago
+354;Pagar;Polímeros Tecnopol S.A.;2024-08-23;2024-09-12;2024-09-10;75889.74;Pago
+355;Pagar;Transportadora Mecânica Precisão Ltda;2024-08-23;2024-09-23;2024-09-22;92277.52;Pago
+356;Receber;Atacadista Pioneira Ltda;2024-08-24;2024-09-17;2024-09-16;109448.13;Pago
+357;Receber;Cosméticos Pioneira Ltda;2024-08-24;2024-09-22;2024-09-21;90022.72;Pago
+358;Receber;Comércio Nova Era S.A.;2024-08-25;2024-09-17;2024-09-05;118113.61;Pago
+359;Pagar;Polímeros Mecânica Precisão Ltda;2024-08-25;2024-09-24;2024-09-23;80043.69;Pago
+360;Pagar;Química Industrial Norte Sul Ltda;2024-08-25;2024-09-26;2024-09-24;80822.11;Pago
+361;Pagar;Insumos Eletrovale Ltda;2024-09-01;2024-09-22;2024-09-21;84926.11;Pago
+362;Pagar;Manutenção Industrial Mecânica Precisão Ltda;2024-09-01;2024-09-23;2024-09-22;85473.15;Pago
+363;Pagar;Resinas Plastiforte Ltda;2024-09-02;2024-09-19;2024-09-17;63597.50;Pago
+364;Pagar;Papéis e Caixas Norte Sul Ltda;2024-09-02;2024-10-04;2024-10-02;30150.08;Pago
+365;Receber;Indústria Aurora Sul Ltda;2024-09-03;2024-10-19;2024-10-23;72550.27;Pago
+366;Pagar;Polímeros Eletrovale Ltda;2024-09-04;2024-09-29;2024-09-27;50296.40;Pago
+367;Receber;Química Estrela do Norte S.A.;2024-09-05;2024-10-18;2024-10-13;128238.42;Pago
+368;Receber;Cooperativa Monte Azul Ltda;2024-09-05;2024-10-20;2024-10-11;117054.36;Pago
+369;Receber;Cosméticos Estrela do Norte S.A.;2024-09-05;2024-10-24;2024-10-06;113026.75;Pago
+370;Pagar;Manutenção Industrial Norte Sul Ltda;2024-09-06;2024-10-06;2024-10-05;26967.25;Pago
+371;Receber;Distribuidora Boa Vista Ltda;2024-09-06;2024-10-24;2024-10-12;102087.26;Pago
+372;Receber;Atacadista Fronteira Ltda;2024-09-07;2024-10-06;2024-10-14;93150.66;Pago
+373;Receber;Alimentos Nova Era S.A.;2024-09-07;2024-10-11;2024-10-15;93207.64;Pago
+374;Receber;Indústria Santa Clara S.A.;2024-09-07;2024-10-22;2024-10-24;77177.32;Pago
+375;Pagar;Insumos Rota Sul S.A.;2024-09-08;2024-09-30;2024-09-29;17724.38;Pago
+376;Pagar;Manutenção Industrial Tecnopol S.A.;2024-09-08;2024-10-06;2024-10-04;40559.57;Pago
+377;Receber;Distribuidora Santa Clara S.A.;2024-09-08;2024-10-18;2024-10-19;133038.28;Pago
+378;Pagar;Papéis e Caixas Norte Sul Ltda;2024-09-10;2024-10-07;2024-10-05;76437.88;Pago
+379;Receber;Cooperativa Pioneira Ltda;2024-09-10;2024-10-09;2024-10-13;97540.36;Pago
+380;Receber;Cooperativa Vale do Sol Ltda;2024-09-11;2024-10-23;2024-10-14;100627.90;Pago
+381;Pagar;Transportadora Eletrovale Ltda;2024-09-12;2024-10-09;2024-10-08;44934.14;Pago
+382;Pagar;Insumos Mecânica Precisão Ltda;2024-09-12;2024-10-15;2024-10-14;12355.45;Pago
+383;Receber;Química Monte Azul Ltda;2024-09-12;2024-10-20;2024-10-16;75012.71;Pago
+384;Pagar;Resinas Tecnopol S.A.;2024-09-13;2024-10-09;2024-10-07;58225.23;Pago
+385;Receber;Bebidas Monte Azul Ltda;2024-09-13;2024-10-13;2024-10-07;131147.08;Pago
+386;Pagar;Química Industrial Rota Sul S.A.;2024-09-14;2024-10-02;2024-10-02;21147.42;Pago
+387;Pagar;Energia Comercializadora Eletrovale Ltda;2024-09-14;2024-10-15;2024-10-14;82978.71;Pago
+388;Receber;Comércio Horizonte S.A.;2024-09-14;2024-10-18;2024-10-20;74801.38;Pago
+389;Receber;Laticínios Estrela do Norte S.A.;2024-09-15;2024-10-06;2024-10-21;114717.52;Pago
+390;Receber;Bebidas Atlântico S.A.;2024-09-15;2024-10-16;2024-10-17;73045.90;Pago
+391;Pagar;Energia Comercializadora Eletrovale Ltda;2024-09-15;2024-10-17;2024-10-16;61430.46;Pago
+392;Receber;Cooperativa Santa Clara S.A.;2024-09-16;2024-10-07;2024-10-10;127238.60;Pago
+393;Receber;Bebidas Planalto S.A.;2024-09-16;2024-10-12;2024-10-07;84684.76;Pago
+394;Receber;Atacadista Monte Azul Ltda;2024-09-17;2024-10-08;2024-10-23;90551.08;Pago
+395;Receber;Cooperativa Boa Vista Ltda;2024-09-18;2024-10-11;2024-10-18;113229.15;Pago
+396;Receber;Alimentos Monte Azul Ltda;2024-09-18;2024-10-21;2024-10-25;119475.04;Pago
+397;Receber;Alimentos Planalto S.A.;2024-09-19;2024-10-25;2024-10-22;92949.01;Pago
+398;Receber;Indústria Atlântico S.A.;2024-09-20;2024-10-08;2024-10-14;97588.49;Pago
+399;Receber;Química Aurora Sul Ltda;2024-09-20;2024-10-12;2024-10-09;121202.91;Pago
+400;Receber;Cooperativa Vale do Sol Ltda;2024-09-21;2024-10-21;2024-10-18;117421.22;Pago
+401;Receber;Cooperativa Monte Azul Ltda;2024-09-22;2024-10-06;2024-10-22;87108.26;Pago
+402;Pagar;Logística Plastiforte Ltda;2024-09-23;2024-10-11;2024-10-10;12110.93;Pago
+403;Receber;Bebidas Atlântico S.A.;2024-09-24;2024-10-07;2024-10-24;115501.05;Pago
+404;Receber;Laticínios Santa Clara S.A.;2024-09-24;2024-10-21;2024-10-10;86626.62;Pago
+405;Pagar;Resinas Viamar Ltda;2024-09-25;2024-10-14;2024-10-14;81413.84;Pago
+406;Pagar;Polímeros Norte Sul Ltda;2024-10-01;2024-10-26;2024-10-25;27470.95;Pago
+407;Pagar;Transportadora Plastiforte Ltda;2024-10-02;2024-10-31;2024-10-31;72169.67;Pago
+408;Receber;Química Vale do Sol Ltda;2024-10-02;2024-11-08;2024-11-22;87170.69;Pago
+409;Pagar;Química Industrial Eletrovale Ltda;2024-10-04;2024-11-07;2024-11-07;48813.10;Pago
+410;Pagar;Insumos Norte Sul Ltda;2024-10-05;2024-10-23;2024-10-21;94051.75;Pago
+411;Pagar;Energia Comercializadora Eletrovale Ltda;2024-10-06;2024-10-25;2024-10-25;37132.74;Pago
+412;Pagar;Polímeros Eletrovale Ltda;2024-10-07;2024-10-27;2024-10-27;59979.44;Pago
+413;Receber;Indústria Vale do Sol Ltda;2024-10-07;2024-11-07;2024-11-07;110837.58;Pago
+414;Receber;Alimentos Planalto S.A.;2024-10-07;2024-11-10;2024-11-25;89367.59;Pago
+415;Receber;Bebidas Aurora Sul Ltda;2024-10-08;2024-11-08;2024-11-17;127646.68;Pago
+416;Pagar;Polímeros Norte Sul Ltda;2024-10-09;2024-11-01;2024-11-01;41441.59;Pago
+417;Pagar;Transportadora Tecnopol S.A.;2024-10-09;2024-11-04;2024-11-03;50305.19;Pago
+418;Receber;Atacadista Atlântico S.A.;2024-10-09;2024-11-05;2024-11-22;101987.40;Pago
+419;Receber;Atacadista Pioneira Ltda;2024-10-09;2024-11-06;2024-11-25;110245.12;Pago
+420;Receber;Química Monte Azul Ltda;2024-10-09;2024-11-23;2024-11-09;127628.83;Pago
+421;Receber;Distribuidora Santa Clara S.A.;2024-10-10;2024-11-09;2024-11-25;69560.30;Pago
+422;Receber;Atacadista Boa Vista Ltda;2024-10-10;2024-11-20;2024-11-11;74083.10;Pago
+423;Pagar;Insumos Mecânica Precisão Ltda;2024-10-11;2024-11-04;2024-11-03;75287.39;Pago
+424;Receber;Cooperativa Horizonte S.A.;2024-10-11;2024-11-18;2024-11-15;116209.11;Pago
+425;Pagar;Papéis e Caixas Rota Sul S.A.;2024-10-12;2024-10-28;2024-10-27;16743.94;Pago
+426;Pagar;Química Industrial Delta Pack S.A.;2024-10-12;2024-11-09;2024-11-07;30250.44;Pago
+427;Pagar;Logística Eletrovale Ltda;2024-10-12;2024-11-16;2024-11-14;32930.37;Pago
+428;Receber;Bebidas Atlântico S.A.;2024-10-13;2024-11-07;2024-11-24;102756.29;Pago
+429;Pagar;Papéis e Caixas Delta Pack S.A.;2024-10-13;2024-11-12;2024-11-12;42444.21;Pago
+430;Pagar;Transportadora Viamar Ltda;2024-10-13;2024-11-13;2024-11-13;71029.58;Pago
+431;Receber;Alimentos Boa Vista Ltda;2024-10-13;2024-11-17;2024-11-11;120549.31;Pago
+432;Receber;Comércio Fronteira Ltda;2024-10-13;2024-11-24;2024-11-22;79299.87;Pago
+433;Receber;Indústria Planalto S.A.;2024-10-13;2024-11-24;2024-11-05;126967.20;Pago
+434;Receber;Química Aurora Sul Ltda;2024-10-13;2024-11-25;2024-11-07;71110.29;Pago
+435;Receber;Indústria Aurora Sul Ltda;2024-10-15;2024-11-06;2024-11-17;116962.72;Pago
+436;Receber;Cosméticos Atlântico S.A.;2024-10-15;2024-11-08;2024-11-25;115065.49;Pago
+437;Receber;Cooperativa Vale do Sol Ltda;2024-10-15;2024-11-21;2024-11-16;98386.97;Pago
+438;Receber;Indústria Fronteira Ltda;2024-10-17;2024-11-21;2024-11-20;123603.49;Pago
+439;Receber;Bebidas Nova Era S.A.;2024-10-18;2024-11-15;2024-11-07;75172.22;Pago
+440;Receber;Distribuidora Boa Vista Ltda;2024-10-19;2024-11-10;2024-11-19;100770.20;Pago
+441;Receber;Distribuidora Vale do Sol Ltda;2024-10-19;2024-11-12;2024-11-06;114245.76;Pago
+442;Receber;Cooperativa Fronteira Ltda;2024-10-19;2024-11-15;2024-11-06;70864.35;Pago
+443;Receber;Indústria Nova Era S.A.;2024-10-19;2024-11-18;2024-11-05;105368.75;Pago
+444;Pagar;Papéis e Caixas Norte Sul Ltda;2024-10-19;2024-11-21;2024-11-21;12100.81;Pago
+445;Receber;Indústria Horizonte S.A.;2024-10-19;2024-11-25;2024-11-05;88806.26;Pago
+446;Pagar;Energia Comercializadora Norte Sul Ltda;2024-10-20;2024-11-17;2024-11-17;20377.97;Pago
+447;Receber;Indústria Santa Clara S.A.;2024-10-20;2024-11-19;2024-11-08;126401.33;Pago
+448;Pagar;Manutenção Industrial Delta Pack S.A.;2024-10-21;2024-11-08;2024-11-07;46784.27;Pago
+449;Receber;Alimentos Pioneira Ltda;2024-10-25;2024-11-14;2024-11-25;119651.35;Pago
+450;Receber;Comércio Monte Azul Ltda;2024-10-25;2024-11-19;2024-11-12;79281.75;Pago
+451;Pagar;Resinas Eletrovale Ltda;2024-11-02;2024-11-17;2024-11-16;61416.70;Pago
+452;Receber;Comércio Planalto S.A.;2024-11-03;2024-11-17;2025-01-14;41607.06;Pago
+453;Pagar;Papéis e Caixas Plastiforte Ltda;2024-11-03;2024-11-18;2024-11-17;82349.22;Pago
+454;Receber;Distribuidora Santa Clara S.A.;2024-11-04;2024-11-17;2025-01-15;38289.41;Pago
+455;Pagar;Logística Delta Pack S.A.;2024-11-05;2024-11-21;2024-11-19;16335.01;Pago
+456;Receber;Comércio Boa Vista Ltda;2024-11-06;2024-11-11;2025-01-16;34574.62;Pago
+457;Receber;Atacadista Pioneira Ltda;2024-11-07;2024-11-17;2025-01-08;35528.91;Pago
+458;Pagar;Química Industrial Norte Sul Ltda;2024-11-08;2024-12-09;2024-12-08;61454.25;Pago
+459;Pagar;Manutenção Industrial Eletrovale Ltda;2024-11-09;2024-12-07;2024-12-05;90534.58;Pago
+460;Pagar;Transportadora Tecnopol S.A.;2024-11-12;2024-11-28;2024-11-26;23874.00;Pago
+461;Pagar;Logística Eletrovale Ltda;2024-11-12;2024-12-04;2024-12-03;58475.22;Pago
+462;Pagar;Papéis e Caixas Plastiforte Ltda;2024-11-13;2024-12-02;2024-11-30;84088.11;Pago
+463;Pagar;Papéis e Caixas Rota Sul S.A.;2024-11-13;2024-12-06;2024-12-05;36756.45;Pago
+464;Pagar;Papéis e Caixas Mecânica Precisão Ltda;2024-11-15;2024-12-18;2024-12-18;40303.44;Pago
+465;Pagar;Insumos Delta Pack S.A.;2024-11-16;2024-12-01;2024-12-01;57302.45;Pago
+466;Pagar;Papéis e Caixas Viamar Ltda;2024-11-17;2024-12-18;2024-12-17;37404.04;Pago
+467;Pagar;Sistemas Eletrovale Ltda;2024-11-18;2024-12-07;2024-12-06;14735.01;Pago
+468;Pagar;Papéis e Caixas Viamar Ltda;2024-11-18;2024-12-22;2024-12-22;64822.61;Pago
+469;Pagar;Sistemas Norte Sul Ltda;2024-11-18;2024-12-22;2024-12-22;42711.31;Pago
+470;Pagar;Química Industrial Mecânica Precisão Ltda;2024-11-19;2024-12-10;2024-12-09;83302.46;Pago
+471;Pagar;Logística Mecânica Precisão Ltda;2024-11-22;2024-12-09;2024-12-09;61571.48;Pago
+472;Pagar;Polímeros Mecânica Precisão Ltda;2024-12-01;2024-12-26;2024-12-25;54766.40;Pago
+473;Pagar;Manutenção Industrial Tecnopol S.A.;2024-12-01;2025-01-01;2025-01-01;37602.74;Pago
+474;Pagar;Resinas Tecnopol S.A.;2024-12-01;2025-01-02;2025-01-01;92751.48;Pago
+475;Pagar;Papéis e Caixas Norte Sul Ltda;2024-12-02;2024-12-22;2024-12-21;67682.07;Pago
+476;Receber;Indústria Estrela do Norte S.A.;2024-12-02;2025-01-22;2025-01-05;215183.41;Pago
+477;Pagar;Logística Eletrovale Ltda;2024-12-03;2024-12-24;2024-12-24;48978.34;Pago
+478;Pagar;Transportadora Plastiforte Ltda;2024-12-03;2024-12-29;2024-12-28;38776.22;Pago
+479;Receber;Distribuidora Horizonte S.A.;2024-12-03;2025-01-12;2025-01-22;184585.91;Pago
+480;Receber;Comércio Horizonte S.A.;2024-12-03;2025-01-16;2025-01-13;139617.66;Pago
+481;Receber;Distribuidora Nova Era S.A.;2024-12-04;2025-01-22;2025-01-21;193268.82;Pago
+482;Receber;Química Nova Era S.A.;2024-12-05;2024-12-12;2025-02-19;26394.88;Pago
+483;Receber;Distribuidora Pioneira Ltda;2024-12-05;2024-12-14;2025-02-17;39141.38;Pago
+484;Receber;Laticínios Fronteira Ltda;2024-12-06;2024-12-17;2025-02-12;38341.26;Pago
+485;Receber;Atacadista Fronteira Ltda;2024-12-06;2025-01-23;2025-01-21;160316.82;Pago
+486;Receber;Distribuidora Santa Clara S.A.;2024-12-08;2024-12-17;2025-02-07;28122.48;Pago
+487;Pagar;Papéis e Caixas Norte Sul Ltda;2024-12-08;2024-12-28;2024-12-28;58215.31;Pago
+488;Receber;Química Estrela do Norte S.A.;2024-12-08;2025-01-20;2025-01-09;216976.87;Pago
+489;Receber;Comércio Santa Clara S.A.;2024-12-08;2025-01-23;2025-01-08;212005.21;Pago
+490;Receber;Química Boa Vista Ltda;2024-12-09;2025-01-22;2025-01-21;248194.61;Pago
+491;Receber;Laticínios Estrela do Norte S.A.;2024-12-10;2025-01-08;2025-01-13;206402.47;Pago
+492;Receber;Cosméticos Vale do Sol Ltda;2024-12-10;2025-01-13;2025-01-08;209762.76;Pago
+493;Receber;Bebidas Fronteira Ltda;2024-12-11;2025-01-06;2025-01-22;156091.10;Pago
+494;Receber;Indústria Aurora Sul Ltda;2024-12-11;2025-01-07;2025-01-19;150081.47;Pago
+495;Pagar;Logística Eletrovale Ltda;2024-12-12;2024-12-29;2024-12-27;59847.68;Pago
+496;Receber;Química Vale do Sol Ltda;2024-12-12;2025-01-20;2025-01-21;189464.54;Pago
+497;Pagar;Insumos Norte Sul Ltda;2024-12-13;2025-01-06;2025-01-05;74634.92;Pago
+498;Receber;Alimentos Estrela do Norte S.A.;2024-12-13;2025-01-07;2025-01-08;252791.58;Pago
+499;Receber;Atacadista Planalto S.A.;2024-12-13;2025-01-24;2025-01-13;168287.14;Pago
+500;Receber;Indústria Horizonte S.A.;2024-12-14;2025-01-18;2025-01-08;187211.25;Pago
+501;Receber;Bebidas Planalto S.A.;2024-12-14;2025-01-21;2025-01-08;206109.74;Pago
+502;Receber;Comércio Atlântico S.A.;2024-12-15;2025-01-10;2025-01-14;249519.27;Pago
+503;Receber;Distribuidora Estrela do Norte S.A.;2024-12-15;2025-01-10;2025-01-21;173435.42;Pago
+504;Receber;Comércio Vale do Sol Ltda;2024-12-15;2025-01-13;2025-01-14;221961.48;Pago
+505;Receber;Alimentos Monte Azul Ltda;2024-12-15;2025-01-18;2025-01-09;221825.71;Pago
+506;Receber;Alimentos Atlântico S.A.;2024-12-15;2025-01-21;2025-01-22;160359.89;Pago
+507;Receber;Química Planalto S.A.;2024-12-16;2025-01-08;2025-01-17;198905.77;Pago
+508;Receber;Comércio Fronteira Ltda;2024-12-16;2025-01-16;2025-01-05;165067.04;Pago
+509;Pagar;Resinas Plastiforte Ltda;2024-12-17;2025-01-13;2025-01-12;84205.78;Pago
+510;Pagar;Resinas Eletrovale Ltda;2024-12-17;2025-01-14;2025-01-13;61484.14;Pago
+511;Receber;Cosméticos Vale do Sol Ltda;2024-12-18;2025-01-18;2025-01-21;177699.07;Pago
+512;Pagar;Sistemas Viamar Ltda;2024-12-19;2025-01-04;2025-01-04;72192.04;Pago
+513;Receber;Atacadista Fronteira Ltda;2024-12-19;2025-01-10;2025-01-24;231945.69;Pago
+514;Pagar;Sistemas Plastiforte Ltda;2024-12-19;2025-01-11;2025-01-11;86982.05;Pago
+515;Receber;Comércio Fronteira Ltda;2024-12-20;2025-01-20;2025-01-08;226095.80;Pago
+516;Pagar;Energia Comercializadora Delta Pack S.A.;2024-12-21;2025-01-14;2025-01-12;88080.53;Pago
+517;Pagar;Polímeros Viamar Ltda;2024-12-22;2025-01-08;2025-01-08;81724.07;Pago
+518;Receber;Comércio Nova Era S.A.;2024-12-22;2025-01-09;2025-01-22;218556.78;Pago
+519;Pagar;Papéis e Caixas Norte Sul Ltda;2024-12-22;2025-01-25;2025-01-23;61161.40;Pago
+520;Receber;Cooperativa Atlântico S.A.;2024-12-23;2025-01-08;2025-01-15;152948.18;Pago
+521;Receber;Cooperativa Planalto S.A.;2024-12-23;2025-01-13;2025-01-14;163720.95;Pago
+522;Receber;Laticínios Pioneira Ltda;2024-12-24;2025-01-24;2025-01-09;216446.25;Pago
+523;Pagar;Papéis e Caixas Delta Pack S.A.;2024-12-25;2025-01-15;2025-01-15;52458.01;Pago
+524;Receber;Comércio Nova Era S.A.;2024-12-25;2025-01-19;2025-01-12;164900.47;Pago
+525;Pagar;Resinas Tecnopol S.A.;2025-01-01;2025-01-25;2025-01-23;26624.89;Pago
+526;Pagar;Transportadora Eletrovale Ltda;2025-01-01;2025-02-01;2025-01-31;42852.55;Pago
+527;Receber;Comércio Horizonte S.A.;2025-01-02;2025-01-13;2025-03-08;31287.46;Pago
+528;Pagar;Energia Comercializadora Plastiforte Ltda;2025-01-02;2025-01-26;2025-01-25;48483.97;Pago
+529;Receber;Bebidas Atlântico S.A.;2025-01-02;2025-02-06;2025-02-11;145059.76;Pago
+530;Receber;Laticínios Aurora Sul Ltda;2025-01-02;2025-02-17;2025-02-15;159908.15;Pago
+531;Receber;Química Atlântico S.A.;2025-01-02;2025-02-17;2025-02-08;180616.27;Pago
+532;Receber;Cosméticos Santa Clara S.A.;2025-01-03;2025-01-13;2025-03-13;28930.81;Pago
+533;Pagar;Resinas Norte Sul Ltda;2025-01-03;2025-01-18;2025-01-16;33751.42;Pago
+534;Receber;Atacadista Atlântico S.A.;2025-01-03;2025-02-06;2025-02-05;255409.36;Pago
+535;Receber;Indústria Nova Era S.A.;2025-01-03;2025-02-13;2025-02-12;255898.62;Pago
+536;Receber;Bebidas Horizonte S.A.;2025-01-03;2025-02-20;2025-02-06;168826.38;Pago
+537;Receber;Comércio Pioneira Ltda;2025-01-04;2025-01-16;2025-03-15;39192.38;Pago
+538;Pagar;Polímeros Mecânica Precisão Ltda;2025-01-04;2025-01-30;2025-01-29;89799.44;Pago
+539;Receber;Atacadista Estrela do Norte S.A.;2025-01-04;2025-02-05;2025-02-19;181415.69;Pago
+540;Receber;Cooperativa Pioneira Ltda;2025-01-05;2025-01-16;2025-03-07;35589.35;Pago
+541;Receber;Cooperativa Nova Era S.A.;2025-01-05;2025-02-08;2025-02-09;156329.91;Pago
+542;Receber;Cosméticos Vale do Sol Ltda;2025-01-05;2025-02-09;2025-02-11;146507.61;Pago
+543;Pagar;Papéis e Caixas Rota Sul S.A.;2025-01-06;2025-01-23;2025-01-21;68055.24;Pago
+544;Pagar;Química Industrial Plastiforte Ltda;2025-01-06;2025-02-10;2025-02-08;65091.13;Pago
+545;Pagar;Polímeros Viamar Ltda;2025-01-07;2025-01-23;2025-01-23;73126.24;Pago
+546;Receber;Cosméticos Monte Azul Ltda;2025-01-08;2025-02-20;2025-02-16;211070.86;Pago
+547;Pagar;Química Industrial Mecânica Precisão Ltda;2025-01-09;2025-01-26;2025-01-25;66436.88;Pago
+548;Pagar;Insumos Plastiforte Ltda;2025-01-09;2025-02-13;2025-02-13;35839.38;Pago
+549;Receber;Cosméticos Aurora Sul Ltda;2025-01-09;2025-02-22;2025-02-06;228269.43;Pago
+550;Pagar;Insumos Rota Sul S.A.;2025-01-10;2025-02-01;2025-02-01;24792.86;Pago
+551;Receber;Cosméticos Aurora Sul Ltda;2025-01-10;2025-02-18;2025-02-07;167889.69;Pago
+552;Receber;Indústria Horizonte S.A.;2025-01-11;2025-02-18;2025-02-13;249977.95;Pago
+553;Pagar;Papéis e Caixas Tecnopol S.A.;2025-01-12;2025-01-30;2025-01-28;65638.16;Pago
+554;Receber;Distribuidora Aurora Sul Ltda;2025-01-14;2025-02-20;2025-02-08;261209.64;Pago
+555;Receber;Comércio Horizonte S.A.;2025-01-16;2025-02-09;2025-02-13;158310.51;Pago
+556;Pagar;Transportadora Delta Pack S.A.;2025-01-17;2025-02-05;2025-02-04;25444.58;Pago
+557;Receber;Atacadista Nova Era S.A.;2025-01-17;2025-02-10;2025-02-17;190167.00;Pago
+558;Receber;Cooperativa Santa Clara S.A.;2025-01-19;2025-02-22;2025-02-14;261121.87;Pago
+559;Receber;Química Aurora Sul Ltda;2025-01-19;2025-02-23;2025-02-10;210598.29;Pago
+560;Receber;Química Nova Era S.A.;2025-01-20;2025-02-09;2025-02-20;165960.90;Pago
+561;Receber;Laticínios Fronteira Ltda;2025-01-20;2025-02-20;2025-02-13;175813.15;Pago
+562;Receber;Química Monte Azul Ltda;2025-01-21;2025-02-05;2025-02-08;216763.43;Pago
+563;Receber;Atacadista Boa Vista Ltda;2025-01-21;2025-02-06;2025-02-13;201560.15;Pago
+564;Receber;Atacadista Boa Vista Ltda;2025-01-22;2025-02-15;2025-02-08;157258.02;Pago
+565;Receber;Cooperativa Planalto S.A.;2025-01-22;2025-02-20;2025-02-16;225923.22;Pago
+566;Pagar;Insumos Tecnopol S.A.;2025-01-22;2025-02-25;2025-02-24;80479.82;Pago
+567;Receber;Química Santa Clara S.A.;2025-01-23;2025-02-13;2025-02-08;165201.96;Pago
+568;Receber;Indústria Aurora Sul Ltda;2025-01-24;2025-02-07;2025-02-24;152430.84;Pago
+569;Receber;Alimentos Santa Clara S.A.;2025-01-24;2025-02-08;2025-02-07;239124.82;Pago
+570;Receber;Indústria Boa Vista Ltda;2025-01-24;2025-02-20;2025-02-13;223328.70;Pago
+571;Receber;Comércio Pioneira Ltda;2025-01-25;2025-02-12;2025-02-13;261395.91;Pago
+572;Pagar;Insumos Eletrovale Ltda;2025-01-25;2025-02-28;2025-02-26;58772.43;Pago
+573;Pagar;Logística Plastiforte Ltda;2025-01-25;2025-03-01;2025-03-01;18955.18;Pago
+574;Receber;Alimentos Nova Era S.A.;2025-01-26;2025-02-13;2025-02-07;184449.79;Pago
+575;Receber;Alimentos Horizonte S.A.;2025-01-26;2025-02-19;2025-02-05;233697.20;Pago
+576;Receber;Comércio Aurora Sul Ltda;2025-01-26;2025-02-19;2025-02-13;141504.92;Pago
+577;Pagar;Resinas Mecânica Precisão Ltda;2025-02-02;2025-03-06;2025-03-04;27686.65;Pago
+578;Receber;Bebidas Atlântico S.A.;2025-02-02;2025-03-23;2025-03-15;178417.49;Pago
+579;Receber;Atacadista Fronteira Ltda;2025-02-02;2025-03-24;2025-03-23;152416.70;Pago
+580;Receber;Alimentos Nova Era S.A.;2025-02-03;2025-02-12;2025-04-11;42330.28;Pago
+581;Receber;Bebidas Vale do Sol Ltda;2025-02-04;2025-02-18;2025-04-19;41308.72;Pago
+582;Pagar;Resinas Eletrovale Ltda;2025-02-04;2025-03-03;2025-03-02;63795.90;Pago
+583;Pagar;Insumos Eletrovale Ltda;2025-02-05;2025-03-05;2025-03-05;79746.24;Pago
+584;Pagar;Logística Mecânica Precisão Ltda;2025-02-05;2025-03-06;2025-03-06;79774.58;Pago
+585;Receber;Cooperativa Boa Vista Ltda;2025-02-05;2025-03-07;2025-03-15;212765.63;Pago
+586;Receber;Indústria Pioneira Ltda;2025-02-05;2025-03-08;2025-03-06;248672.56;Pago
+587;Receber;Comércio Aurora Sul Ltda;2025-02-05;2025-03-14;2025-03-08;239033.82;Pago
+588;Receber;Química Nova Era S.A.;2025-02-06;2025-02-10;2025-04-06;25740.14;Pago
+589;Pagar;Química Industrial Delta Pack S.A.;2025-02-06;2025-02-26;2025-02-24;89396.92;Pago
+590;Pagar;Transportadora Delta Pack S.A.;2025-02-06;2025-03-02;2025-03-02;37826.11;Pago
+591;Receber;Comércio Santa Clara S.A.;2025-02-07;2025-02-13;2025-04-13;32620.86;Pago
+592;Receber;Laticínios Pioneira Ltda;2025-02-07;2025-03-09;2025-03-07;155950.70;Pago
+593;Receber;Alimentos Nova Era S.A.;2025-02-08;2025-03-09;2025-03-15;165707.49;Pago
+594;Receber;Distribuidora Santa Clara S.A.;2025-02-08;2025-03-18;2025-03-22;174879.36;Pago
+595;Receber;Comércio Santa Clara S.A.;2025-02-10;2025-03-13;2025-03-09;204890.73;Pago
+596;Receber;Distribuidora Vale do Sol Ltda;2025-02-10;2025-03-15;2025-03-05;183130.90;Pago
+597;Receber;Alimentos Estrela do Norte S.A.;2025-02-11;2025-03-10;2025-03-17;251368.08;Pago
+598;Pagar;Sistemas Norte Sul Ltda;2025-02-12;2025-03-03;2025-03-02;13087.86;Pago
+599;Pagar;Manutenção Industrial Plastiforte Ltda;2025-02-12;2025-03-06;2025-03-05;13424.59;Pago
+600;Pagar;Insumos Plastiforte Ltda;2025-02-12;2025-03-09;2025-03-09;36697.22;Pago
+601;Receber;Distribuidora Fronteira Ltda;2025-02-12;2025-03-09;2025-03-14;187217.73;Pago
+602;Receber;Alimentos Estrela do Norte S.A.;2025-02-13;2025-03-08;2025-03-11;219066.82;Pago
+603;Receber;Bebidas Monte Azul Ltda;2025-02-14;2025-03-06;2025-03-08;195069.93;Pago
+604;Receber;Cooperativa Santa Clara S.A.;2025-02-14;2025-03-14;2025-03-23;204781.99;Pago
+605;Pagar;Polímeros Norte Sul Ltda;2025-02-15;2025-03-13;2025-03-11;17170.76;Pago
+606;Pagar;Insumos Tecnopol S.A.;2025-02-17;2025-03-05;2025-03-03;27956.40;Pago
+607;Receber;Indústria Aurora Sul Ltda;2025-02-17;2025-03-07;2025-03-11;188312.72;Pago
+608;Receber;Alimentos Aurora Sul Ltda;2025-02-18;2025-03-09;2025-03-17;235176.92;Pago
+609;Receber;Indústria Pioneira Ltda;2025-02-18;2025-03-14;2025-03-13;165334.28;Pago
+610;Pagar;Química Industrial Rota Sul S.A.;2025-02-20;2025-03-24;2025-03-24;90843.76;Pago
+611;Pagar;Resinas Mecânica Precisão Ltda;2025-02-20;2025-03-27;2025-03-27;85056.69;Pago
+612;Receber;Indústria Aurora Sul Ltda;2025-02-21;2025-03-07;2025-03-17;175658.46;Pago
+613;Receber;Indústria Monte Azul Ltda;2025-02-21;2025-03-09;2025-03-06;218258.23;Pago
+614;Receber;Alimentos Horizonte S.A.;2025-02-21;2025-03-10;2025-03-21;179288.84;Pago
+615;Receber;Cooperativa Vale do Sol Ltda;2025-02-21;2025-03-10;2025-03-08;194757.46;Pago
+616;Receber;Química Santa Clara S.A.;2025-02-21;2025-03-16;2025-03-18;232315.72;Pago
+617;Receber;Alimentos Atlântico S.A.;2025-02-22;2025-03-08;2025-03-15;211033.81;Pago
+618;Receber;Bebidas Fronteira Ltda;2025-02-22;2025-03-12;2025-03-17;212954.40;Pago
+619;Pagar;Logística Viamar Ltda;2025-02-22;2025-03-13;2025-03-12;45753.42;Pago
+620;Receber;Cosméticos Vale do Sol Ltda;2025-02-22;2025-03-21;2025-03-07;249706.65;Pago
+621;Receber;Comércio Santa Clara S.A.;2025-02-23;2025-03-12;2025-03-11;199203.03;Pago
+622;Pagar;Polímeros Viamar Ltda;2025-02-23;2025-03-17;2025-03-16;45230.46;Pago
+623;Receber;Alimentos Boa Vista Ltda;2025-02-24;2025-03-05;2025-03-09;149249.34;Pago
+624;Receber;Cosméticos Pioneira Ltda;2025-02-24;2025-03-18;2025-03-15;245722.32;Pago
+625;Pagar;Polímeros Plastiforte Ltda;2025-02-25;2025-03-25;2025-03-24;16678.89;Pago
+626;Receber;Alimentos Monte Azul Ltda;2025-02-26;2025-03-16;2025-03-09;225447.22;Pago
+627;Receber;Cooperativa Planalto S.A.;2025-02-26;2025-03-16;2025-03-18;157792.12;Pago
+628;Receber;Indústria Monte Azul Ltda;2025-02-26;2025-03-22;2025-03-13;159664.86;Pago
+629;Pagar;Papéis e Caixas Mecânica Precisão Ltda;2025-03-01;2025-04-02;2025-03-31;32375.66;Pago
+630;Pagar;Resinas Mecânica Precisão Ltda;2025-03-01;2025-04-04;2025-04-02;54171.99;Pago
+631;Receber;Distribuidora Monte Azul Ltda;2025-03-02;2025-03-17;2025-05-16;32728.83;Pago
+632;Receber;Cosméticos Vale do Sol Ltda;2025-03-02;2025-04-08;2025-04-22;240155.94;Pago
+633;Receber;Química Monte Azul Ltda;2025-03-02;2025-04-19;2025-04-08;249314.33;Pago
+634;Receber;Atacadista Aurora Sul Ltda;2025-03-02;2025-04-22;2025-04-09;214744.62;Pago
+635;Receber;Química Aurora Sul Ltda;2025-03-03;2025-03-17;2025-05-14;33445.36;Pago
+636;Pagar;Polímeros Tecnopol S.A.;2025-03-03;2025-03-22;2025-03-20;25492.70;Pago
+637;Receber;Distribuidora Monte Azul Ltda;2025-03-03;2025-04-20;2025-04-14;189251.41;Pago
+638;Pagar;Logística Mecânica Precisão Ltda;2025-03-04;2025-03-19;2025-03-19;92604.14;Pago
+639;Pagar;Transportadora Rota Sul S.A.;2025-03-04;2025-04-02;2025-04-02;48005.96;Pago
+640;Pagar;Química Industrial Rota Sul S.A.;2025-03-04;2025-04-07;2025-04-07;52051.17;Pago
+641;Receber;Cosméticos Santa Clara S.A.;2025-03-05;2025-03-17;2025-05-05;40301.32;Pago
+642;Receber;Alimentos Planalto S.A.;2025-03-05;2025-04-15;2025-04-16;229607.21;Pago
+643;Pagar;Energia Comercializadora Norte Sul Ltda;2025-03-06;2025-03-22;2025-03-22;69844.68;Pago
+644;Pagar;Manutenção Industrial Tecnopol S.A.;2025-03-06;2025-03-26;2025-03-26;58750.72;Pago
+645;Receber;Química Aurora Sul Ltda;2025-03-06;2025-04-14;2025-04-08;139334.59;Pago
+646;Receber;Cosméticos Aurora Sul Ltda;2025-03-06;2025-04-17;2025-04-18;203781.18;Pago
+647;Receber;Química Fronteira Ltda;2025-03-07;2025-03-12;2025-05-14;43524.49;Pago
+648;Pagar;Logística Viamar Ltda;2025-03-07;2025-04-02;2025-03-31;48382.57;Pago
+649;Receber;Laticínios Vale do Sol Ltda;2025-03-07;2025-04-08;2025-04-12;224229.94;Pago
+650;Receber;Cooperativa Fronteira Ltda;2025-03-07;2025-04-21;2025-04-14;140429.78;Pago
+651;Receber;Química Atlântico S.A.;2025-03-08;2025-04-06;2025-04-10;232721.58;Pago
+652;Receber;Cooperativa Aurora Sul Ltda;2025-03-09;2025-04-05;2025-04-22;227300.31;Pago
+653;Receber;Bebidas Pioneira Ltda;2025-03-09;2025-04-08;2025-04-20;165889.50;Pago
+654;Receber;Cosméticos Fronteira Ltda;2025-03-10;2025-04-24;2025-04-15;193357.33;Pago
+655;Pagar;Logística Plastiforte Ltda;2025-03-11;2025-04-04;2025-04-04;33405.53;Pago
+656;Receber;Atacadista Fronteira Ltda;2025-03-11;2025-04-06;2025-04-14;237250.36;Pago
+657;Receber;Química Planalto S.A.;2025-03-11;2025-04-10;2025-04-07;187803.10;Pago
+658;Receber;Comércio Estrela do Norte S.A.;2025-03-11;2025-04-20;2025-04-20;138474.93;Pago
+659;Receber;Laticínios Fronteira Ltda;2025-03-12;2025-04-07;2025-04-13;166423.77;Pago
+660;Receber;Bebidas Santa Clara S.A.;2025-03-12;2025-04-13;2025-04-17;181404.79;Pago
+661;Receber;Laticínios Nova Era S.A.;2025-03-12;2025-04-15;2025-04-11;210866.00;Pago
+662;Pagar;Energia Comercializadora Mecânica Precisão Ltda;2025-03-13;2025-03-30;2025-03-28;55527.90;Pago
+663;Receber;Bebidas Fronteira Ltda;2025-03-13;2025-04-06;2025-04-21;209940.05;Pago
+664;Pagar;Logística Plastiforte Ltda;2025-03-14;2025-04-13;2025-04-12;78331.16;Pago
+665;Receber;Comércio Pioneira Ltda;2025-03-14;2025-04-21;2025-04-16;255129.14;Pago
+666;Receber;Bebidas Fronteira Ltda;2025-03-15;2025-04-07;2025-04-14;213218.25;Pago
+667;Receber;Cosméticos Fronteira Ltda;2025-03-15;2025-04-13;2025-04-24;170614.46;Pago
+668;Receber;Distribuidora Santa Clara S.A.;2025-03-16;2025-04-21;2025-04-11;217778.49;Pago
+669;Receber;Indústria Nova Era S.A.;2025-03-19;2025-04-22;2025-04-08;227738.49;Pago
+670;Receber;Indústria Horizonte S.A.;2025-03-19;2025-04-23;2025-04-15;182808.75;Pago
+671;Receber;Comércio Aurora Sul Ltda;2025-03-20;2025-04-05;2025-04-11;250067.32;Pago
+672;Pagar;Energia Comercializadora Tecnopol S.A.;2025-03-21;2025-04-24;2025-04-22;83905.11;Pago
+673;Pagar;Sistemas Plastiforte Ltda;2025-03-22;2025-04-11;2025-04-11;60591.60;Pago
+674;Receber;Indústria Pioneira Ltda;2025-03-22;2025-04-11;2025-04-16;250171.20;Pago
+675;Receber;Cooperativa Monte Azul Ltda;2025-03-22;2025-04-14;2025-04-06;152131.97;Pago
+676;Pagar;Insumos Mecânica Precisão Ltda;2025-03-22;2025-04-17;2025-04-17;16595.39;Pago
+677;Pagar;Transportadora Norte Sul Ltda;2025-03-23;2025-04-14;2025-04-12;75870.57;Pago
+678;Receber;Alimentos Santa Clara S.A.;2025-03-24;2025-04-19;2025-04-07;138656.31;Pago
+679;Receber;Cosméticos Atlântico S.A.;2025-03-25;2025-04-07;2025-04-11;189800.10;Pago
+680;Receber;Alimentos Boa Vista Ltda;2025-03-26;2025-04-22;2025-04-24;239509.56;Pago
+681;Pagar;Logística Norte Sul Ltda;2025-04-01;2025-04-16;2025-04-15;51496.16;Pago
+682;Pagar;Logística Viamar Ltda;2025-04-01;2025-04-18;2025-04-18;60393.17;Pago
+683;Pagar;Transportadora Norte Sul Ltda;2025-04-01;2025-04-20;2025-04-18;61239.97;Pago
+684;Pagar;Resinas Delta Pack S.A.;2025-04-01;2025-05-01;2025-05-01;94406.82;Pago
+685;Receber;Atacadista Atlântico S.A.;2025-04-02;2025-04-18;2025-06-20;26640.34;Pago
+686;Receber;Alimentos Aurora Sul Ltda;2025-04-03;2025-05-16;2025-05-07;273406.29;Pago
+687;Receber;Bebidas Vale do Sol Ltda;2025-04-03;2025-05-19;2025-05-10;163466.99;Pago
+688;Pagar;Química Industrial Tecnopol S.A.;2025-04-04;2025-04-25;2025-04-23;22921.90;Pago
+689;Receber;Laticínios Planalto S.A.;2025-04-04;2025-05-17;2025-05-19;268547.53;Pago
+690;Receber;Cooperativa Boa Vista Ltda;2025-04-04;2025-05-18;2025-05-15;189464.01;Pago
+691;Receber;Comércio Atlântico S.A.;2025-04-05;2025-04-16;2025-06-07;39116.99;Pago
+692;Receber;Atacadista Pioneira Ltda;2025-04-05;2025-04-17;2025-06-09;44064.02;Pago
+693;Receber;Distribuidora Horizonte S.A.;2025-04-05;2025-05-10;2025-05-19;269948.71;Pago
+694;Receber;Cosméticos Planalto S.A.;2025-04-06;2025-05-06;2025-05-06;191319.55;Pago
+695;Receber;Cooperativa Aurora Sul Ltda;2025-04-07;2025-04-13;2025-06-12;48178.65;Pago
+696;Receber;Alimentos Boa Vista Ltda;2025-04-07;2025-05-22;2025-05-05;156501.38;Pago
+697;Receber;Química Boa Vista Ltda;2025-04-08;2025-05-20;2025-05-21;178878.41;Pago
+698;Pagar;Sistemas Tecnopol S.A.;2025-04-09;2025-04-30;2025-04-30;16517.89;Pago
+699;Receber;Bebidas Nova Era S.A.;2025-04-09;2025-05-05;2025-05-06;244394.16;Pago
+700;Receber;Indústria Nova Era S.A.;2025-04-12;2025-05-07;2025-05-09;157334.10;Pago
+701;Receber;Distribuidora Fronteira Ltda;2025-04-12;2025-05-09;2025-05-12;256714.30;Pago
+702;Receber;Cooperativa Pioneira Ltda;2025-04-12;2025-05-19;2025-05-18;220047.58;Pago
+703;Receber;Cosméticos Fronteira Ltda;2025-04-13;2025-05-14;2025-05-11;180026.56;Pago
+704;Pagar;Transportadora Norte Sul Ltda;2025-04-13;2025-05-16;2025-05-16;52121.84;Pago
+705;Receber;Distribuidora Atlântico S.A.;2025-04-13;2025-05-20;2025-05-18;165316.86;Pago
+706;Pagar;Papéis e Caixas Rota Sul S.A.;2025-04-14;2025-05-11;2025-05-09;14758.88;Pago
+707;Receber;Cooperativa Fronteira Ltda;2025-04-15;2025-05-12;2025-05-21;233769.77;Pago
+708;Receber;Química Estrela do Norte S.A.;2025-04-15;2025-05-13;2025-05-18;162590.71;Pago
+709;Receber;Química Fronteira Ltda;2025-04-15;2025-05-16;2025-05-06;167322.52;Pago
+710;Pagar;Transportadora Rota Sul S.A.;2025-04-15;2025-05-17;2025-05-17;87701.15;Pago
+711;Pagar;Energia Comercializadora Norte Sul Ltda;2025-04-16;2025-05-02;2025-05-01;66743.48;Pago
+712;Receber;Laticínios Horizonte S.A.;2025-04-16;2025-05-13;2025-05-23;188928.46;Pago
+713;Receber;Química Santa Clara S.A.;2025-04-16;2025-05-16;2025-05-14;196629.10;Pago
+714;Receber;Química Estrela do Norte S.A.;2025-04-17;2025-05-21;2025-05-20;179777.26;Pago
+715;Receber;Bebidas Aurora Sul Ltda;2025-04-18;2025-05-19;2025-05-11;191074.01;Pago
+716;Receber;Indústria Monte Azul Ltda;2025-04-19;2025-05-10;2025-05-21;152308.66;Pago
+717;Pagar;Resinas Eletrovale Ltda;2025-04-19;2025-05-17;2025-05-15;65980.39;Pago
+718;Receber;Cosméticos Aurora Sul Ltda;2025-04-19;2025-05-21;2025-05-09;209115.54;Pago
+719;Pagar;Sistemas Tecnopol S.A.;2025-04-20;2025-05-20;2025-05-20;82280.49;Pago
+720;Pagar;Insumos Rota Sul S.A.;2025-04-21;2025-05-06;2025-05-05;21012.29;Pago
+721;Pagar;Energia Comercializadora Eletrovale Ltda;2025-04-21;2025-05-07;2025-05-05;33399.35;Pago
+722;Receber;Química Nova Era S.A.;2025-04-21;2025-05-13;2025-05-19;234736.12;Pago
+723;Pagar;Energia Comercializadora Delta Pack S.A.;2025-04-21;2025-05-19;2025-05-18;80858.11;Pago
+724;Receber;Laticínios Planalto S.A.;2025-04-22;2025-05-24;2025-05-11;235155.50;Pago
+725;Receber;Alimentos Nova Era S.A.;2025-04-23;2025-05-13;2025-05-16;250398.54;Pago
+726;Receber;Indústria Nova Era S.A.;2025-04-23;2025-05-22;2025-05-23;196548.35;Pago
+727;Receber;Química Estrela do Norte S.A.;2025-04-24;2025-05-07;2025-05-12;191100.50;Pago
+728;Receber;Química Horizonte S.A.;2025-04-24;2025-05-12;2025-05-08;241113.19;Pago
+729;Receber;Comércio Vale do Sol Ltda;2025-04-24;2025-05-18;2025-05-08;158394.11;Pago
+730;Receber;Cooperativa Pioneira Ltda;2025-04-25;2025-05-15;2025-05-18;229612.53;Pago
+731;Receber;Alimentos Atlântico S.A.;2025-04-25;2025-05-17;2025-05-14;176240.52;Pago
+732;Pagar;Insumos Mecânica Precisão Ltda;2025-04-25;2025-05-25;2025-05-24;76566.90;Pago
+733;Pagar;Transportadora Mecânica Precisão Ltda;2025-05-01;2025-05-22;2025-05-22;27110.32;Pago
+734;Pagar;Logística Delta Pack S.A.;2025-05-02;2025-05-17;2025-05-16;51322.32;Pago
+735;Receber;Cosméticos Pioneira Ltda;2025-05-03;2025-05-10;2025-07-06;46708.57;Pago
+736;Receber;Comércio Estrela do Norte S.A.;2025-05-03;2025-05-16;2025-07-15;50689.27;Pago
+737;Pagar;Logística Delta Pack S.A.;2025-05-03;2025-05-23;2025-05-23;56228.71;Pago
+738;Receber;Cosméticos Estrela do Norte S.A.;2025-05-03;2025-06-10;2025-06-15;186431.24;Pago
+739;Receber;Atacadista Monte Azul Ltda;2025-05-04;2025-05-10;2025-07-16;30815.93;Pago
+740;Receber;Cooperativa Vale do Sol Ltda;2025-05-04;2025-06-09;2025-06-15;198931.89;Pago
+741;Receber;Laticínios Boa Vista Ltda;2025-05-04;2025-06-13;2025-06-17;227236.81;Pago
+742;Pagar;Logística Plastiforte Ltda;2025-05-05;2025-06-01;2025-05-30;53780.50;Pago
+743;Receber;Cosméticos Planalto S.A.;2025-05-05;2025-06-21;2025-06-14;242395.27;Pago
+744;Receber;Indústria Monte Azul Ltda;2025-05-07;2025-05-10;2025-07-18;37786.23;Pago
+745;Receber;Laticínios Planalto S.A.;2025-05-07;2025-06-17;2025-06-17;204303.78;Pago
+746;Receber;Indústria Horizonte S.A.;2025-05-08;2025-06-06;2025-06-06;190618.43;Pago
+747;Receber;Laticínios Boa Vista Ltda;2025-05-08;2025-06-10;2025-06-10;245734.37;Pago
+748;Receber;Bebidas Vale do Sol Ltda;2025-05-08;2025-06-14;2025-06-22;228408.29;Pago
+749;Pagar;Insumos Norte Sul Ltda;2025-05-09;2025-05-30;2025-05-29;55499.26;Pago
+750;Receber;Alimentos Nova Era S.A.;2025-05-09;2025-06-11;2025-06-16;141512.58;Pago
+751;Receber;Atacadista Horizonte S.A.;2025-05-09;2025-06-12;2025-06-10;233989.59;Pago
+752;Receber;Distribuidora Estrela do Norte S.A.;2025-05-09;2025-06-23;2025-06-22;178104.60;Pago
+753;Pagar;Papéis e Caixas Norte Sul Ltda;2025-05-10;2025-05-30;2025-05-28;78083.30;Pago
+754;Receber;Atacadista Fronteira Ltda;2025-05-10;2025-06-16;2025-06-14;224604.54;Pago
+755;Pagar;Energia Comercializadora Viamar Ltda;2025-05-12;2025-06-12;2025-06-12;53890.84;Pago
+756;Receber;Agroindustrial Serra Verde Ltda;2025-05-12;2025-06-19;;16145.25;Vencido
+757;Pagar;Papéis e Caixas Rota Sul S.A.;2025-05-13;2025-06-02;2025-06-02;71782.12;Pago
+758;Receber;Agroindustrial Serra Verde Ltda;2025-05-13;2025-06-13;;10495.58;Vencido
+759;Pagar;Sistemas Viamar Ltda;2025-05-14;2025-06-03;2025-06-02;43743.26;Pago
+760;Receber;Agroindustrial Serra Verde Ltda;2025-05-14;2025-06-19;;10865.74;Vencido
+761;Receber;Cosméticos Pioneira Ltda;2025-05-14;2025-06-21;2025-06-08;250668.24;Pago
+762;Receber;Química Aurora Sul Ltda;2025-05-15;2025-06-08;2025-06-21;205382.19;Pago
+763;Receber;Indústria Planalto S.A.;2025-05-15;2025-06-12;2025-06-12;225852.35;Pago
+764;Receber;Alimentos Santa Clara S.A.;2025-05-15;2025-06-22;2025-06-10;244198.00;Pago
+765;Receber;Distribuidora Boa Vista Ltda;2025-05-16;2025-06-15;2025-06-15;165071.53;Pago
+766;Receber;Cosméticos Nova Era S.A.;2025-05-16;2025-06-24;2025-06-18;140004.00;Pago
+767;Receber;Laticínios Estrela do Norte S.A.;2025-05-17;2025-06-20;2025-06-15;252984.80;Pago
+768;Receber;Cooperativa Boa Vista Ltda;2025-05-18;2025-06-05;2025-06-24;247112.49;Pago
+769;Pagar;Transportadora Delta Pack S.A.;2025-05-18;2025-06-21;2025-06-19;41202.66;Pago
+770;Pagar;Resinas Rota Sul S.A.;2025-05-19;2025-06-13;2025-06-12;70240.69;Pago
+771;Receber;Distribuidora Pioneira Ltda;2025-05-19;2025-06-23;2025-06-20;136770.93;Pago
+772;Pagar;Manutenção Industrial Norte Sul Ltda;2025-05-20;2025-06-06;2025-06-05;55350.34;Pago
+773;Receber;Indústria Santa Clara S.A.;2025-05-20;2025-06-07;2025-06-22;230929.60;Pago
+774;Receber;Indústria Horizonte S.A.;2025-05-21;2025-06-15;2025-06-19;155347.68;Pago
+775;Receber;Atacadista Pioneira Ltda;2025-05-21;2025-06-16;2025-06-13;155740.55;Pago
+776;Receber;Agroindustrial Serra Verde Ltda;2025-05-22;2025-06-14;;12493.43;Vencido
+777;Receber;Atacadista Horizonte S.A.;2025-05-22;2025-06-16;2025-06-13;176248.37;Pago
+778;Receber;Indústria Santa Clara S.A.;2025-05-22;2025-06-19;2025-06-05;149511.23;Pago
+779;Receber;Laticínios Estrela do Norte S.A.;2025-05-22;2025-06-19;2025-06-13;227453.89;Pago
+780;Receber;Alimentos Santa Clara S.A.;2025-05-24;2025-06-05;2025-06-10;227215.80;Pago
+781;Pagar;Manutenção Industrial Eletrovale Ltda;2025-05-24;2025-06-09;2025-06-08;52272.16;Pago
+782;Receber;Cosméticos Santa Clara S.A.;2025-05-24;2025-06-21;2025-06-18;172546.72;Pago
+783;Pagar;Manutenção Industrial Tecnopol S.A.;2025-05-25;2025-06-13;2025-06-11;77400.56;Pago
+784;Receber;Distribuidora Planalto S.A.;2025-05-25;2025-06-14;2025-06-18;226543.29;Pago
+785;Pagar;Polímeros Delta Pack S.A.;2025-05-25;2025-06-25;2025-06-25;22249.71;Pago
+786;Pagar;Logística Viamar Ltda;2025-05-25;2025-06-29;2025-06-29;88689.87;Pago
+787;Receber;Comércio Boa Vista Ltda;2025-05-26;2025-06-20;2025-06-19;241514.14;Pago
+788;Receber;Química Santa Clara S.A.;2025-05-26;2025-06-21;2025-06-24;162198.03;Pago
+789;Receber;Agroindustrial Serra Verde Ltda;2025-06-03;2025-06-10;2025-08-15;30409.95;Pago
+790;Receber;Laticínios Estrela do Norte S.A.;2025-06-03;2025-07-15;2025-07-18;188057.45;Pago
+791;Pagar;Resinas Plastiforte Ltda;2025-06-04;2025-06-24;2025-06-24;47051.71;Pago
+792;Receber;Atacadista Monte Azul Ltda;2025-06-04;2025-07-06;2025-07-22;190777.21;Pago
+793;Receber;Indústria Santa Clara S.A.;2025-06-04;2025-07-12;2025-07-05;256632.72;Pago
+794;Receber;Atacadista Fronteira Ltda;2025-06-04;2025-07-20;2025-07-05;238868.79;Pago
+795;Receber;Agroindustrial Serra Verde Ltda;2025-06-05;2025-06-14;2025-08-17;30806.72;Pago
+796;Receber;Laticínios Monte Azul Ltda;2025-06-05;2025-07-07;2025-07-18;213089.58;Pago
+797;Pagar;Logística Delta Pack S.A.;2025-06-05;2025-07-10;2025-07-08;57757.61;Pago
+798;Pagar;Energia Comercializadora Plastiforte Ltda;2025-06-06;2025-06-30;2025-06-30;41409.89;Pago
+799;Receber;Distribuidora Vale do Sol Ltda;2025-06-06;2025-07-05;2025-07-18;215387.93;Pago
+800;Receber;Alimentos Horizonte S.A.;2025-06-06;2025-07-08;2025-07-24;143314.68;Pago
+801;Receber;Cooperativa Monte Azul Ltda;2025-06-06;2025-07-10;2025-07-24;260714.36;Pago
+802;Receber;Cosméticos Santa Clara S.A.;2025-06-06;2025-07-21;2025-07-23;178971.59;Pago
+803;Receber;Alimentos Estrela do Norte S.A.;2025-06-06;2025-07-22;2025-07-05;167471.38;Pago
+804;Pagar;Polímeros Mecânica Precisão Ltda;2025-06-07;2025-06-27;2025-06-27;68786.66;Pago
+805;Receber;Bebidas Monte Azul Ltda;2025-06-07;2025-07-05;2025-07-11;148770.50;Pago
+806;Receber;Atacadista Nova Era S.A.;2025-06-07;2025-07-08;2025-07-18;236616.64;Pago
+807;Receber;Distribuidora Santa Clara S.A.;2025-06-07;2025-07-11;2025-07-13;249426.03;Pago
+808;Receber;Agroindustrial Serra Verde Ltda;2025-06-08;2025-06-12;2025-08-17;43408.80;Pago
+809;Receber;Agroindustrial Serra Verde Ltda;2025-06-08;2025-06-18;2025-08-15;43374.53;Pago
+810;Pagar;Transportadora Mecânica Precisão Ltda;2025-06-08;2025-07-11;2025-07-11;35119.14;Pago
+811;Receber;Alimentos Monte Azul Ltda;2025-06-08;2025-07-13;2025-07-10;154443.07;Pago
+812;Pagar;Transportadora Rota Sul S.A.;2025-06-09;2025-07-02;2025-06-30;61017.84;Pago
+813;Pagar;Resinas Tecnopol S.A.;2025-06-09;2025-07-10;2025-07-08;65856.17;Pago
+814;Receber;Alimentos Atlântico S.A.;2025-06-09;2025-07-13;2025-07-09;161654.44;Pago
+815;Receber;Alimentos Santa Clara S.A.;2025-06-09;2025-07-13;2025-07-15;205322.15;Pago
+816;Pagar;Química Industrial Delta Pack S.A.;2025-06-10;2025-06-26;2025-06-26;92216.01;Pago
+817;Pagar;Manutenção Industrial Norte Sul Ltda;2025-06-10;2025-06-27;2025-06-25;90710.87;Pago
+818;Pagar;Transportadora Mecânica Precisão Ltda;2025-06-10;2025-07-10;2025-07-09;30011.57;Pago
+819;Receber;Alimentos Nova Era S.A.;2025-06-11;2025-07-06;2025-07-14;172098.48;Pago
+820;Receber;Atacadista Pioneira Ltda;2025-06-11;2025-07-11;2025-07-15;169564.68;Pago
+821;Pagar;Energia Comercializadora Plastiforte Ltda;2025-06-12;2025-07-15;2025-07-15;45965.75;Pago
+822;Receber;Comércio Boa Vista Ltda;2025-06-12;2025-07-20;2025-07-15;249810.28;Pago
+823;Receber;Cooperativa Pioneira Ltda;2025-06-12;2025-07-21;2025-07-12;228246.23;Pago
+824;Pagar;Transportadora Plastiforte Ltda;2025-06-14;2025-07-19;2025-07-18;78097.64;Pago
+825;Receber;Comércio Atlântico S.A.;2025-06-15;2025-07-15;2025-07-16;237389.74;Pago
+826;Receber;Atacadista Nova Era S.A.;2025-06-15;2025-07-18;2025-07-18;246443.32;Pago
+827;Receber;Laticínios Santa Clara S.A.;2025-06-16;2025-07-17;2025-07-13;238867.26;Pago
+828;Receber;Distribuidora Horizonte S.A.;2025-06-17;2025-07-08;2025-07-19;161769.29;Pago
+829;Receber;Cooperativa Aurora Sul Ltda;2025-06-18;2025-07-06;2025-07-07;247542.46;Pago
+830;Pagar;Sistemas Mecânica Precisão Ltda;2025-06-18;2025-07-19;2025-07-19;88700.30;Pago
+831;Receber;Cosméticos Vale do Sol Ltda;2025-06-20;2025-07-19;2025-07-17;217260.54;Pago
+832;Receber;Cooperativa Atlântico S.A.;2025-06-20;2025-07-20;2025-07-08;173145.44;Pago
+833;Receber;Cosméticos Pioneira Ltda;2025-06-22;2025-07-12;2025-07-20;170033.35;Pago
+834;Receber;Atacadista Horizonte S.A.;2025-06-23;2025-07-06;2025-07-16;179283.48;Pago
+835;Pagar;Transportadora Delta Pack S.A.;2025-06-23;2025-07-18;2025-07-16;67655.43;Pago
+836;Receber;Comércio Vale do Sol Ltda;2025-06-23;2025-07-19;2025-07-09;248737.52;Pago
+837;Pagar;Química Industrial Mecânica Precisão Ltda;2025-06-24;2025-07-20;2025-07-18;76443.15;Pago
+838;Receber;Laticínios Planalto S.A.;2025-06-25;2025-07-05;2025-07-15;239195.62;Pago
+839;Pagar;Resinas Norte Sul Ltda;2025-06-25;2025-07-14;2025-07-14;81730.21;Pago
+840;Receber;Alimentos Fronteira Ltda;2025-06-25;2025-07-19;2025-07-17;163760.46;Pago
+841;Receber;Agroindustrial Serra Verde Ltda;2025-07-02;2025-07-12;2025-09-08;50714.53;Pago
+842;Receber;Indústria Vale do Sol Ltda;2025-07-02;2025-08-09;2025-08-14;197231.00;Pago
+843;Receber;Indústria Vale do Sol Ltda;2025-07-02;2025-08-12;2025-08-17;190485.03;Pago
+844;Receber;Agroindustrial Serra Verde Ltda;2025-07-03;2025-07-11;2025-09-18;45989.72;Pago
+845;Pagar;Polímeros Mecânica Precisão Ltda;2025-07-04;2025-07-20;2025-07-18;33624.73;Pago
+846;Pagar;Papéis e Caixas Tecnopol S.A.;2025-07-04;2025-07-21;2025-07-21;65221.20;Pago
+847;Receber;Química Fronteira Ltda;2025-07-04;2025-08-24;2025-08-06;206590.71;Pago
+848;Pagar;Papéis e Caixas Viamar Ltda;2025-07-05;2025-08-08;2025-08-06;43606.39;Pago
+849;Receber;Atacadista Santa Clara S.A.;2025-07-05;2025-08-16;2025-08-24;193910.36;Pago
+850;Receber;Distribuidora Santa Clara S.A.;2025-07-05;2025-08-19;2025-08-22;269281.04;Pago
+851;Receber;Laticínios Estrela do Norte S.A.;2025-07-05;2025-08-19;2025-08-23;254148.34;Pago
+852;Receber;Alimentos Pioneira Ltda;2025-07-05;2025-08-22;2025-08-24;209040.27;Pago
+853;Pagar;Insumos Mecânica Precisão Ltda;2025-07-06;2025-07-27;2025-07-25;40565.13;Pago
+854;Receber;Agroindustrial Serra Verde Ltda;2025-07-07;2025-07-15;2025-09-13;41124.53;Pago
+855;Receber;Agroindustrial Serra Verde Ltda;2025-07-07;2025-07-17;2025-09-10;34171.22;Pago
+856;Pagar;Energia Comercializadora Eletrovale Ltda;2025-07-07;2025-07-23;2025-07-21;91078.13;Pago
+857;Pagar;Polímeros Eletrovale Ltda;2025-07-08;2025-07-25;2025-07-24;62337.34;Pago
+858;Pagar;Sistemas Viamar Ltda;2025-07-08;2025-08-03;2025-08-01;73078.99;Pago
+859;Pagar;Química Industrial Plastiforte Ltda;2025-07-08;2025-08-06;2025-08-04;77004.14;Pago
+860;Receber;Distribuidora Santa Clara S.A.;2025-07-08;2025-08-17;2025-08-06;246846.40;Pago
+861;Receber;Atacadista Vale do Sol Ltda;2025-07-09;2025-08-07;2025-08-13;258347.62;Pago
+862;Pagar;Papéis e Caixas Mecânica Precisão Ltda;2025-07-09;2025-08-09;2025-08-09;70258.99;Pago
+863;Receber;Laticínios Planalto S.A.;2025-07-09;2025-08-17;2025-08-13;169427.47;Pago
+864;Pagar;Logística Norte Sul Ltda;2025-07-11;2025-08-06;2025-08-05;87773.49;Pago
+865;Receber;Cosméticos Estrela do Norte S.A.;2025-07-11;2025-08-10;2025-08-22;256953.23;Pago
+866;Pagar;Papéis e Caixas Tecnopol S.A.;2025-07-12;2025-08-01;2025-07-30;31559.08;Pago
+867;Pagar;Polímeros Rota Sul S.A.;2025-07-12;2025-08-02;2025-08-02;27069.11;Pago
+868;Receber;Química Estrela do Norte S.A.;2025-07-12;2025-08-05;2025-08-15;147212.06;Pago
+869;Receber;Atacadista Boa Vista Ltda;2025-07-12;2025-08-19;2025-08-16;174473.21;Pago
+870;Pagar;Manutenção Industrial Tecnopol S.A.;2025-07-13;2025-08-02;2025-08-01;46801.44;Pago
+871;Receber;Atacadista Pioneira Ltda;2025-07-13;2025-08-05;2025-08-06;213995.01;Pago
+872;Receber;Indústria Horizonte S.A.;2025-07-15;2025-08-20;2025-08-15;158638.70;Pago
+873;Receber;Bebidas Santa Clara S.A.;2025-07-16;2025-08-05;2025-08-05;210076.40;Pago
+874;Receber;Atacadista Fronteira Ltda;2025-07-16;2025-08-08;2025-08-17;213508.02;Pago
+875;Receber;Bebidas Estrela do Norte S.A.;2025-07-16;2025-08-24;2025-08-21;263040.46;Pago
+876;Receber;Cooperativa Horizonte S.A.;2025-07-17;2025-08-12;2025-08-17;195480.20;Pago
+877;Receber;Comércio Horizonte S.A.;2025-07-17;2025-08-13;2025-08-07;213739.84;Pago
+878;Receber;Bebidas Santa Clara S.A.;2025-07-18;2025-08-05;2025-08-19;196680.84;Pago
+879;Receber;Cosméticos Horizonte S.A.;2025-07-18;2025-08-06;2025-08-16;259515.49;Pago
+880;Receber;Distribuidora Pioneira Ltda;2025-07-18;2025-08-09;2025-08-22;230282.47;Pago
+881;Receber;Cosméticos Boa Vista Ltda;2025-07-18;2025-08-16;2025-08-05;237187.72;Pago
+882;Pagar;Resinas Viamar Ltda;2025-07-19;2025-08-08;2025-08-06;32717.09;Pago
+883;Receber;Atacadista Nova Era S.A.;2025-07-19;2025-08-23;2025-08-06;149125.04;Pago
+884;Receber;Química Vale do Sol Ltda;2025-07-20;2025-08-20;2025-08-05;160757.21;Pago
+885;Receber;Química Boa Vista Ltda;2025-07-20;2025-08-21;2025-08-24;247797.57;Pago
+886;Receber;Atacadista Vale do Sol Ltda;2025-07-21;2025-08-12;2025-08-13;216436.88;Pago
+887;Pagar;Transportadora Delta Pack S.A.;2025-07-22;2025-08-09;2025-08-07;59795.09;Pago
+888;Receber;Comércio Horizonte S.A.;2025-07-23;2025-08-12;2025-08-17;191189.47;Pago
+889;Receber;Indústria Estrela do Norte S.A.;2025-07-23;2025-08-22;2025-08-07;147046.47;Pago
+890;Receber;Distribuidora Santa Clara S.A.;2025-07-24;2025-08-06;2025-08-12;187082.86;Pago
+891;Pagar;Resinas Eletrovale Ltda;2025-07-24;2025-08-16;2025-08-16;92980.57;Pago
+892;Receber;Indústria Aurora Sul Ltda;2025-07-25;2025-08-10;2025-08-10;235901.18;Pago
+893;Pagar;Papéis e Caixas Rota Sul S.A.;2025-08-02;2025-08-23;2025-08-22;14603.56;Pago
+894;Receber;Atacadista Monte Azul Ltda;2025-08-02;2025-09-23;2025-09-15;261245.27;Pago
+895;Receber;Agroindustrial Serra Verde Ltda;2025-08-03;2025-08-13;2025-10-15;46892.38;Pago
+896;Pagar;Logística Norte Sul Ltda;2025-08-03;2025-09-05;2025-09-05;77518.88;Pago
+897;Pagar;Química Industrial Viamar Ltda;2025-08-03;2025-09-05;2025-09-05;44535.18;Pago
+898;Receber;Laticínios Planalto S.A.;2025-08-03;2025-09-05;2025-09-15;233798.19;Pago
+899;Receber;Química Planalto S.A.;2025-08-03;2025-09-05;2025-09-14;190050.54;Pago
+900;Receber;Bebidas Pioneira Ltda;2025-08-03;2025-09-13;2025-09-19;165073.81;Pago
+901;Receber;Comércio Monte Azul Ltda;2025-08-03;2025-09-14;2025-09-18;171634.94;Pago
+902;Receber;Laticínios Atlântico S.A.;2025-08-03;2025-09-18;2025-09-15;196957.05;Pago
+903;Receber;Química Boa Vista Ltda;2025-08-03;2025-09-23;2025-09-10;275340.12;Pago
+904;Pagar;Insumos Delta Pack S.A.;2025-08-04;2025-09-03;2025-09-02;84387.40;Pago
+905;Pagar;Insumos Delta Pack S.A.;2025-08-05;2025-09-08;2025-09-06;84542.14;Pago
+906;Receber;Alimentos Monte Azul Ltda;2025-08-05;2025-09-16;2025-09-19;156034.88;Pago
+907;Receber;Agroindustrial Serra Verde Ltda;2025-08-06;2025-08-13;2025-10-07;53509.02;Pago
+908;Receber;Agroindustrial Serra Verde Ltda;2025-08-06;2025-08-13;2025-10-20;52075.69;Pago
+909;Receber;Bebidas Vale do Sol Ltda;2025-08-06;2025-09-05;2025-09-06;244106.15;Pago
+910;Receber;Atacadista Estrela do Norte S.A.;2025-08-06;2025-09-19;2025-09-10;161429.98;Pago
+911;Receber;Agroindustrial Serra Verde Ltda;2025-08-07;2025-08-13;2025-10-20;37522.91;Pago
+912;Pagar;Energia Comercializadora Plastiforte Ltda;2025-08-09;2025-09-13;2025-09-12;56608.85;Pago
+913;Pagar;Insumos Rota Sul S.A.;2025-08-10;2025-09-11;2025-09-10;24047.42;Pago
+914;Receber;Distribuidora Pioneira Ltda;2025-08-11;2025-09-08;2025-09-08;179278.25;Pago
+915;Pagar;Transportadora Norte Sul Ltda;2025-08-11;2025-09-15;2025-09-14;54004.20;Pago
+916;Receber;Laticínios Atlântico S.A.;2025-08-11;2025-09-16;2025-09-20;200380.05;Pago
+917;Receber;Agroindustrial Serra Verde Ltda;2025-08-11;2025-10-09;;14678.33;Vencido
+918;Receber;Agroindustrial Serra Verde Ltda;2025-08-11;2025-10-12;;19426.73;Vencido
+919;Receber;Cosméticos Aurora Sul Ltda;2025-08-12;2025-09-08;2025-09-15;159394.28;Pago
+920;Receber;Cosméticos Horizonte S.A.;2025-08-12;2025-09-08;2025-09-17;208723.44;Pago
+921;Pagar;Química Industrial Tecnopol S.A.;2025-08-12;2025-09-15;2025-09-14;65523.85;Pago
+922;Pagar;Resinas Norte Sul Ltda;2025-08-13;2025-08-30;2025-08-29;19883.82;Pago
+923;Pagar;Resinas Eletrovale Ltda;2025-08-13;2025-09-04;2025-09-03;54108.25;Pago
+924;Receber;Alimentos Vale do Sol Ltda;2025-08-13;2025-09-05;2025-09-24;229009.12;Pago
+925;Receber;Atacadista Planalto S.A.;2025-08-15;2025-09-16;2025-09-24;228384.28;Pago
+926;Receber;Química Santa Clara S.A.;2025-08-15;2025-09-16;2025-09-09;219665.67;Pago
+927;Pagar;Papéis e Caixas Viamar Ltda;2025-08-16;2025-09-05;2025-09-05;59187.31;Pago
+928;Receber;Distribuidora Estrela do Norte S.A.;2025-08-17;2025-09-15;2025-09-15;256746.50;Pago
+929;Receber;Laticínios Aurora Sul Ltda;2025-08-17;2025-09-20;2025-09-06;235350.17;Pago
+930;Receber;Indústria Atlântico S.A.;2025-08-18;2025-09-07;2025-09-24;214042.45;Pago
+931;Pagar;Sistemas Delta Pack S.A.;2025-08-18;2025-09-10;2025-09-09;77346.80;Pago
+932;Receber;Cooperativa Aurora Sul Ltda;2025-08-18;2025-09-14;2025-09-05;206442.70;Pago
+933;Receber;Alimentos Vale do Sol Ltda;2025-08-18;2025-10-10;;5729.74;Vencido
+934;Receber;Alimentos Boa Vista Ltda;2025-08-19;2025-09-12;2025-09-17;222887.09;Pago
+935;Receber;Indústria Horizonte S.A.;2025-08-19;2025-09-16;2025-09-12;259645.24;Pago
+936;Receber;Bebidas Vale do Sol Ltda;2025-08-19;2025-09-18;2025-09-10;193041.91;Pago
+937;Receber;Agroindustrial Serra Verde Ltda;2025-08-19;2025-10-17;;20894.94;Vencido
+938;Receber;Indústria Aurora Sul Ltda;2025-08-20;2025-10-23;;9270.26;Vencido
+939;Receber;Atacadista Estrela do Norte S.A.;2025-08-21;2025-09-22;2025-09-11;183944.15;Pago
+940;Receber;Laticínios Horizonte S.A.;2025-08-22;2025-09-12;2025-09-21;207596.58;Pago
+941;Receber;Bebidas Planalto S.A.;2025-08-22;2025-09-15;2025-09-06;225586.41;Pago
+942;Pagar;Química Industrial Delta Pack S.A.;2025-08-23;2025-09-18;2025-09-17;16669.43;Pago
+943;Pagar;Polímeros Plastiforte Ltda;2025-08-23;2025-09-21;2025-09-21;22963.48;Pago
+944;Pagar;Resinas Norte Sul Ltda;2025-08-23;2025-09-23;2025-09-22;21873.95;Pago
+945;Receber;Distribuidora Estrela do Norte S.A.;2025-08-25;2025-09-15;2025-09-07;199836.78;Pago
+946;Receber;Cooperativa Nova Era S.A.;2025-08-25;2025-09-23;2025-09-07;253238.66;Pago
+947;Receber;Atacadista Estrela do Norte S.A.;2025-08-26;2025-09-17;2025-09-13;159093.66;Pago
+948;Receber;Distribuidora Santa Clara S.A.;2025-08-26;2025-09-18;2025-09-05;207002.31;Pago
+949;Receber;Comércio Atlântico S.A.;2025-08-26;2025-09-23;2025-09-16;174329.69;Pago
+950;Pagar;Energia Comercializadora Plastiforte Ltda;2025-09-01;2025-09-17;2025-09-16;59508.63;Pago
+951;Receber;Atacadista Monte Azul Ltda;2025-09-03;2025-10-05;2025-10-11;144428.51;Pago
+952;Receber;Cosméticos Pioneira Ltda;2025-09-03;2025-10-11;2025-10-12;151670.28;Pago
+953;Receber;Laticínios Fronteira Ltda;2025-09-03;2025-10-18;2025-10-20;232436.99;Pago
+954;Pagar;Sistemas Norte Sul Ltda;2025-09-04;2025-09-26;2025-09-25;29812.67;Pago
+955;Receber;Distribuidora Boa Vista Ltda;2025-09-04;2025-10-07;2025-10-09;224840.34;Pago
+956;Receber;Cooperativa Planalto S.A.;2025-09-04;2025-10-14;2025-10-12;234015.48;Pago
+957;Receber;Agroindustrial Serra Verde Ltda;2025-09-05;2025-09-13;2025-11-07;50789.16;Pago
+958;Receber;Cosméticos Nova Era S.A.;2025-09-05;2025-10-23;2025-10-11;239364.13;Pago
+959;Receber;Agroindustrial Serra Verde Ltda;2025-09-06;2025-09-10;2025-11-05;46473.60;Pago
+960;Receber;Agroindustrial Serra Verde Ltda;2025-09-06;2025-09-18;2025-11-14;42573.51;Pago
+961;Pagar;Papéis e Caixas Rota Sul S.A.;2025-09-06;2025-10-02;2025-10-02;88773.26;Pago
+962;Receber;Cosméticos Estrela do Norte S.A.;2025-09-06;2025-10-06;2025-10-22;233874.97;Pago
+963;Receber;Comércio Boa Vista Ltda;2025-09-06;2025-10-07;2025-10-22;220190.66;Pago
+964;Receber;Agroindustrial Serra Verde Ltda;2025-09-07;2025-09-10;2025-11-18;58163.73;Pago
+965;Receber;Distribuidora Boa Vista Ltda;2025-09-07;2025-10-07;2025-10-15;256462.04;Pago
+966;Receber;Comércio Monte Azul Ltda;2025-09-07;2025-10-08;2025-10-06;258950.59;Pago
+967;Receber;Comércio Horizonte S.A.;2025-09-07;2025-10-16;2025-10-07;222691.30;Pago
+968;Receber;Comércio Horizonte S.A.;2025-09-07;2025-10-18;2025-10-21;157037.12;Pago
+969;Receber;Cooperativa Nova Era S.A.;2025-09-08;2025-10-06;2025-10-13;173834.69;Pago
+970;Pagar;Logística Eletrovale Ltda;2025-09-08;2025-10-07;2025-10-07;62254.98;Pago
+971;Receber;Indústria Planalto S.A.;2025-09-08;2025-10-16;2025-10-19;163160.45;Pago
+972;Pagar;Sistemas Viamar Ltda;2025-09-09;2025-10-04;2025-10-04;26531.71;Pago
+973;Receber;Indústria Aurora Sul Ltda;2025-09-09;2025-10-09;2025-10-21;150365.35;Pago
+974;Receber;Alimentos Atlântico S.A.;2025-09-11;2025-10-14;2025-10-23;212370.90;Pago
+975;Receber;Alimentos Pioneira Ltda;2025-09-11;2025-10-21;2025-10-15;201583.88;Pago
+976;Receber;Alimentos Monte Azul Ltda;2025-09-11;2025-10-22;2025-10-12;253600.99;Pago
+977;Receber;Agroindustrial Serra Verde Ltda;2025-09-11;2025-11-08;;29486.63;Vencido
+978;Receber;Agroindustrial Serra Verde Ltda;2025-09-11;2025-11-15;;23221.48;Vencido
+979;Pagar;Polímeros Mecânica Precisão Ltda;2025-09-12;2025-09-27;2025-09-27;29806.34;Pago
+980;Pagar;Energia Comercializadora Mecânica Precisão Ltda;2025-09-12;2025-10-09;2025-10-08;64257.99;Pago
+981;Receber;Indústria Aurora Sul Ltda;2025-09-12;2025-10-17;2025-10-23;242015.25;Pago
+982;Receber;Laticínios Nova Era S.A.;2025-09-13;2025-10-06;2025-10-23;197983.26;Pago
+983;Pagar;Energia Comercializadora Tecnopol S.A.;2025-09-13;2025-10-18;2025-10-18;42934.30;Pago
+984;Receber;Distribuidora Fronteira Ltda;2025-09-13;2025-11-07;;15201.09;Vencido
+985;Receber;Cosméticos Aurora Sul Ltda;2025-09-13;2025-11-24;;9031.66;Vencido
+986;Pagar;Logística Plastiforte Ltda;2025-09-14;2025-10-05;2025-10-05;80322.06;Pago
+987;Receber;Cooperativa Pioneira Ltda;2025-09-14;2025-11-16;;10767.25;Vencido
+988;Receber;Alimentos Horizonte S.A.;2025-09-15;2025-10-10;2025-10-24;226072.82;Pago
+989;Pagar;Energia Comercializadora Viamar Ltda;2025-09-15;2025-10-11;2025-10-10;74701.89;Pago
+990;Pagar;Sistemas Norte Sul Ltda;2025-09-15;2025-10-16;2025-10-16;69238.39;Pago
+991;Receber;Agroindustrial Serra Verde Ltda;2025-09-15;2025-11-18;;29368.29;Vencido
+992;Receber;Cooperativa Aurora Sul Ltda;2025-09-17;2025-10-06;2025-10-15;262973.40;Pago
+993;Receber;Comércio Pioneira Ltda;2025-09-18;2025-10-16;2025-10-19;150139.37;Pago
+994;Receber;Química Fronteira Ltda;2025-09-19;2025-10-21;2025-10-11;227187.59;Pago
+995;Receber;Agroindustrial Serra Verde Ltda;2025-09-20;2025-11-23;;32923.60;Vencido
+996;Pagar;Energia Comercializadora Eletrovale Ltda;2025-09-21;2025-10-16;2025-10-16;35287.88;Pago
+997;Pagar;Papéis e Caixas Viamar Ltda;2025-09-22;2025-10-13;2025-10-12;23439.16;Pago
+998;Pagar;Insumos Eletrovale Ltda;2025-09-22;2025-10-17;2025-10-16;14505.05;Pago
+999;Receber;Cooperativa Aurora Sul Ltda;2025-09-22;2025-10-18;2025-10-10;180398.38;Pago
+1000;Receber;Alimentos Estrela do Norte S.A.;2025-09-22;2025-10-21;2025-10-09;168099.23;Pago
+1001;Receber;Química Nova Era S.A.;2025-09-22;2025-10-22;2025-10-10;210129.78;Pago
+1002;Receber;Química Atlântico S.A.;2025-09-23;2025-10-24;2025-10-05;172593.70;Pago
+1003;Pagar;Logística Mecânica Precisão Ltda;2025-09-24;2025-10-09;2025-10-07;20122.95;Pago
+1004;Receber;Alimentos Fronteira Ltda;2025-09-24;2025-10-20;2025-10-18;242549.67;Pago
+1005;Receber;Indústria Pioneira Ltda;2025-09-24;2025-10-22;2025-10-11;203401.06;Pago
+1006;Pagar;Papéis e Caixas Tecnopol S.A.;2025-09-25;2025-10-11;2025-10-11;54139.23;Pago
+1007;Receber;Química Monte Azul Ltda;2025-09-25;2025-10-24;2025-10-06;167207.40;Pago
+1008;Receber;Bebidas Aurora Sul Ltda;2025-09-26;2025-10-22;2025-10-14;233097.69;Pago
+1009;Receber;Agroindustrial Serra Verde Ltda;2025-10-02;2025-10-10;2025-12-08;45644.13;Pago
+1010;Receber;Comércio Horizonte S.A.;2025-10-02;2025-11-09;2025-11-23;241196.65;Pago
+1011;Receber;Química Pioneira Ltda;2025-10-02;2025-11-23;2025-11-23;229547.66;Pago
+1012;Receber;Agroindustrial Serra Verde Ltda;2025-10-03;2025-10-15;2025-12-05;26274.17;Pago
+1013;Pagar;Sistemas Plastiforte Ltda;2025-10-03;2025-10-28;2025-10-27;76994.32;Pago
+1014;Receber;Agroindustrial Serra Verde Ltda;2025-10-04;2025-10-14;2025-12-10;27538.44;Pago
+1015;Receber;Agroindustrial Serra Verde Ltda;2025-10-04;2025-10-15;2025-12-19;30543.26;Pago
+1016;Receber;Laticínios Santa Clara S.A.;2025-10-04;2025-11-17;2025-11-20;222795.20;Pago
+1017;Pagar;Logística Viamar Ltda;2025-10-05;2025-11-04;2025-11-02;28901.18;Pago
+1018;Receber;Laticínios Fronteira Ltda;2025-10-05;2025-11-08;2025-11-05;222459.58;Pago
+1019;Receber;Química Pioneira Ltda;2025-10-06;2025-11-21;2025-11-09;253431.70;Pago
+1020;Receber;Indústria Santa Clara S.A.;2025-10-07;2025-11-09;2025-11-14;245529.79;Pago
+1021;Receber;Cooperativa Estrela do Norte S.A.;2025-10-07;2025-11-12;2025-11-06;188620.20;Pago
+1022;Receber;Comércio Planalto S.A.;2025-10-07;2025-11-21;2025-11-21;226804.89;Pago
+1023;Pagar;Transportadora Eletrovale Ltda;2025-10-08;2025-11-09;2025-11-08;90684.04;Pago
+1024;Receber;Comércio Fronteira Ltda;2025-10-09;2025-11-15;2025-11-08;229471.16;Pago
+1025;Pagar;Insumos Mecânica Precisão Ltda;2025-10-10;2025-11-08;2025-11-07;44307.02;Pago
+1026;Receber;Química Santa Clara S.A.;2025-10-10;2025-11-15;2025-11-07;266860.02;Pago
+1027;Pagar;Papéis e Caixas Viamar Ltda;2025-10-11;2025-11-03;2025-11-03;58514.75;Pago
+1028;Pagar;Manutenção Industrial Viamar Ltda;2025-10-11;2025-11-04;2025-11-03;20661.91;Pago
+1029;Pagar;Transportadora Mecânica Precisão Ltda;2025-10-12;2025-11-01;2025-10-30;76652.79;Pago
+1030;Pagar;Energia Comercializadora Norte Sul Ltda;2025-10-12;2025-11-12;2025-11-10;42198.73;Pago
+1031;Pagar;Sistemas Eletrovale Ltda;2025-10-13;2025-11-07;2025-11-07;63275.51;Pago
+1032;Pagar;Sistemas Plastiforte Ltda;2025-10-13;2025-11-10;2025-11-09;81260.24;Pago
+1033;Receber;Comércio Estrela do Norte S.A.;2025-10-14;2025-11-09;2025-11-23;231743.97;Pago
+1034;Receber;Atacadista Atlântico S.A.;2025-10-15;2025-11-14;2025-11-13;185908.58;Pago
+1035;Receber;Alimentos Boa Vista Ltda;2025-10-15;2025-11-23;2025-11-13;194917.97;Pago
+1036;Receber;Atacadista Boa Vista Ltda;2025-10-16;2025-11-10;2025-11-08;173650.24;Pago
+1037;Receber;Alimentos Boa Vista Ltda;2025-10-16;2025-11-14;2025-11-18;241638.82;Pago
+1038;Receber;Bebidas Nova Era S.A.;2025-10-16;2025-11-16;2025-11-10;188160.56;Pago
+1039;Receber;Química Atlântico S.A.;2025-10-17;2025-11-06;2025-11-08;202657.89;Pago
+1040;Receber;Bebidas Atlântico S.A.;2025-10-18;2025-11-05;2025-11-13;167448.05;Pago
+1041;Receber;Atacadista Monte Azul Ltda;2025-10-19;2025-11-10;2025-11-18;168661.71;Pago
+1042;Receber;Distribuidora Vale do Sol Ltda;2025-10-20;2025-11-11;2025-11-15;260699.95;Pago
+1043;Receber;Distribuidora Horizonte S.A.;2025-10-21;2025-11-06;2025-11-06;147441.09;Pago
+1044;Receber;Química Santa Clara S.A.;2025-10-21;2025-11-16;2025-11-15;203960.53;Pago
+1045;Pagar;Sistemas Norte Sul Ltda;2025-10-21;2025-11-21;2025-11-20;41675.96;Pago
+1046;Receber;Cooperativa Boa Vista Ltda;2025-10-22;2025-11-10;2025-11-15;241191.83;Pago
+1047;Pagar;Resinas Tecnopol S.A.;2025-10-22;2025-11-22;2025-11-22;65176.59;Pago
+1048;Receber;Cooperativa Vale do Sol Ltda;2025-10-22;2025-11-22;2025-11-05;264676.64;Pago
+1049;Receber;Bebidas Horizonte S.A.;2025-10-22;2025-11-23;2025-11-19;192512.97;Pago
+1050;Receber;Atacadista Fronteira Ltda;2025-10-23;2025-11-22;2025-11-05;246251.42;Pago
+1051;Pagar;Manutenção Industrial Delta Pack S.A.;2025-10-23;2025-11-26;2025-11-24;30741.41;Pago
+1052;Receber;Cooperativa Pioneira Ltda;2025-10-24;2025-11-08;2025-11-20;255401.04;Pago
+1053;Pagar;Transportadora Plastiforte Ltda;2025-10-24;2025-11-13;2025-11-13;33180.38;Pago
+1054;Pagar;Logística Rota Sul S.A.;2025-10-24;2025-11-25;2025-11-25;46746.80;Pago
+1055;Receber;Atacadista Pioneira Ltda;2025-10-25;2025-11-09;2025-11-10;211238.83;Pago
+1056;Receber;Distribuidora Estrela do Norte S.A.;2025-10-25;2025-11-10;2025-11-06;171453.47;Pago
+1057;Receber;Atacadista Aurora Sul Ltda;2025-10-25;2025-11-20;2025-11-23;188934.96;Pago
+1058;Pagar;Polímeros Norte Sul Ltda;2025-10-25;2025-11-29;2025-11-29;57739.48;Pago
+1059;Receber;Comércio Fronteira Ltda;2025-10-26;2025-11-07;2025-11-07;168425.33;Pago
+1060;Receber;Comércio Vale do Sol Ltda;2025-10-26;2025-11-21;2025-11-06;149259.68;Pago
+1061;Receber;Indústria Planalto S.A.;2025-11-02;2025-12-11;2025-12-08;123508.65;Pago
+1062;Receber;Química Monte Azul Ltda;2025-11-03;2025-12-21;2025-12-21;135955.43;Pago
+1063;Receber;Distribuidora Aurora Sul Ltda;2025-11-03;2025-12-24;2025-12-22;141584.36;Pago
+1064;Pagar;Polímeros Eletrovale Ltda;2025-11-04;2025-11-26;2025-11-24;49378.87;Pago
+1065;Pagar;Resinas Viamar Ltda;2025-11-04;2025-11-27;2025-11-27;43492.05;Pago
+1066;Receber;Indústria Boa Vista Ltda;2025-11-04;2025-12-03;;30639.30;Vencido
+1067;Receber;Cosméticos Vale do Sol Ltda;2025-11-04;2025-12-14;2025-12-14;151227.71;Pago
+1068;Receber;Atacadista Planalto S.A.;2025-11-04;2025-12-24;2025-12-07;84474.01;Pago
+1069;Pagar;Química Industrial Plastiforte Ltda;2025-11-05;2025-11-29;2025-11-27;77396.95;Pago
+1070;Receber;Alimentos Pioneira Ltda;2025-11-05;2025-12-11;2025-12-16;111321.40;Pago
+1071;Receber;Cooperativa Santa Clara S.A.;2025-11-05;2025-12-12;2025-12-16;101050.76;Pago
+1072;Receber;Distribuidora Atlântico S.A.;2025-11-05;2025-12-14;2025-12-05;95276.43;Pago
+1073;Receber;Distribuidora Fronteira Ltda;2025-11-05;2026-01-06;;146560.13;Em aberto
+1074;Pagar;Papéis e Caixas Rota Sul S.A.;2025-11-06;2025-11-21;2025-11-21;72813.10;Pago
+1075;Receber;Química Atlântico S.A.;2025-11-06;2025-12-04;;40801.86;Vencido
+1076;Receber;Bebidas Aurora Sul Ltda;2025-11-06;2025-12-21;2025-12-06;101205.70;Pago
+1077;Receber;Alimentos Fronteira Ltda;2025-11-06;2025-12-24;2025-12-13;134189.74;Pago
+1078;Pagar;Papéis e Caixas Rota Sul S.A.;2025-11-07;2025-12-07;2025-12-06;80017.01;Pago
+1079;Receber;Bebidas Vale do Sol Ltda;2025-11-07;2025-12-07;;39264.22;Vencido
+1080;Receber;Distribuidora Monte Azul Ltda;2025-11-07;2026-01-16;;131683.55;Em aberto
+1081;Pagar;Transportadora Viamar Ltda;2025-11-08;2025-12-03;2025-12-02;39189.84;Pago
+1082;Receber;Laticínios Monte Azul Ltda;2025-11-08;2025-12-09;2025-12-09;98563.06;Pago
+1083;Receber;Cosméticos Planalto S.A.;2025-11-08;2025-12-10;2025-12-17;132640.79;Pago
+1084;Receber;Atacadista Boa Vista Ltda;2025-11-08;2025-12-13;2025-12-06;115763.95;Pago
+1085;Receber;Atacadista Boa Vista Ltda;2025-11-08;2026-01-23;;160379.45;Em aberto
+1086;Receber;Comércio Aurora Sul Ltda;2025-11-08;2026-01-28;;131444.63;Em aberto
+1087;Receber;Indústria Atlântico S.A.;2025-11-09;2025-12-18;2025-12-10;96954.57;Pago
+1088;Receber;Atacadista Vale do Sol Ltda;2025-11-10;2025-12-15;2025-12-20;147138.46;Pago
+1089;Pagar;Insumos Eletrovale Ltda;2025-11-11;2025-12-07;2025-12-06;38787.56;Pago
+1090;Receber;Cooperativa Nova Era S.A.;2025-11-11;2025-12-21;2025-12-22;85975.02;Pago
+1091;Receber;Comércio Nova Era S.A.;2025-11-11;2026-01-12;;121973.36;Em aberto
+1092;Receber;Comércio Planalto S.A.;2025-11-11;2026-01-17;;105419.65;Em aberto
+1093;Receber;Cosméticos Monte Azul Ltda;2025-11-12;2025-12-16;;40554.67;Vencido
+1094;Pagar;Logística Mecânica Precisão Ltda;2025-11-13;2025-12-07;2025-12-05;75884.60;Pago
+1095;Pagar;Sistemas Delta Pack S.A.;2025-11-13;2025-12-10;2025-12-08;66418.72;Pago
+1096;Receber;Bebidas Planalto S.A.;2025-11-14;2025-12-22;;42595.74;Vencido
+1097;Receber;Alimentos Estrela do Norte S.A.;2025-11-14;2025-12-23;2025-12-10;152589.62;Pago
+1098;Receber;Atacadista Planalto S.A.;2025-11-14;2025-12-23;2025-12-24;122841.32;Pago
+1099;Receber;Química Fronteira Ltda;2025-11-14;2026-01-05;;111422.87;Em aberto
+1100;Receber;Indústria Santa Clara S.A.;2025-11-14;2026-01-14;;125156.18;Em aberto
+1101;Receber;Química Boa Vista Ltda;2025-11-14;2026-01-22;;112020.73;Em aberto
+1102;Receber;Comércio Pioneira Ltda;2025-11-16;2025-12-06;2025-12-09;86346.66;Pago
+1103;Receber;Distribuidora Nova Era S.A.;2025-11-16;2025-12-16;2025-12-15;131798.15;Pago
+1104;Receber;Comércio Boa Vista Ltda;2025-11-16;2025-12-18;;36751.95;Vencido
+1105;Receber;Distribuidora Santa Clara S.A.;2025-11-16;2025-12-22;;50991.30;Vencido
+1106;Receber;Indústria Aurora Sul Ltda;2025-11-17;2025-12-12;2025-12-18;144248.69;Pago
+1107;Receber;Cosméticos Nova Era S.A.;2025-11-18;2025-12-06;;55375.79;Vencido
+1108;Receber;Cosméticos Estrela do Norte S.A.;2025-11-18;2025-12-09;2025-12-16;92198.59;Pago
+1109;Receber;Atacadista Monte Azul Ltda;2025-11-18;2025-12-13;2025-12-13;108828.69;Pago
+1110;Pagar;Polímeros Norte Sul Ltda;2025-11-18;2025-12-14;2025-12-12;40274.69;Pago
+1111;Receber;Atacadista Fronteira Ltda;2025-11-18;2025-12-14;2025-12-09;147133.53;Pago
+1112;Pagar;Manutenção Industrial Viamar Ltda;2025-11-18;2025-12-16;2025-12-16;82187.22;Pago
+1113;Receber;Comércio Planalto S.A.;2025-11-18;2025-12-27;;33248.08;Vencido
+1114;Receber;Atacadista Santa Clara S.A.;2025-11-18;2026-01-09;;104724.75;Em aberto
+1115;Pagar;Sistemas Plastiforte Ltda;2025-11-19;2025-12-04;2025-12-03;15665.81;Pago
+1116;Receber;Laticínios Horizonte S.A.;2025-11-19;2025-12-07;2025-12-24;143696.37;Pago
+1117;Receber;Atacadista Boa Vista Ltda;2025-11-19;2025-12-21;2025-12-11;104248.20;Pago
+1118;Receber;Cosméticos Horizonte S.A.;2025-11-19;2025-12-27;;40558.13;Vencido
+1119;Receber;Cooperativa Estrela do Norte S.A.;2025-11-19;2026-01-23;;159284.09;Em aberto
+1120;Pagar;Manutenção Industrial Eletrovale Ltda;2025-11-20;2025-12-05;2025-12-04;85776.94;Pago
+1121;Receber;Cooperativa Vale do Sol Ltda;2025-11-20;2025-12-23;2025-12-06;111083.95;Pago
+1122;Receber;Atacadista Nova Era S.A.;2025-11-20;2025-12-26;;54083.67;Vencido
+1123;Receber;Comércio Boa Vista Ltda;2025-11-21;2025-12-18;2025-12-12;151912.56;Pago
+1124;Receber;Cosméticos Aurora Sul Ltda;2025-11-21;2025-12-21;2025-12-14;145270.93;Pago
+1125;Receber;Atacadista Atlântico S.A.;2025-11-22;2025-12-19;;35135.29;Vencido
+1126;Receber;Cosméticos Horizonte S.A.;2025-11-22;2026-01-06;;100174.58;Em aberto
+1127;Receber;Indústria Fronteira Ltda;2025-11-22;2026-01-12;;91129.09;Em aberto
+1128;Receber;Cooperativa Pioneira Ltda;2025-11-22;2026-01-13;;104072.60;Em aberto
+1129;Receber;Cosméticos Pioneira Ltda;2025-11-22;2026-01-19;;165697.87;Em aberto
+1130;Receber;Indústria Atlântico S.A.;2025-11-23;2025-12-09;2025-12-05;142583.31;Pago
+1131;Receber;Laticínios Fronteira Ltda;2025-11-23;2025-12-19;2025-12-18;150627.69;Pago
+1132;Receber;Comércio Monte Azul Ltda;2025-11-24;2026-01-08;;143055.47;Em aberto
+1133;Pagar;Energia Comercializadora Eletrovale Ltda;2025-11-25;2025-12-12;2025-12-11;66273.55;Pago
+1134;Pagar;Energia Comercializadora Delta Pack S.A.;2025-11-25;2025-12-17;2025-12-15;15480.75;Pago
+1135;Pagar;Química Industrial Delta Pack S.A.;2025-11-25;2025-12-20;2025-12-20;48606.55;Pago
+1136;Receber;Química Santa Clara S.A.;2025-11-25;2026-01-05;;165896.52;Em aberto
+1137;Receber;Bebidas Fronteira Ltda;2025-11-26;2025-12-10;2025-12-13;104211.40;Pago
+1138;Receber;Distribuidora Santa Clara S.A.;2025-11-26;2026-01-13;;153752.86;Em aberto
+1139;Receber;Indústria Atlântico S.A.;2025-11-27;2026-01-23;;126477.43;Em aberto
+1140;Receber;Distribuidora Fronteira Ltda;2025-11-27;2026-01-26;;139674.19;Em aberto
+1141;Receber;Distribuidora Planalto S.A.;2025-12-01;2026-02-05;;137014.77;Em aberto
+1142;Receber;Comércio Monte Azul Ltda;2025-12-01;2026-02-12;;135631.22;Em aberto
+1143;Receber;Distribuidora Atlântico S.A.;2025-12-01;2026-02-18;;162045.53;Em aberto
+1144;Receber;Cosméticos Planalto S.A.;2025-12-02;2026-01-12;;141979.92;Em aberto
+1145;Receber;Distribuidora Planalto S.A.;2025-12-03;2026-02-18;;121897.90;Em aberto
+1146;Pagar;Resinas Plastiforte Ltda;2025-12-06;2026-01-05;;68925.25;Em aberto
+1147;Pagar;Logística Mecânica Precisão Ltda;2025-12-06;2026-01-14;;67148.06;Em aberto
+1148;Receber;Cooperativa Nova Era S.A.;2025-12-08;2026-01-23;;118497.88;Em aberto
+1149;Pagar;Insumos Mecânica Precisão Ltda;2025-12-08;2026-01-26;;49515.70;Em aberto
+1150;Receber;Distribuidora Santa Clara S.A.;2025-12-09;2026-01-25;;92497.92;Em aberto
+1151;Receber;Atacadista Atlântico S.A.;2025-12-09;2026-02-18;;94616.40;Em aberto
+1152;Pagar;Sistemas Mecânica Precisão Ltda;2025-12-10;2026-01-05;;50358.90;Em aberto
+1153;Pagar;Polímeros Rota Sul S.A.;2025-12-10;2026-01-15;;47563.72;Em aberto
+1154;Receber;Indústria Vale do Sol Ltda;2025-12-10;2026-02-25;;146437.66;Em aberto
+1155;Receber;Bebidas Boa Vista Ltda;2025-12-11;2026-01-26;;142771.20;Em aberto
+1156;Receber;Indústria Pioneira Ltda;2025-12-11;2026-02-07;;119067.20;Em aberto
+1157;Receber;Alimentos Atlântico S.A.;2025-12-11;2026-02-19;;127762.76;Em aberto
+1158;Pagar;Polímeros Rota Sul S.A.;2025-12-12;2026-01-17;;63859.18;Em aberto
+1159;Pagar;Papéis e Caixas Tecnopol S.A.;2025-12-12;2026-01-21;;64984.52;Em aberto
+1160;Receber;Atacadista Pioneira Ltda;2025-12-12;2026-01-29;;128181.34;Em aberto
+1161;Receber;Alimentos Horizonte S.A.;2025-12-12;2026-02-16;;128527.19;Em aberto
+1162;Pagar;Manutenção Industrial Tecnopol S.A.;2025-12-13;2026-01-05;;58460.09;Em aberto
+1163;Pagar;Energia Comercializadora Tecnopol S.A.;2025-12-15;2026-01-10;;52391.12;Em aberto
+1164;Pagar;Logística Plastiforte Ltda;2025-12-15;2026-01-10;;56911.97;Em aberto
+1165;Pagar;Transportadora Plastiforte Ltda;2025-12-15;2026-01-24;;62903.79;Em aberto
+1166;Pagar;Energia Comercializadora Mecânica Precisão Ltda;2025-12-15;2026-01-25;;48646.68;Em aberto
+1167;Receber;Comércio Vale do Sol Ltda;2025-12-16;2026-01-19;;147338.38;Em aberto
+1168;Receber;Cosméticos Monte Azul Ltda;2025-12-16;2026-02-05;;101679.44;Em aberto
+1169;Pagar;Papéis e Caixas Rota Sul S.A.;2025-12-17;2026-01-26;;61744.45;Em aberto
+1170;Receber;Distribuidora Horizonte S.A.;2025-12-17;2026-02-18;;135253.25;Em aberto
+1171;Pagar;Logística Norte Sul Ltda;2025-12-18;2026-01-28;;68345.86;Em aberto
+1172;Receber;Bebidas Monte Azul Ltda;2025-12-18;2026-01-29;;114811.71;Em aberto
+1173;Pagar;Manutenção Industrial Rota Sul S.A.;2025-12-19;2026-01-05;;70599.43;Em aberto
+1174;Pagar;Manutenção Industrial Mecânica Precisão Ltda;2025-12-19;2026-01-06;;40520.74;Em aberto
+1175;Receber;Cosméticos Estrela do Norte S.A.;2025-12-19;2026-01-16;;131689.88;Em aberto
+1176;Pagar;Manutenção Industrial Plastiforte Ltda;2025-12-19;2026-01-26;;51368.75;Em aberto
+1177;Receber;Atacadista Aurora Sul Ltda;2025-12-19;2026-02-02;;160223.85;Em aberto
+1178;Pagar;Transportadora Mecânica Precisão Ltda;2025-12-20;2026-01-22;;39504.61;Em aberto
+1179;Receber;Cosméticos Vale do Sol Ltda;2025-12-20;2026-02-04;;99051.59;Em aberto
+1180;Receber;Indústria Planalto S.A.;2025-12-20;2026-02-08;;101580.47;Em aberto
+1181;Receber;Atacadista Boa Vista Ltda;2025-12-21;2026-01-18;;156442.63;Em aberto
+1182;Pagar;Papéis e Caixas Plastiforte Ltda;2025-12-21;2026-01-25;;56773.57;Em aberto
+1183;Receber;Cooperativa Boa Vista Ltda;2025-12-22;2026-01-12;;134840.51;Em aberto
+1184;Pagar;Insumos Viamar Ltda;2025-12-22;2026-01-25;;61180.35;Em aberto
+1185;Pagar;Sistemas Rota Sul S.A.;2025-12-23;2026-01-07;;65548.83;Em aberto
+1186;Receber;Química Vale do Sol Ltda;2025-12-23;2026-01-10;;121742.56;Em aberto
+1187;Pagar;Insumos Delta Pack S.A.;2025-12-24;2026-01-17;;64119.34;Em aberto
+1188;Receber;Cooperativa Monte Azul Ltda;2025-12-24;2026-02-01;;144380.07;Em aberto
+1189;Receber;Bebidas Nova Era S.A.;2025-12-24;2026-02-23;;152759.15;Em aberto
+1190;Pagar;Polímeros Eletrovale Ltda;2025-12-27;2026-01-21;;64185.58;Em aberto
+1191;Receber;Laticínios Santa Clara S.A.;2025-12-27;2026-01-26;;115709.73;Em aberto
+1192;Receber;Cosméticos Estrela do Norte S.A.;2025-12-27;2026-02-14;;119798.07;Em aberto
+1193;Receber;Laticínios Estrela do Norte S.A.;2025-12-28;2026-01-10;;144286.59;Em aberto
+1194;Pagar;Polímeros Norte Sul Ltda;2025-12-28;2026-01-12;;63591.51;Em aberto
+1195;Receber;Alimentos Santa Clara S.A.;2025-12-28;2026-01-22;;147800.42;Em aberto
+1196;Receber;Alimentos Atlântico S.A.;2025-12-28;2026-02-11;;114950.21;Em aberto
+1197;Receber;Cooperativa Boa Vista Ltda;2025-12-28;2026-02-17;;130474.16;Em aberto
+1198;Pagar;Polímeros Tecnopol S.A.;2025-12-29;2026-01-06;;50848.00;Em aberto
+1199;Receber;Comércio Fronteira Ltda;2025-12-30;2026-01-23;;164720.48;Em aberto
+1200;Receber;Alimentos Atlântico S.A.;2025-12-30;2026-02-06;;163537.96;Em aberto

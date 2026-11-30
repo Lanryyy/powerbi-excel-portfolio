@@ -1,0 +1,23 @@
+relationship fdc05eee-916d-5b80-906c-3dd0279cbe88
+	fromColumn: fLancamentos.'ID Conta'
+	toColumn: dPlanoContas.'ID Conta'
+
+relationship b7e692b1-079b-5fc0-b818-30ecdeeb1640
+	fromColumn: fLancamentos.'ID CC'
+	toColumn: dCentroCusto.'ID CC'
+
+relationship 396b8cd1-a643-522f-a1c0-13a3b7477249
+	fromColumn: fLancamentos.Data
+	toColumn: dCalendario.Data
+
+relationship d404937c-5ba2-58c0-99b1-95b26b1aca60
+	fromColumn: fOrcamento.'ID Conta'
+	toColumn: dPlanoContas.'ID Conta'
+
+relationship 6d3f6a16-c9a9-5ad6-988e-b099e01769a6
+	fromColumn: fOrcamento.'ID CC'
+	toColumn: dCentroCusto.'ID CC'
+
+relationship e75e3f98-5f27-5cee-811d-ad0fbb429421
+	fromColumn: fOrcamento.Data
+	toColumn: dCalendario.Data

@@ -1,0 +1,75 @@
+table dCalendario
+	isHidden
+	lineageTag: d2898562-4888-5bea-a9b4-b48d83411bc5
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: a50ca476-689e-596c-8139-e16ee26a5c6f
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 7428c828-c240-52d1-8d3f-4ca30f152924
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column Trimestre
+		dataType: int64
+		formatString: 0
+		lineageTag: 67470eac-445b-5338-96ee-9802fd14f970
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column 'Mês Número'
+		dataType: int64
+		formatString: 0
+		lineageTag: c77cf3e2-4e1b-584c-a09f-e2e955cc0d62
+		summarizeBy: none
+		sourceColumn: Mês Número
+
+	column Mês
+		dataType: string
+		lineageTag: 1967b9d7-fd85-5c66-83b8-66a6e269d6cc
+		summarizeBy: none
+		sourceColumn: Mês
+		sortByColumn: 'Mês Número'
+
+	column 'Ano-Mês'
+		dataType: string
+		lineageTag: d76c4c9b-02fd-57c0-88ec-8a763b9ecdf1
+		summarizeBy: none
+		sourceColumn: Ano-Mês
+
+	column Competência
+		dataType: string
+		lineageTag: c3efd0ef-b25e-59a8-bfbf-72078d6cafd2
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'Dia da Semana'
+		dataType: string
+		lineageTag: c41d73d9-3d8f-56eb-81ff-21e56d358855
+		summarizeBy: none
+		sourceColumn: Dia da Semana
+
+	column 'Dia Útil'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3cbf4329-fde0-5a02-992a-445be852f8b4
+		summarizeBy: none
+		sourceColumn: Dia Útil
+
+	partition dCalendario = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dCalendario.csv"), [Delimiter = ";", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"data", type date}, {"ano", Int64.Type}, {"trimestre", Int64.Type}, {"mes", Int64.Type}, {"nome_mes", type text}, {"ano_mes", type text}, {"competencia", type text}, {"dia_semana", type text}, {"dia_util", Int64.Type}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"data", "Data"}, {"ano", "Ano"}, {"trimestre", "Trimestre"}, {"mes", "Mês Número"}, {"nome_mes", "Mês"}, {"ano_mes", "Ano-Mês"}, {"competencia", "Competência"}, {"dia_semana", "Dia da Semana"}, {"dia_util", "Dia Útil"}})
+					in
+						Renomeado

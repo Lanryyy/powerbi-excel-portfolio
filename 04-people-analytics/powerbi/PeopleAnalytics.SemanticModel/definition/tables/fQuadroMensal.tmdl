@@ -1,0 +1,62 @@
+table fQuadroMensal
+	lineageTag: e568ad23-1f8a-5e98-8147-86d1060ad600
+
+	column Competência
+		dataType: string
+		isHidden
+		lineageTag: da91f18a-63b1-51b5-b06c-f7a6841147b2
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: 03dd6a87-6ff3-5f46-85ad-bd94ce6855d2
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: ef6a15f6-75d5-5d27-a4b3-ae7c8396742a
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Ativo Início'
+		dataType: int64
+		formatString: #,0
+		lineageTag: d0387133-fca5-5345-9dc8-0532cc7a66c3
+		summarizeBy: sum
+		sourceColumn: Ativo Início
+
+	column 'Ativo Fim'
+		dataType: int64
+		formatString: #,0
+		lineageTag: c3cbb779-8fca-57dd-b167-3da564116be1
+		summarizeBy: sum
+		sourceColumn: Ativo Fim
+
+	column 'Salário Base'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 69cce699-c225-5490-9e3a-6b52ad626567
+		summarizeBy: sum
+		sourceColumn: Salário Base
+
+	column 'Tempo Casa (meses)'
+		dataType: int64
+		formatString: 0.0
+		lineageTag: 9b72b446-a47b-58da-95ec-6017d1978909
+		summarizeBy: average
+		sourceColumn: Tempo Casa (meses)
+
+	partition fQuadroMensal = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fQuadroMensal.csv"), [Delimiter = ";", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"competencia", type text}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"ativo_inicio", Int64.Type}, {"ativo_fim", Int64.Type}, {"salario_base", type number}, {"tempo_casa_meses", Int64.Type}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"competencia", "Competência"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"ativo_inicio", "Ativo Início"}, {"ativo_fim", "Ativo Fim"}, {"salario_base", "Salário Base"}, {"tempo_casa_meses", "Tempo Casa (meses)"}})
+					in
+						Renomeado

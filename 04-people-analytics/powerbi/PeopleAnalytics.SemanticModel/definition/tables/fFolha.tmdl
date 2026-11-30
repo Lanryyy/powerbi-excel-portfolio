@@ -1,0 +1,111 @@
+table fFolha
+	lineageTag: e06a6de0-211f-57ad-9eba-e2d334145fc3
+
+	column Competência
+		dataType: string
+		isHidden
+		lineageTag: 0354111d-357e-5492-a073-199d410d5459
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: 4d7d638f-ad5b-52ef-96ca-4124e10dac6e
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: 8a8ed05c-cc08-5423-a064-f04c9f6f3c39
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Salário Base'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 8bac1b1a-373c-546f-96db-2526e7dc79ba
+		summarizeBy: sum
+		sourceColumn: Salário Base
+
+	column 'HE 50'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 3dc940b9-9689-52c2-a984-8d40bb194dee
+		summarizeBy: sum
+		sourceColumn: HE 50
+
+	column 'HE 100'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 37575faf-b77c-553b-b316-dba7f01b1446
+		summarizeBy: sum
+		sourceColumn: HE 100
+
+	column 'Adicional Noturno'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 0048cba6-eebe-5f09-958e-cf1ac8ec695c
+		summarizeBy: sum
+		sourceColumn: Adicional Noturno
+
+	column Insalubridade
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 20ed3086-72fe-5445-838c-761912010a1d
+		summarizeBy: sum
+		sourceColumn: Insalubridade
+
+	column Descontos
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 6bb61909-7c74-5bad-aeb6-4b68e559422a
+		summarizeBy: sum
+		sourceColumn: Descontos
+
+	column 'INSS Patronal'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: fe64e1aa-4507-5612-bfe0-220ea70d6fa3
+		summarizeBy: sum
+		sourceColumn: INSS Patronal
+
+	column FGTS
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 5bdaf6fb-cd05-507c-a86f-f2a246d71a9c
+		summarizeBy: sum
+		sourceColumn: FGTS
+
+	column 'Provisão Férias'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 3333ed01-1fda-59d2-8152-33aefdadfea6
+		summarizeBy: sum
+		sourceColumn: Provisão Férias
+
+	column 'Provisão 13º'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: a94c1847-4416-5384-9600-42f8e4ee963a
+		summarizeBy: sum
+		sourceColumn: Provisão 13º
+
+	column 'Custo Total'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: b9f02e30-82a0-59e7-8031-b1a4c50b6e38
+		summarizeBy: sum
+		sourceColumn: Custo Total
+
+	partition fFolha = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fFolha.csv"), [Delimiter = ";", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"competencia", type text}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"salario_base", type number}, {"he_50", type number}, {"he_100", type number}, {"adicional_noturno", type number}, {"insalubridade", type number}, {"descontos", type number}, {"inss_patronal", type number}, {"fgts", type number}, {"provisao_ferias", type number}, {"provisao_13", type number}, {"custo_total", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"competencia", "Competência"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"salario_base", "Salário Base"}, {"he_50", "HE 50"}, {"he_100", "HE 100"}, {"adicional_noturno", "Adicional Noturno"}, {"insalubridade", "Insalubridade"}, {"descontos", "Descontos"}, {"inss_patronal", "INSS Patronal"}, {"fgts", "FGTS"}, {"provisao_ferias", "Provisão Férias"}, {"provisao_13", "Provisão 13º"}, {"custo_total", "Custo Total"}})
+					in
+						Renomeado

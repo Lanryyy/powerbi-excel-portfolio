@@ -1,0 +1,39 @@
+table dFilial
+	lineageTag: 843505d1-9e6e-5b83-b78b-18d530cdfe35
+
+	column 'ID Filial'
+		dataType: string
+		isKey
+		isHidden
+		lineageTag: fdf835cf-f65d-5637-b0c8-cb34936e892e
+		summarizeBy: none
+		sourceColumn: ID Filial
+
+	column Filial
+		dataType: string
+		lineageTag: 7a811428-4dd3-5e16-bdd9-b4040b1fcd79
+		summarizeBy: none
+		sourceColumn: Filial
+
+	column UF
+		dataType: string
+		lineageTag: 3b2daeaa-88dd-5fff-bddc-1636f59167f7
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Região
+		dataType: string
+		lineageTag: 04b0b422-c169-567b-8b5b-106b1612f2b0
+		summarizeBy: none
+		sourceColumn: Região
+
+	partition dFilial = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dFilial.csv"), [Delimiter = ";", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_filial", type text}, {"filial", type text}, {"uf", type text}, {"regiao", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_filial", "ID Filial"}, {"filial", "Filial"}, {"uf", "UF"}, {"regiao", "Região"}})
+					in
+						Renomeado

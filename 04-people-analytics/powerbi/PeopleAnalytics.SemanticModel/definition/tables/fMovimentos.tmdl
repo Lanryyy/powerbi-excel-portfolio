@@ -1,0 +1,74 @@
+table fMovimentos
+	lineageTag: 53cd49ec-bf19-5ecd-8f4f-93dda0ac93f3
+
+	column 'ID Movimento'
+		dataType: int64
+		isHidden
+		lineageTag: aea35b4c-0b75-56cc-9807-4f9c45f17e2e
+		summarizeBy: none
+		sourceColumn: ID Movimento
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 9f431a31-319b-51ca-a958-9009578961c5
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Competência
+		dataType: string
+		isHidden
+		lineageTag: 50ab2b4a-2e56-5714-a50c-b0846477dfc9
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: 2d9923db-eac3-5f6f-a30e-0bab2c01cf42
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: ff2f979e-44ad-5677-9b52-5606e30fbeb4
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Tipo Movimento'
+		dataType: string
+		lineageTag: 2bbeac05-fc32-5eb2-891d-4887f375ffae
+		summarizeBy: none
+		sourceColumn: Tipo Movimento
+
+	column Motivo
+		dataType: string
+		lineageTag: dd41dcc9-e491-5831-a386-13187b474e2c
+		summarizeBy: none
+		sourceColumn: Motivo
+
+	column 'Salário Anterior'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: cefc8ebe-66d7-5c15-9b50-bad110dca2e6
+		summarizeBy: sum
+		sourceColumn: Salário Anterior
+
+	column 'Salário Novo'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 5e22c771-eb27-5e07-8cd8-8a951afe7916
+		summarizeBy: sum
+		sourceColumn: Salário Novo
+
+	partition fMovimentos = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fMovimentos.csv"), [Delimiter = ";", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_movimento", Int64.Type}, {"data", type date}, {"competencia", type text}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"tipo_movimento", type text}, {"motivo", type text}, {"salario_anterior", type number}, {"salario_novo", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_movimento", "ID Movimento"}, {"data", "Data"}, {"competencia", "Competência"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"tipo_movimento", "Tipo Movimento"}, {"motivo", "Motivo"}, {"salario_anterior", "Salário Anterior"}, {"salario_novo", "Salário Novo"}})
+					in
+						Renomeado

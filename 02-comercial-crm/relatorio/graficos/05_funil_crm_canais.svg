@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="760" height="320" rx="8" fill="#FFFFFF" stroke="#E2E7EF" stroke-width="1"/>
+<text x="20.0" y="26.0" font-size="13" font-weight="700" fill="#111A2E" text-anchor="start">Funil comercial CRM e eficiência por canal de aquisição (2025)</text>
+<line x1="392" y1="46" x2="392" y2="302" stroke="#E2E7EF" stroke-width="1"/>
+<text x="20.0" y="52.0" font-size="11" font-weight="600" fill="#4B5A72" text-anchor="start">Funil de oportunidades (conversão global: 18,4%)</text>
+<text x="410.0" y="52.0" font-size="11" font-weight="600" fill="#4B5A72" text-anchor="start">Conversão % vs CAC (R$) por canal</text>
+<text x="20.0" y="93.0" font-size="10.5" font-weight="600" fill="#111A2E" text-anchor="start">Prospecção</text>
+<rect x="130.0" y="76" width="240.0" height="24" rx="4" fill="#4453D3"/>
+<text x="250.0" y="92.0" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1.480</text>
+<text x="20.0" y="137.0" font-size="10.5" font-weight="600" fill="#111A2E" text-anchor="start">Qualificação</text>
+<rect x="176.2" y="120" width="147.6" height="24" rx="4" fill="#4453D3"/>
+<text x="250.0" y="136.0" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">910</text>
+<text x="331.8" y="136.0" font-size="9.5" font-weight="400" fill="#4B5A72" text-anchor="start">(61,5%)</text>
+<text x="20.0" y="181.0" font-size="10.5" font-weight="700" fill="#C8455A" text-anchor="start">Proposta</text>
+<rect x="207.8" y="164" width="84.3" height="24" rx="4" fill="#C8455A"/>
+<text x="250.0" y="180.0" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">520</text>
+<text x="300.2" y="180.0" font-size="9.5" font-weight="700" fill="#C8455A" text-anchor="start">Gargalo: 57,1%</text>
+<text x="20.0" y="225.0" font-size="10.5" font-weight="600" fill="#111A2E" text-anchor="start">Negociação</text>
+<rect x="222.0" y="208" width="56.0" height="24" rx="4" fill="#4453D3"/>
+<text x="250.0" y="224.0" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">330</text>
+<text x="286.0" y="224.0" font-size="9.5" font-weight="400" fill="#4B5A72" text-anchor="start">(63,5%)</text>
+<text x="20.0" y="269.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Fechado ganho</text>
+<rect x="222.0" y="252" width="56.0" height="24" rx="4" fill="#1E9468"/>
+<text x="250.0" y="268.0" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">272</text>
+<text x="286.0" y="268.0" font-size="9.5" font-weight="400" fill="#4B5A72" text-anchor="start">(82,4%)</text>
+<text x="20.0" y="308.0" font-size="9" font-weight="600" fill="#C8455A" text-anchor="start">Maior perda no funil: Qualificação → Proposta (-42,9% / 390 oportunidades)</text>
+<text x="410.0" y="90.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Indicação</text>
+<text x="740.0" y="90.0" font-size="10" font-weight="700" fill="#1E9468" text-anchor="end">Conv. 30,9% · CAC R$ 900</text>
+<rect x="410" y="98" width="330" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="410" y="98" width="291.4" height="14" rx="3" fill="#1E9468"/>
+<text x="410.0" y="146.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Site</text>
+<text x="740.0" y="146.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="end">Conv. 19,4% · CAC R$ 1.600</text>
+<rect x="410" y="154" width="330" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="410" y="154" width="183.1" height="14" rx="3" fill="#4453D3"/>
+<text x="410.0" y="202.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Feiras</text>
+<text x="740.0" y="202.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="end">Conv. 16,4% · CAC R$ 2.400</text>
+<rect x="410" y="210" width="330" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="410" y="210" width="154.3" height="14" rx="3" fill="#4453D3"/>
+<text x="410.0" y="258.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Prospecção ativa</text>
+<text x="740.0" y="258.0" font-size="10" font-weight="700" fill="#C8455A" text-anchor="end">Conv. 11,9% · CAC R$ 2.900</text>
+<rect x="410" y="266" width="330" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="410" y="266" width="112.7" height="14" rx="3" fill="#C8455A"/>
+</svg>

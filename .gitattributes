@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+*.ps1 text eol=crlf
+
+# Arquivos de design e documentos: nunca converter fim de linha
+*.figcraft binary
+*.vectorcraft binary
+*.designcraft binary
+*.ecproj binary
+*.ectemplate binary
+*.psd binary
+*.ai binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.wav binary

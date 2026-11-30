@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "b0be5dd2c752b902e764",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 1100,
+    "height": 1080,
+    "width": 272,
+    "tabOrder": 1100
+  },
+  "visualGroup": {
+    "displayName": "Barra lateral (aberto)",
+    "groupMode": "ScaleMode"
+  }
+}

@@ -1,0 +1,4 @@
+role 'Gestor por Centro de Custo'
+	modelPermission: read
+
+	tablePermission dCentroCusto = 'dCentroCusto'[ID Centro Custo] IN CALCULATETABLE(VALUES(dAcessoRLS[ID Centro Custo]), dAcessoRLS[Email] = USERPRINCIPALNAME())

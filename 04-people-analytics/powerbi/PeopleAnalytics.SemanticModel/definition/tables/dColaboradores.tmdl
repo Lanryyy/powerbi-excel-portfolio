@@ -1,0 +1,103 @@
+table dColaboradores
+	lineageTag: 66e678a7-c506-5342-9378-325ab45a4f2c
+
+	column 'ID Colaborador'
+		dataType: int64
+		isKey
+		isHidden
+		lineageTag: f0128e3b-0555-591d-a4bd-fa2811a622f2
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column Matrícula
+		dataType: string
+		lineageTag: 4f7f4d11-16a6-5235-83c0-6d43367a406b
+		summarizeBy: none
+		sourceColumn: Matrícula
+
+	column Colaborador
+		dataType: string
+		lineageTag: 32d77b22-302f-5ff5-b542-db07382f719f
+		summarizeBy: none
+		sourceColumn: Colaborador
+
+	column Sexo
+		dataType: string
+		lineageTag: 666e444c-d71f-5110-8927-90fa2cbbff7b
+		summarizeBy: none
+		sourceColumn: Sexo
+
+	column 'Faixa Etária'
+		dataType: string
+		lineageTag: 3fc345bb-1af4-5b69-9fca-c8745afd7d72
+		summarizeBy: none
+		sourceColumn: Faixa Etária
+
+	column Escolaridade
+		dataType: string
+		lineageTag: 9191a7f2-adc0-5802-ad61-9dbc526be850
+		summarizeBy: none
+		sourceColumn: Escolaridade
+
+	column 'ID Cargo'
+		dataType: string
+		isHidden
+		lineageTag: e7b5a3ea-a482-5352-8239-fec0702f9080
+		summarizeBy: none
+		sourceColumn: ID Cargo
+
+	column 'ID Centro Custo Cadastro'
+		dataType: string
+		isHidden
+		lineageTag: 456b0bd6-16dc-52ec-86f0-6b342a1c3824
+		summarizeBy: none
+		sourceColumn: ID Centro Custo Cadastro
+
+	column 'Data Admissão'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: e8c8324e-40e0-5d00-bab0-2741c8a221d4
+		summarizeBy: none
+		sourceColumn: Data Admissão
+
+	column 'Data Desligamento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: aed934e2-36fd-5be2-8e96-f1ab435e2ace
+		summarizeBy: none
+		sourceColumn: Data Desligamento
+
+	column 'Tipo Desligamento'
+		dataType: string
+		lineageTag: 44701a4d-4d6b-5996-bb5f-09c626d27bbb
+		summarizeBy: none
+		sourceColumn: Tipo Desligamento
+
+	column 'Motivo Desligamento'
+		dataType: string
+		lineageTag: 5d47cd9a-c4e0-5468-97b8-a374b5b88df3
+		summarizeBy: none
+		sourceColumn: Motivo Desligamento
+
+	column PCD
+		dataType: string
+		lineageTag: 4b1575a8-bae7-55d8-aeec-08f38e3b1e0e
+		summarizeBy: none
+		sourceColumn: PCD
+
+	column Turno
+		dataType: string
+		lineageTag: c42cd99e-8dd4-512f-a648-297ed539b14a
+		summarizeBy: none
+		sourceColumn: Turno
+
+	partition dColaboradores = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dColaboradores.csv"), [Delimiter = ";", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_colaborador", Int64.Type}, {"matricula", type text}, {"nome", type text}, {"sexo", type text}, {"faixa_etaria", type text}, {"escolaridade", type text}, {"id_cargo", type text}, {"id_centro_custo", type text}, {"data_admissao", type date}, {"data_desligamento", type date}, {"tipo_desligamento", type text}, {"motivo_desligamento", type text}, {"pcd", type text}, {"turno", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_colaborador", "ID Colaborador"}, {"matricula", "Matrícula"}, {"nome", "Colaborador"}, {"sexo", "Sexo"}, {"faixa_etaria", "Faixa Etária"}, {"escolaridade", "Escolaridade"}, {"id_cargo", "ID Cargo"}, {"id_centro_custo", "ID Centro Custo Cadastro"}, {"data_admissao", "Data Admissão"}, {"data_desligamento", "Data Desligamento"}, {"tipo_desligamento", "Tipo Desligamento"}, {"motivo_desligamento", "Motivo Desligamento"}, {"pcd", "PCD"}, {"turno", "Turno"}})
+					in
+						Renomeado

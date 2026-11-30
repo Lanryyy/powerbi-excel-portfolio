@@ -1,0 +1,62 @@
+table dCalendario
+	lineageTag: 585ae0bb-a086-59c4-a34a-5e6179367d90
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 0601ee6b-2d60-5850-a7f3-4ebecfc7903d
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cdfadd3-eb91-5069-81a6-d2098ecfff4b
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column Trimestre
+		dataType: int64
+		formatString: 0
+		lineageTag: 6e21aa08-e247-59a3-935e-76c9d1723254
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column 'Mês Número'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b2c1126-6f67-51a4-93f6-12354a0a37f8
+		summarizeBy: none
+		sourceColumn: Mês Número
+
+	column Mês
+		dataType: string
+		lineageTag: 261ff602-8ab1-543a-8974-e0a5ac6de53f
+		summarizeBy: none
+		sortByColumn: 'Mês Número'
+		sourceColumn: Mês
+
+	column 'Ano-Mês'
+		dataType: string
+		lineageTag: 0beee74b-6def-5c74-8866-339b6e61a37d
+		summarizeBy: none
+		sourceColumn: Ano-Mês
+
+	column 'Dia da Semana'
+		dataType: string
+		lineageTag: d938a8ba-703b-576a-af1b-799bd0551561
+		summarizeBy: none
+		sourceColumn: Dia da Semana
+
+	partition dCalendario = m
+		mode: import
+		source =
+			let
+					Origem = Csv.Document(File.Contents(pPastaDados & "\dCalendario.csv"), [Delimiter = ";", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+					Tipos = Table.TransformColumnTypes(Cabecalho, {{"data", type date}, {"ano", Int64.Type}, {"trimestre", Int64.Type}, {"mes", Int64.Type}, {"nome_mes", type text}, {"ano_mes", type text}, {"dia_semana", type text}}, "en-US"),
+					Renomeado = Table.RenameColumns(Tipos, {{"data", "Data"}, {"ano", "Ano"}, {"trimestre", "Trimestre"}, {"mes", "Mês Número"}, {"nome_mes", "Mês"}, {"ano_mes", "Ano-Mês"}, {"dia_semana", "Dia da Semana"}})
+				in
+					Renomeado

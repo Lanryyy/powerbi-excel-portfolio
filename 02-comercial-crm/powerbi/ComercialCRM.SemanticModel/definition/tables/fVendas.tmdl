@@ -1,0 +1,94 @@
+table fVendas
+	lineageTag: cb38c916-3fea-589f-8cbd-878da9ee38ee
+
+	column 'ID Item'
+		dataType: int64
+		formatString: 0
+		lineageTag: f53f6b7e-6abe-5604-8e53-7641364dffba
+		summarizeBy: none
+		sourceColumn: ID Item
+
+	column 'ID Pedido'
+		dataType: int64
+		formatString: 0
+		lineageTag: 231d921e-fdb5-5828-bb99-aef0d12fc4c4
+		summarizeBy: none
+		sourceColumn: ID Pedido
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 4288afa8-6599-5c95-a4f5-ca3fc08961f3
+		summarizeBy: none
+		sourceColumn: Data
+
+	column 'ID Cliente'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 941adb1f-4f47-56a0-9626-fedf4d0a4ddf
+		summarizeBy: none
+		sourceColumn: ID Cliente
+
+	column 'ID Vendedor'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b836dc0f-56ee-57af-8779-e24ef559d0e9
+		summarizeBy: none
+		sourceColumn: ID Vendedor
+
+	column 'ID Produto'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9fa1a31c-22ae-525b-8643-df341e56d3be
+		summarizeBy: none
+		sourceColumn: ID Produto
+
+	column Quantidade
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5bcf14f1-52b1-5453-95a2-34a7b8453feb
+		summarizeBy: none
+		sourceColumn: Quantidade
+
+	column 'Preço Unitário'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 3dcf5622-802b-5eee-890e-1d33531209d7
+		summarizeBy: none
+		sourceColumn: Preço Unitário
+
+	column 'Desconto %'
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 9ca6912d-329b-54fa-8e5a-0c35403759e2
+		summarizeBy: none
+		sourceColumn: Desconto %
+
+	column 'Valor Líquido'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 1fd37332-6996-5ddc-b87e-ede80cafba9f
+		summarizeBy: none
+		sourceColumn: Valor Líquido
+
+	column 'Custo Total'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 8889ab30-2bd3-5710-8985-9267cca0cf09
+		summarizeBy: none
+		sourceColumn: Custo Total
+
+	partition fVendas = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fVendas.csv"), [Delimiter = ";", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_item", Int64.Type}, {"id_pedido", Int64.Type}, {"data", type date}, {"id_cliente", Int64.Type}, {"id_vendedor", Int64.Type}, {"id_produto", Int64.Type}, {"quantidade", Int64.Type}, {"preco_unitario", type number}, {"desconto_pct", type number}, {"valor_liquido", type number}, {"custo_total", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_item", "ID Item"}, {"id_pedido", "ID Pedido"}, {"data", "Data"}, {"id_cliente", "ID Cliente"}, {"id_vendedor", "ID Vendedor"}, {"id_produto", "ID Produto"}, {"quantidade", "Quantidade"}, {"preco_unitario", "Preço Unitário"}, {"desconto_pct", "Desconto %"}, {"valor_liquido", "Valor Líquido"}, {"custo_total", "Custo Total"}})
+					in
+						Renomeado
+

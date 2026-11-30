@@ -1,0 +1,99 @@
+relationship fe83edb7-3186-5410-86ed-f23bbc0d36bc
+	fromColumn: dCentroCusto.'ID Empresa'
+	toColumn: dEmpresa.'ID Empresa'
+
+relationship b9ddfe19-23d4-5d21-86ec-174fb1c2b9e6
+	fromColumn: dCentroCusto.'ID Filial'
+	toColumn: dFilial.'ID Filial'
+
+relationship f221cff2-f29d-58ef-b545-e9f2109788f5
+	fromColumn: dColaboradores.'ID Cargo'
+	toColumn: dCargo.'ID Cargo'
+
+relationship db7c716a-5b96-541d-8bcc-637b1303777c
+	fromColumn: fQuadroMensal.Competência
+	toColumn: dCompetencia.Competência
+
+relationship 9d0c9817-bdde-5ffb-8568-b4472012d095
+	fromColumn: fMovimentos.Competência
+	toColumn: dCompetencia.Competência
+
+relationship b246b22a-a0c3-5575-bca1-0ccf66b0b654
+	fromColumn: fJornadaMensal.Competência
+	toColumn: dCompetencia.Competência
+
+relationship 9ab5a126-0e49-5a0f-97ab-caa253e4fc7e
+	fromColumn: fAusencias.Competência
+	toColumn: dCompetencia.Competência
+
+relationship 92e23295-b54d-578b-a20e-cea2a37e5265
+	fromColumn: fFolha.Competência
+	toColumn: dCompetencia.Competência
+
+relationship 4a12bf8a-bd1f-5ab9-a678-a154983d1a36
+	fromColumn: fSolicitacoes.Competência
+	toColumn: dCompetencia.Competência
+
+relationship bf906ad4-54b8-5d79-b5b2-c13e69c967ae
+	fromColumn: fQuadroMensal.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship 445c7021-8ab5-5474-aee5-5b8f09ee8756
+	fromColumn: fQuadroMensal.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship aa236ada-c8b3-547d-9a4a-efaf610c6e9f
+	fromColumn: fMovimentos.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship 312302bf-9b2c-5369-b982-8804b7673d32
+	fromColumn: fMovimentos.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship 9033cef3-fd31-5ca0-bade-d5793f4f099a
+	fromColumn: fJornadaMensal.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship c57dd79f-7349-5af3-9d72-e7913b8122b2
+	fromColumn: fJornadaMensal.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship a2163971-27a3-5921-bfe7-32ab60b87815
+	fromColumn: fAusencias.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship aad3e8f0-4e2e-5842-965a-6fd438e8790b
+	fromColumn: fAusencias.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship ed7591b4-e97d-5a26-a9fe-e60a68fdc609
+	fromColumn: fFolha.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship fdd17917-3562-5706-8112-f5e94032ecfc
+	fromColumn: fFolha.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship 0830465a-eb86-5b2f-bf41-f494cf52a8e6
+	fromColumn: fFerias.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship ed06f0e6-fa90-5ee2-8439-013ce855b62c
+	fromColumn: fFerias.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship 0e221890-e34f-5205-93f9-3659398d907e
+	fromColumn: fExames.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship 647593d3-3708-5e12-b04c-6607280b2372
+	fromColumn: fExames.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'
+
+relationship 83d4b9c1-b403-5120-801a-fe73db12ef3c
+	fromColumn: fSolicitacoes.'ID Centro Custo'
+	toColumn: dCentroCusto.'ID Centro Custo'
+
+relationship 47874253-91cb-599c-806d-0b8bbfd91fca
+	fromColumn: fSolicitacoes.'ID Colaborador'
+	toColumn: dColaboradores.'ID Colaborador'

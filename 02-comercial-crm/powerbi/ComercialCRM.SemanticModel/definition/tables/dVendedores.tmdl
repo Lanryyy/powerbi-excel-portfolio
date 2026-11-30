@@ -1,0 +1,34 @@
+table dVendedores
+	lineageTag: 1ba318a8-1116-51eb-84ec-c0dbbb44dfb9
+
+	column 'ID Vendedor'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d184c757-1454-59ff-8662-a56ad02c3eb4
+		summarizeBy: none
+		sourceColumn: ID Vendedor
+
+	column Vendedor
+		dataType: string
+		lineageTag: 34633ee0-4d17-517a-8a6b-632694cb649d
+		summarizeBy: none
+		sourceColumn: Vendedor
+
+	column Regional
+		dataType: string
+		lineageTag: cef3223c-abd8-5b4e-abd2-9225b8f29691
+		summarizeBy: none
+		sourceColumn: Regional
+
+	partition dVendedores = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dVendedores.csv"), [Delimiter = ";", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_vendedor", Int64.Type}, {"vendedor", type text}, {"regional", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_vendedor", "ID Vendedor"}, {"vendedor", "Vendedor"}, {"regional", "Regional"}})
+					in
+						Renomeado
+

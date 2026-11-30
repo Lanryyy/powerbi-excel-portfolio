@@ -1,0 +1,26 @@
+﻿id_conta;conta;grupo_dre;linha_dre;ordem;natureza;sinal
+101;Receita — Sudeste;Receita Operacional;Receita Bruta;1;variável;1
+102;Receita — Sul;Receita Operacional;Receita Bruta;2;variável;1
+103;Receita — Nordeste;Receita Operacional;Receita Bruta;3;variável;1
+104;Receita — Centro-Oeste;Receita Operacional;Receita Bruta;4;variável;1
+201;Impostos sobre vendas;Deduções da Receita;(−) Deduções;5;variável;-1
+202;Devoluções e abatimentos;Deduções da Receita;(−) Deduções;6;variável;-1
+301;Matéria-prima resina;Custos Industriais;(−) CMV;7;variável;-1
+302;Embalagem secundária;Custos Industriais;(−) CMV;8;variável;-1
+303;Mão de obra direta;Custos Industriais;(−) CMV;9;variável;-1
+304;Insumos e tintas industriais;Custos Industriais;(−) CMV;10;variável;-1
+305;Custos indiretos de fabricação;Custos Industriais;(−) CMV;11;variável;-1
+401;Fretes;Despesas Operacionais;(−) Despesas de Venda;12;variável;-1
+402;Comissões;Despesas Operacionais;(−) Despesas de Venda;13;variável;-1
+403;Verbas e promoções comerciais;Despesas Operacionais;(−) Despesas de Venda;14;variável;-1
+501;Energia elétrica;Despesas Operacionais;(−) Despesas Fixas;15;fixa;-1
+502;Manutenção;Despesas Operacionais;(−) Despesas Fixas;16;fixa;-1
+503;Viagens;Despesas Operacionais;(−) Despesas Fixas;17;fixa;-1
+504;Salários e encargos;Despesas Operacionais;(−) Despesas Fixas;18;fixa;-1
+505;Aluguéis e utilidades;Despesas Operacionais;(−) Despesas Fixas;19;fixa;-1
+506;Serviços de TI e administrativos;Despesas Operacionais;(−) Despesas Fixas;20;fixa;-1
+601;Depreciação de máquinas e equipamentos;Resultado Financeiro e Depreciação;(−) Depreciação e Financeiro;21;fixa;-1
+602;Juros e encargos financeiros;Resultado Financeiro e Depreciação;(−) Depreciação e Financeiro;22;fixa;-1
+603;Tarifas bancárias e IOF;Resultado Financeiro e Depreciação;(−) Depreciação e Financeiro;23;fixa;-1
+701;IRPJ;Tributos sobre o Lucro;(−) IR/CSLL;24;variável;-1
+702;CSLL;Tributos sobre o Lucro;(−) IR/CSLL;25;variável;-1

@@ -1,0 +1,205 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "855aa1d356762bddcf83",
+  "position": {
+    "x": 308,
+    "y": 730,
+    "z": 4000,
+    "height": 314,
+    "width": 578,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dCentroCusto"
+                    }
+                  },
+                  "Property": "Centro de Custo"
+                }
+              },
+              "queryRef": "dCentroCusto.Centro de Custo",
+              "nativeQueryRef": "Centro",
+              "displayName": "Centro"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Despesas Operacionais"
+                }
+              },
+              "queryRef": "Medidas.Despesas Operacionais",
+              "nativeQueryRef": "Valor",
+              "displayName": "Valor"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            },
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"top\":12,\"left\":100,\"right\":16,\"bottom\":12},\"signals\":[{\"name\":\"k\",\"value\":1,\"on\":[{\"events\":{\"source\":\"timer\",\"type\":16,\"filter\":\"event.elapsed < 3000\"},\"update\":\"min(1, event.elapsed / 600)\"}]},{\"name\":\"tw\",\"value\":1,\"on\":[{\"events\":\"@barras_centro:mouseover\",\"update\":\"0\"},{\"events\":\"@barras_centro:mouseout\",\"update\":\"1\"},{\"events\":{\"source\":\"timer\",\"type\":16,\"between\":[{\"source\":\"scope\",\"type\":\"mouseover\",\"markname\":\"barras_centro\"},{\"source\":\"scope\",\"type\":\"mouseout\",\"markname\":\"barras_centro\"}]},\"update\":\"min(1, tw + 0.12)\"}]},{\"name\":\"foco\",\"value\":null,\"on\":[{\"events\":\"@barras_centro:mouseover\",\"update\":\"datum[''Centro'']\"},{\"events\":\"@barras_centro:mouseout\",\"update\":\"null\"}]},{\"name\":\"selecaoPowerBI\",\"value\":[],\"on\":[{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"barras_centro\",\"filter\":[\"event.item && event.item.datum && (isValid(event.item.datum[''Centro'']) && event.item.datum[''Centro''] != '''')\"]},\"update\":\"pbiCrossFilterApply(event, ''datum[\\\\''Centro\\\\''] == _{Centro}_'')\"},{\"events\":{\"source\":\"view\",\"type\":\"mouseup\",\"filter\":[\"!event.item || indexof([''barras_centro''],event.item.mark.name) < 0\"]},\"update\":\"pbiCrossFilterClear()\"},{\"events\":{\"source\":\"view\",\"type\":\"dblclick\"},\"update\":\"pbiCrossFilterClear()\"}]}],\"data\":[{\"name\":\"dataset\"},{\"name\":\"dados\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum[''Centro'']) && datum[''Centro''] != '''' && (isValid(datum[''Valor'']))\"}]},{\"name\":\"__selecao_original\",\"source\":\"dataset\",\"transform\":[{\"type\":\"formula\",\"expr\":\"join([datum[''Centro'']], ''\\\\u001f'')\",\"as\":\"__chaveSelecao\"},{\"type\":\"formula\",\"expr\":\"datum.__selected__ == ''on'' ? 1 : 0\",\"as\":\"__ligado\"},{\"type\":\"formula\",\"expr\":\"datum.__selected__ == ''off'' ? 1 : 0\",\"as\":\"__desligado\"},{\"type\":\"aggregate\",\"groupby\":[\"__chaveSelecao\"],\"fields\":[\"__ligado\",\"__desligado\"],\"ops\":[\"max\",\"max\"],\"as\":[\"__maxLigado\",\"__maxDesligado\"]},{\"type\":\"formula\",\"expr\":\"datum.__maxLigado ? ''on'' : datum.__maxDesligado ? ''off'' : ''neutral''\",\"as\":\"__estadoSelecao\"}]},{\"name\":\"__selecao_marca_0\",\"source\":\"dados\",\"transform\":[{\"type\":\"formula\",\"expr\":\"join([datum[''Centro'']], ''\\\\u001f'')\",\"as\":\"__chaveSelecao\"},{\"type\":\"lookup\",\"from\":\"__selecao_original\",\"key\":\"__chaveSelecao\",\"fields\":[\"__chaveSelecao\"],\"values\":[\"__estadoSelecao\"],\"as\":[\"__marcaSelecionada\"],\"default\":\"neutral\"}]}],\"scales\":[{\"name\":\"y\",\"type\":\"band\",\"domain\":{\"data\":\"dados\",\"field\":\"Centro\",\"sort\":{\"field\":\"Valor\",\"order\":\"descending\",\"op\":\"max\"}},\"range\":[0,{\"signal\":\"height\"}],\"padding\":0.28},{\"name\":\"x\",\"type\":\"linear\",\"domain\":{\"data\":\"dados\",\"field\":\"Valor\"},\"range\":[0,{\"signal\":\"width - 75\"}],\"zero\":true,\"nice\":true}],\"axes\":[{\"orient\":\"left\",\"scale\":\"y\",\"domain\":false,\"ticks\":false,\"labelPadding\":10,\"labelFontSize\":12,\"labelColor\":\"#E8EDF5\",\"labelFont\":\"Segoe UI\"}],\"marks\":[{\"name\":\"barras_centro\",\"type\":\"rect\",\"from\":{\"data\":\"__selecao_marca_0\"},\"encode\":{\"update\":{\"x\":{\"value\":0},\"x2\":{\"signal\":\"scale(''x'', datum[''Valor'']) * k\"},\"y\":{\"signal\":\"scale(''y'', datum[''Centro''])\"},\"height\":{\"signal\":\"bandwidth(''y'')\"},\"fill\":{\"signal\":\"''#5B9BEA''\"},\"cornerRadiusTopRight\":{\"value\":3},\"cornerRadiusBottomRight\":{\"value\":3},\"opacity\":{\"signal\":\"(datum.__marcaSelecionada == ''on'' ? 1 : (isValid(datum[''Valor'']) ? (foco == null || datum[''Centro''] == foco ? 1 : 1 - 0.65 * tw) : 0)) * (datum.__marcaSelecionada == ''off'' ? .35 : 1)\"},\"tooltip\":{\"signal\":\"{''Centro de Custo'': datum[''Centro''], ''Despesas'': (datum[''Valor''] < 0 ? ''−R$ '' : ''R$ '') + replace(format(abs(datum[''Valor'']) / 1000000, ''.1f''), ''.'', '','') + '' mi'', ''Mostra'': ''Despesas operacionais acumuladas por centro de custo'', ''Como ler'': ''Clique no centro de custo para filtrar o painel''}\"},\"stroke\":{\"signal\":\"datum.__marcaSelecionada == ''on'' ? ''#E8EDF5'' : (''transparent'')\"},\"strokeWidth\":{\"signal\":\"datum.__marcaSelecionada == ''on'' ? 2 : (0)\"},\"cursor\":{\"signal\":\"isValid(datum[''Centro'']) && datum[''Centro''] != '''' ? ''pointer'' : ''default''\"}}}},{\"name\":\"rotulos_centro\",\"type\":\"text\",\"from\":{\"data\":\"dados\"},\"interactive\":false,\"encode\":{\"update\":{\"x\":{\"signal\":\"scale(''x'', datum[''Valor'']) * k + 8\"},\"y\":{\"signal\":\"scale(''y'', datum[''Centro'']) + bandwidth(''y'') / 2\"},\"text\":{\"signal\":\"isValid(datum[''Valor'']) ? (datum[''Valor''] < 0 ? ''−R$ '' : ''R$ '') + replace(format(abs(datum[''Valor'']) / 1000000, ''.1f''), ''.'', '','') + '' mi'' : ''''\"},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"},\"fontSize\":{\"value\":13},\"fontWeight\":{\"value\":\"bold\"},\"fontFamily\":{\"value\":\"Segoe UI\"},\"fill\":{\"signal\":\"''#E8EDF5''\"},\"opacity\":{\"signal\":\"isValid(datum[''Valor'']) ? (k * (foco == null || datum[''Centro''] == foco ? 1 : 1 - 0.65 * tw)) : 0\"}}}}],\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null}}}'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.0.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

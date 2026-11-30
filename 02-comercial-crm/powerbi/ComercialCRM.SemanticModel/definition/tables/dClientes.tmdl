@@ -1,0 +1,59 @@
+table dClientes
+	lineageTag: a76d5879-ccdf-50e1-b908-1099c817b69e
+
+	column 'ID Cliente'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a47c6e2f-f2d1-5b58-a599-a10185017410
+		summarizeBy: none
+		sourceColumn: ID Cliente
+
+	column Cliente
+		dataType: string
+		lineageTag: 4b414752-ae3a-53cd-92d8-e3e338911327
+		summarizeBy: none
+		sourceColumn: Cliente
+
+	column Regional
+		dataType: string
+		lineageTag: 72193fbf-813b-5fed-a887-3e634d5402d7
+		summarizeBy: none
+		sourceColumn: Regional
+
+	column UF
+		dataType: string
+		lineageTag: 67e0ccc8-528d-58ab-8772-6a628bf98394
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Segmento
+		dataType: string
+		lineageTag: 1ce2af26-d2f4-5658-9732-6150b43dfd18
+		summarizeBy: none
+		sourceColumn: Segmento
+
+	column 'Canal de Origem'
+		dataType: string
+		lineageTag: 8be1e1dc-d9ba-5dba-b2da-326d1b2013c5
+		summarizeBy: none
+		sourceColumn: Canal de Origem
+
+	column 'Primeira Compra'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 33b5646b-970d-5c7c-a2fd-845a83acf80d
+		summarizeBy: none
+		sourceColumn: Primeira Compra
+
+	partition dClientes = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dClientes.csv"), [Delimiter = ";", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_cliente", Int64.Type}, {"cliente", type text}, {"regional", type text}, {"uf", type text}, {"segmento", type text}, {"canal_origem", type text}, {"data_primeira_compra", type date}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_cliente", "ID Cliente"}, {"cliente", "Cliente"}, {"regional", "Regional"}, {"uf", "UF"}, {"segmento", "Segmento"}, {"canal_origem", "Canal de Origem"}, {"data_primeira_compra", "Primeira Compra"}})
+					in
+						Renomeado
+

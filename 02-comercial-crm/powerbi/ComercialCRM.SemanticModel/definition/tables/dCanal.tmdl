@@ -1,0 +1,26 @@
+table dCanal
+	lineageTag: d4294ad4-d017-5f1a-8ce3-00ae9f1fb2c4
+
+	column Canal
+		dataType: string
+		lineageTag: 3e98155d-983e-5445-82de-d4a7fff48997
+		summarizeBy: none
+		sourceColumn: Canal
+		sortByColumn: Ordem
+
+	column Ordem
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6cd93d3f-a9aa-52eb-b1c7-d82bcbff2e32
+		summarizeBy: none
+		sourceColumn: Ordem
+
+	partition dCanal = m
+		mode: import
+		source =
+				let
+					Fonte = #table(type table [Canal = text, Ordem = Int64.Type], {{"Indicação", 1}, {"Site", 2}, {"Feiras", 3}, {"Prospecção ativa", 4}})
+				in
+					Fonte
+

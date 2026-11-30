@@ -1,0 +1,27 @@
+table dEmpresa
+	lineageTag: 613e1d55-3db4-5a6b-9bb1-4c5ecaf84959
+
+	column 'ID Empresa'
+		dataType: string
+		isKey
+		isHidden
+		lineageTag: 0b1cb325-8d29-514c-9d9f-bb5cd72679ab
+		summarizeBy: none
+		sourceColumn: ID Empresa
+
+	column Empresa
+		dataType: string
+		lineageTag: 6ccd8658-25ed-55c5-9cc8-9056e6890688
+		summarizeBy: none
+		sourceColumn: Empresa
+
+	partition dEmpresa = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dEmpresa.csv"), [Delimiter = ";", Columns = 2, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_empresa", type text}, {"empresa", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_empresa", "ID Empresa"}, {"empresa", "Empresa"}})
+					in
+						Renomeado

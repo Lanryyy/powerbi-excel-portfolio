@@ -1,0 +1,43 @@
+table fMetas
+	lineageTag: d7efa81e-660a-568a-8d2a-e3ab85f84f4d
+
+	column Ano-Mês
+		dataType: string
+		lineageTag: bdf47fbd-1c8f-5f7c-8b2d-de8cdd25752b
+		summarizeBy: none
+		sourceColumn: Ano-Mês
+
+	column 'ID Vendedor'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: bf87113b-fefe-528b-b82f-7f125669e0bc
+		summarizeBy: none
+		sourceColumn: ID Vendedor
+
+	column Meta
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: ed832b83-8765-5e9a-8f59-65be164e6cf2
+		summarizeBy: none
+		sourceColumn: Meta
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: db532b0f-5a5f-5d53-b17e-03505726160b
+		summarizeBy: none
+		sourceColumn: Data
+
+	partition fMetas = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fMetas.csv"), [Delimiter = ";", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"ano_mes", type text}, {"id_vendedor", Int64.Type}, {"meta", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"ano_mes", "Ano-Mês"}, {"id_vendedor", "ID Vendedor"}, {"meta", "Meta"}}),
+						ComData = Table.AddColumn(Renomeado, "Data", each Date.FromText([#"Ano-Mês"] & "-01", [Culture = "en-US"]), type date)
+					in
+						ComData
+

@@ -1,0 +1,38 @@
+table dAging
+	lineageTag: 75a3814a-f3bf-5407-9bb4-9726ed1b668b
+
+	column Faixa
+		dataType: string
+		lineageTag: 5506c6f0-1f8a-5288-a89c-43d3a9cbba18
+		summarizeBy: none
+		sortByColumn: Ordem
+		sourceColumn: Faixa
+
+	column Ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: a0b2204f-8183-5c86-bcf1-9b4323929432
+		summarizeBy: none
+		sourceColumn: Ordem
+
+	column 'Dias Mín'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5cb816b5-e6de-59ee-bd91-29773ce3011b
+		summarizeBy: none
+		sourceColumn: Dias Mín
+
+	column 'Dias Máx'
+		dataType: int64
+		formatString: 0
+		lineageTag: fffa2ced-f764-51d0-b520-00c19b6e17a3
+		summarizeBy: none
+		sourceColumn: Dias Máx
+
+	partition dAging = m
+		mode: import
+		source =
+			let
+				Fonte = #table(type table [Faixa = text, Ordem = Int64.Type, #"Dias Mín" = Int64.Type, #"Dias Máx" = Int64.Type], {{"A vencer", 1, -99999, 0}, {"1–30", 2, 1, 30}, {"31–60", 3, 31, 60}, {"61–90", 4, 61, 90}, {"+90", 5, 91, 99999}})
+			in
+				Fonte

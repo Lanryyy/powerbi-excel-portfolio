@@ -1,0 +1,312 @@
+{
+  "empresa": "Norte Embalagens",
+  "semente": 20251231,
+  "periodo": {
+    "inicio": "2024-01-01",
+    "fim": "2025-12-31",
+    "data_referencia": "2025-12-31"
+  },
+  "contagem_linhas": {
+    "dCalendario": 731,
+    "dCentroCusto": 8,
+    "dPlanoContas": 25,
+    "fLancamentos": 5000,
+    "fOrcamento": 468,
+    "fTitulos": 1200
+  },
+  "totais_linha_dre": {
+    "real_2024": {
+      "Receita Bruta": 44550000.0,
+      "(−) Deduções": -8030000.0,
+      "Receita Líquida": 36520000.0,
+      "(−) CMV": -24900000.0,
+      "Lucro Bruto": 11620000.0,
+      "(−) Despesas de Venda": -2200000.0,
+      "(−) Despesas Fixas": -5420000.0,
+      "EBITDA": 4000000.0,
+      "(−) Depreciação e Financeiro": -1400000.0,
+      "(−) IR/CSLL": -900000.0,
+      "Lucro Líquido": 1700000.0
+    },
+    "real_2025": {
+      "Receita Bruta": 48800000.0,
+      "(−) Deduções": -8800000.0,
+      "Receita Líquida": 40000000.0,
+      "(−) CMV": -26400000.0,
+      "Lucro Bruto": 13600000.0,
+      "(−) Despesas de Venda": -2400000.0,
+      "(−) Despesas Fixas": -5700000.0,
+      "EBITDA": 5500000.0,
+      "(−) Depreciação e Financeiro": -1500000.0,
+      "(−) IR/CSLL": -1300000.0,
+      "Lucro Líquido": 2700000.0
+    },
+    "orcado_2025": {
+      "Receita Bruta": 50700000.0,
+      "(−) Deduções": -9100000.0,
+      "Receita Líquida": 41600000.0,
+      "(−) CMV": -27200000.0,
+      "Lucro Bruto": 14400000.0,
+      "(−) Despesas de Venda": -2500000.0,
+      "(−) Despesas Fixas": -5900000.0,
+      "EBITDA": 6000000.0,
+      "(−) Depreciação e Financeiro": -1500000.0,
+      "(−) IR/CSLL": -1400000.0,
+      "Lucro Líquido": 3100000.0
+    }
+  },
+  "margem_bruta_pct": {
+    "2024": 31.82,
+    "2025": 34.0,
+    "jan_fev_2025": 31.62,
+    "mar_dez_2025": 34.36
+  },
+  "receita_liquida_mensal_2025": {
+    "2025-01": 2600000.0,
+    "2025-02": 2700000.0,
+    "2025-03": 3000000.0,
+    "2025-04": 3100000.0,
+    "2025-05": 3200000.0,
+    "2025-06": 3200000.0,
+    "2025-07": 3300000.0,
+    "2025-08": 3400000.0,
+    "2025-09": 3500000.0,
+    "2025-10": 3700000.0,
+    "2025-11": 3900000.0,
+    "2025-12": 4400000.0
+  },
+  "receita_liquida_mensal_2024": {
+    "2024-01": 2373800.0,
+    "2024-02": 2465100.0,
+    "2024-03": 2739000.0,
+    "2024-04": 2830300.0,
+    "2024-05": 2921600.0,
+    "2024-06": 2921600.0,
+    "2024-07": 3012900.0,
+    "2024-08": 3104200.0,
+    "2024-09": 3195500.0,
+    "2024-10": 3378100.0,
+    "2024-11": 3560700.0,
+    "2024-12": 4017200.0
+  },
+  "despesas_por_centro_custo_2025": {
+    "Produção": 2700000.0,
+    "Comercial": 1600000.0,
+    "Logística": 1300000.0,
+    "Marketing": 400000.0,
+    "Administrativo": 1000000.0,
+    "Financeiro": 300000.0,
+    "TI": 500000.0,
+    "Diretoria": 300000.0
+  },
+  "desvios_por_conta_2025": {
+    "Receita — Sudeste": -850000.0,
+    "Receita — Sul": -388000.0,
+    "Receita — Nordeste": -362000.0,
+    "Receita — Centro-Oeste": -300000.0,
+    "Impostos sobre vendas": 255000.0,
+    "Devoluções e abatimentos": 45000.0,
+    "Matéria-prima resina": -164000.0,
+    "Embalagem secundária": 264000.0,
+    "Mão de obra direta": 250000.0,
+    "Insumos e tintas industriais": 250000.0,
+    "Custos indiretos de fabricação": 200000.0,
+    "Fretes": -205000.0,
+    "Comissões": 86000.0,
+    "Verbas e promoções comerciais": 219000.0,
+    "Energia elétrica": -412000.0,
+    "Manutenção": -98000.0,
+    "Viagens": 64000.0,
+    "Salários e encargos": 326000.0,
+    "Aluguéis e utilidades": 160000.0,
+    "Serviços de TI e administrativos": 160000.0,
+    "Depreciação de máquinas e equipamentos": 0.0,
+    "Juros e encargos financeiros": 0.0,
+    "Tarifas bancárias e IOF": 0.0,
+    "IRPJ": 70000.0,
+    "CSLL": 30000.0
+  },
+  "desvios_por_conta_2025_detalhe": {
+    "Receita — Sudeste": {
+      "real_2025": 22500000.0,
+      "orcado_2025": 23350000.0,
+      "real_menos_orcado": -850000.0,
+      "variacao_magnitude": -850000.0
+    },
+    "Receita — Sul": {
+      "real_2025": 12112000.0,
+      "orcado_2025": 12500000.0,
+      "real_menos_orcado": -388000.0,
+      "variacao_magnitude": -388000.0
+    },
+    "Receita — Nordeste": {
+      "real_2025": 8188000.0,
+      "orcado_2025": 8550000.0,
+      "real_menos_orcado": -362000.0,
+      "variacao_magnitude": -362000.0
+    },
+    "Receita — Centro-Oeste": {
+      "real_2025": 6000000.0,
+      "orcado_2025": 6300000.0,
+      "real_menos_orcado": -300000.0,
+      "variacao_magnitude": -300000.0
+    },
+    "Impostos sobre vendas": {
+      "real_2025": -7480000.0,
+      "orcado_2025": -7735000.0,
+      "real_menos_orcado": 255000.0,
+      "variacao_magnitude": -255000.0
+    },
+    "Devoluções e abatimentos": {
+      "real_2025": -1320000.0,
+      "orcado_2025": -1365000.0,
+      "real_menos_orcado": 45000.0,
+      "variacao_magnitude": -45000.0
+    },
+    "Matéria-prima resina": {
+      "real_2025": -11664000.0,
+      "orcado_2025": -11500000.0,
+      "real_menos_orcado": -164000.0,
+      "variacao_magnitude": 164000.0
+    },
+    "Embalagem secundária": {
+      "real_2025": -4236000.0,
+      "orcado_2025": -4500000.0,
+      "real_menos_orcado": 264000.0,
+      "variacao_magnitude": -264000.0
+    },
+    "Mão de obra direta": {
+      "real_2025": -5500000.0,
+      "orcado_2025": -5750000.0,
+      "real_menos_orcado": 250000.0,
+      "variacao_magnitude": -250000.0
+    },
+    "Insumos e tintas industriais": {
+      "real_2025": -2800000.0,
+      "orcado_2025": -3050000.0,
+      "real_menos_orcado": 250000.0,
+      "variacao_magnitude": -250000.0
+    },
+    "Custos indiretos de fabricação": {
+      "real_2025": -2200000.0,
+      "orcado_2025": -2400000.0,
+      "real_menos_orcado": 200000.0,
+      "variacao_magnitude": -200000.0
+    },
+    "Fretes": {
+      "real_2025": -1355000.0,
+      "orcado_2025": -1150000.0,
+      "real_menos_orcado": -205000.0,
+      "variacao_magnitude": 205000.0
+    },
+    "Comissões": {
+      "real_2025": -714000.0,
+      "orcado_2025": -800000.0,
+      "real_menos_orcado": 86000.0,
+      "variacao_magnitude": -86000.0
+    },
+    "Verbas e promoções comerciais": {
+      "real_2025": -331000.0,
+      "orcado_2025": -550000.0,
+      "real_menos_orcado": 219000.0,
+      "variacao_magnitude": -219000.0
+    },
+    "Energia elétrica": {
+      "real_2025": -1812000.0,
+      "orcado_2025": -1400000.0,
+      "real_menos_orcado": -412000.0,
+      "variacao_magnitude": 412000.0
+    },
+    "Manutenção": {
+      "real_2025": -798000.0,
+      "orcado_2025": -700000.0,
+      "real_menos_orcado": -98000.0,
+      "variacao_magnitude": 98000.0
+    },
+    "Viagens": {
+      "real_2025": -316000.0,
+      "orcado_2025": -380000.0,
+      "real_menos_orcado": 64000.0,
+      "variacao_magnitude": -64000.0
+    },
+    "Salários e encargos": {
+      "real_2025": -1694000.0,
+      "orcado_2025": -2020000.0,
+      "real_menos_orcado": 326000.0,
+      "variacao_magnitude": -326000.0
+    },
+    "Aluguéis e utilidades": {
+      "real_2025": -500000.0,
+      "orcado_2025": -660000.0,
+      "real_menos_orcado": 160000.0,
+      "variacao_magnitude": -160000.0
+    },
+    "Serviços de TI e administrativos": {
+      "real_2025": -580000.0,
+      "orcado_2025": -740000.0,
+      "real_menos_orcado": 160000.0,
+      "variacao_magnitude": -160000.0
+    },
+    "Depreciação de máquinas e equipamentos": {
+      "real_2025": -900000.0,
+      "orcado_2025": -900000.0,
+      "real_menos_orcado": 0.0,
+      "variacao_magnitude": 0.0
+    },
+    "Juros e encargos financeiros": {
+      "real_2025": -450000.0,
+      "orcado_2025": -450000.0,
+      "real_menos_orcado": 0.0,
+      "variacao_magnitude": 0.0
+    },
+    "Tarifas bancárias e IOF": {
+      "real_2025": -150000.0,
+      "orcado_2025": -150000.0,
+      "real_menos_orcado": 0.0,
+      "variacao_magnitude": 0.0
+    },
+    "IRPJ": {
+      "real_2025": -950000.0,
+      "orcado_2025": -1020000.0,
+      "real_menos_orcado": 70000.0,
+      "variacao_magnitude": -70000.0
+    },
+    "CSLL": {
+      "real_2025": -350000.0,
+      "orcado_2025": -380000.0,
+      "real_menos_orcado": 30000.0,
+      "variacao_magnitude": -30000.0
+    }
+  },
+  "estouro_energia_2025": {
+    "mar_2025_producao": 168750.0,
+    "media_demais_meses_producao": 125000.0,
+    "acima_do_padrao_pct": 35.0,
+    "desvio_anual_energia_eletrica": 412000.0
+  },
+  "aging_recebiveis_2025_12_31": {
+    "A vencer": 7200000.0,
+    "1–30 dias": 500000.0,
+    "31–60 dias": 150000.0,
+    "61–90 dias": 70000.0,
+    "+90 dias": 50000.0
+  },
+  "carteira_receber_aberta_2025_12_31": 7970000.0,
+  "vencidos_mais_30_dias_2025_12_31": 270000.0,
+  "inadimplencia_2025_12_31_pct": 3.39,
+  "inadimplencia_2024_12_31_pct": 2.3,
+  "inadimplencia_mensal_2025_pct": {
+    "2025-01": 2.0,
+    "2025-02": 2.03,
+    "2025-03": 2.1,
+    "2025-04": 2.2,
+    "2025-05": 2.3,
+    "2025-06": 2.4,
+    "2025-07": 2.8,
+    "2025-08": 3.1,
+    "2025-09": 3.3,
+    "2025-10": 3.36,
+    "2025-11": 3.38,
+    "2025-12": 3.39
+  }
+}

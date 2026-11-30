@@ -1,0 +1,60 @@
+table dPlanoContas
+	lineageTag: d9ff685c-9d37-5432-85e2-3204d393caf4
+
+	column 'ID Conta'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 400abedb-0e9a-5f1a-b872-566e42e025d9
+		summarizeBy: none
+		sourceColumn: ID Conta
+
+	column Conta
+		dataType: string
+		lineageTag: add7704a-6aac-5da2-b02b-1fe1184f340d
+		summarizeBy: none
+		sourceColumn: Conta
+
+	column 'Grupo DRE'
+		dataType: string
+		lineageTag: c8c32006-dc04-5c34-85c8-b093d26bed77
+		summarizeBy: none
+		sourceColumn: Grupo DRE
+
+	column 'Linha DRE'
+		dataType: string
+		lineageTag: aa79f93e-627e-514a-a665-074759a5d85b
+		summarizeBy: none
+		sourceColumn: Linha DRE
+
+	column Ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: 54f4fd89-5483-5a75-b793-e1b5c45628c3
+		summarizeBy: none
+		sourceColumn: Ordem
+
+	column Natureza
+		dataType: string
+		lineageTag: 4a760868-cd5f-54ac-bcda-c3ce1598c1e7
+		summarizeBy: none
+		sourceColumn: Natureza
+
+	column Sinal
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fe06470a-8933-5ccb-8895-b80cc256efb0
+		summarizeBy: none
+		sourceColumn: Sinal
+
+	partition dPlanoContas = m
+		mode: import
+		source =
+			let
+					Origem = Csv.Document(File.Contents(pPastaDados & "\dPlanoContas.csv"), [Delimiter = ";", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+					Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_conta", Int64.Type}, {"conta", type text}, {"grupo_dre", type text}, {"linha_dre", type text}, {"ordem", Int64.Type}, {"natureza", type text}, {"sinal", Int64.Type}}, "en-US"),
+					Renomeado = Table.RenameColumns(Tipos, {{"id_conta", "ID Conta"}, {"conta", "Conta"}, {"grupo_dre", "Grupo DRE"}, {"linha_dre", "Linha DRE"}, {"ordem", "Ordem"}, {"natureza", "Natureza"}, {"sinal", "Sinal"}})
+				in
+					Renomeado

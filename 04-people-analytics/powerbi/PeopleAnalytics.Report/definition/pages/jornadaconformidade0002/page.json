@@ -1,0 +1,186 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "jornadaconformidade0002",
+  "displayName": "Jornada e conformidade",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F6F5FA'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "8979d134f156aadeebb4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "7695ddc52b4a32596b63",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "ccf1695aed39854525a5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "0f88555fab93061db206",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "45134ab855722386f99c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "7f48720b43b2171a9eb4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "a5834c737edce8669b2a",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "328884ff9969b777aada",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "77b237ab9fd7d01ebe3c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "248de4aaf2dd186bc47c",
+      "target": "e1a8c828731fc9cfd1b8",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "8979d134f156aadeebb4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "7695ddc52b4a32596b63",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "ccf1695aed39854525a5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "0f88555fab93061db206",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "45134ab855722386f99c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "7f48720b43b2171a9eb4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "a5834c737edce8669b2a",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "248de4aaf2dd186bc47c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "77b237ab9fd7d01ebe3c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "328884ff9969b777aada",
+      "target": "e1a8c828731fc9cfd1b8",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "8979d134f156aadeebb4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "7695ddc52b4a32596b63",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "ccf1695aed39854525a5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "0f88555fab93061db206",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "45134ab855722386f99c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "7f48720b43b2171a9eb4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "a5834c737edce8669b2a",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "248de4aaf2dd186bc47c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "328884ff9969b777aada",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77b237ab9fd7d01ebe3c",
+      "target": "e1a8c828731fc9cfd1b8",
+      "type": "DataFilter"
+    }
+  ]
+}

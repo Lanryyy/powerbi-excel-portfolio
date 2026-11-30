@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="760" height="310" rx="8" fill="#FFFFFF" stroke="#E2E7EF" stroke-width="1"/>
+<text x="20.0" y="26.0" font-size="13" font-weight="700" fill="#111A2E" text-anchor="start">Faturamento mensal 2025 × meta e comparação com 2024 (R$ mi)</text>
+<rect x="440" y="16" width="12" height="10" rx="2" fill="#A8B1F0"/>
+<text x="457.0" y="25.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="start">Jan–Set 25</text>
+<rect x="520" y="16" width="12" height="10" rx="2" fill="#4453D3"/>
+<text x="537.0" y="25.0" font-size="10" font-weight="600" fill="#4B5A72" text-anchor="start">Q4 25</text>
+<line x1="582" y1="21" x2="600" y2="21" stroke="#111A2E" stroke-width="2" stroke-dasharray="4,2"/>
+<text x="605.0" y="25.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="start">Meta 25</text>
+<line x1="658" y1="21" x2="676" y2="21" stroke="#8A97AB" stroke-width="1.8"/>
+<text x="681.0" y="25.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="start">Real 24</text>
+<rect x="565.5" y="46" width="170.5" height="228" rx="6" fill="#F4F6FA"/>
+<text x="650.8" y="60.0" font-size="9.5" font-weight="700" fill="#4453D3" text-anchor="middle">Q4: R$ 9,80 mi (+11,3% YoY)</text>
+<line x1="54" y1="268.0" x2="736" y2="268.0" stroke="#E2E7EF" stroke-width="1"/>
+<text x="46.0" y="272.0" font-size="10" font-weight="400" fill="#8A97AB" text-anchor="end">0</text>
+<line x1="54" y1="216.6" x2="736" y2="216.6" stroke="#E2E7EF" stroke-width="1"/>
+<text x="46.0" y="220.6" font-size="10" font-weight="400" fill="#8A97AB" text-anchor="end">1</text>
+<line x1="54" y1="165.1" x2="736" y2="165.1" stroke="#E2E7EF" stroke-width="1"/>
+<text x="46.0" y="169.1" font-size="10" font-weight="400" fill="#8A97AB" text-anchor="end">2</text>
+<line x1="54" y1="113.7" x2="736" y2="113.7" stroke="#E2E7EF" stroke-width="1"/>
+<text x="46.0" y="117.7" font-size="10" font-weight="400" fill="#8A97AB" text-anchor="end">3</text>
+<line x1="54" y1="62.3" x2="736" y2="62.3" stroke="#E2E7EF" stroke-width="1"/>
+<text x="46.0" y="66.3" font-size="10" font-weight="400" fill="#8A97AB" text-anchor="end">4</text>
+<rect x="66.5" y="154.9" width="31.8" height="113.1" rx="3" fill="#A8B1F0"/>
+<text x="82.4" y="168.9" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,20</text>
+<text x="82.4" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Jan</text>
+<rect x="123.3" y="160.0" width="31.8" height="108.0" rx="3" fill="#A8B1F0"/>
+<text x="139.2" y="174.0" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,10</text>
+<text x="139.2" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Fev</text>
+<rect x="180.2" y="144.6" width="31.8" height="123.4" rx="3" fill="#A8B1F0"/>
+<text x="196.1" y="158.6" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,40</text>
+<text x="196.1" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Mar</text>
+<rect x="237.0" y="139.4" width="31.8" height="128.6" rx="3" fill="#A8B1F0"/>
+<text x="252.9" y="153.4" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,50</text>
+<text x="252.9" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Abr</text>
+<rect x="293.8" y="134.3" width="31.8" height="133.7" rx="3" fill="#A8B1F0"/>
+<text x="309.8" y="148.3" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,60</text>
+<text x="309.8" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Mai</text>
+<rect x="350.7" y="134.3" width="31.8" height="133.7" rx="3" fill="#A8B1F0"/>
+<text x="366.6" y="148.3" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,60</text>
+<text x="366.6" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Jun</text>
+<rect x="407.5" y="129.1" width="31.8" height="138.9" rx="3" fill="#A8B1F0"/>
+<text x="423.4" y="143.1" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,70</text>
+<text x="423.4" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Jul</text>
+<rect x="464.3" y="129.1" width="31.8" height="138.9" rx="3" fill="#A8B1F0"/>
+<text x="480.2" y="143.1" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,70</text>
+<text x="480.2" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Ago</text>
+<rect x="521.2" y="124.0" width="31.8" height="144.0" rx="3" fill="#A8B1F0"/>
+<text x="537.1" y="138.0" font-size="8.6" font-weight="700" fill="#111A2E" text-anchor="middle">2,80</text>
+<text x="537.1" y="292.0" font-size="10" font-weight="400" fill="#4B5A72" text-anchor="middle">Set</text>
+<rect x="578.0" y="113.7" width="31.8" height="154.3" rx="3" fill="#4453D3"/>
+<text x="593.9" y="127.7" font-size="8.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">3,00</text>
+<text x="593.9" y="292.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="middle">Out</text>
+<rect x="634.8" y="103.4" width="31.8" height="164.6" rx="3" fill="#4453D3"/>
+<text x="650.8" y="117.4" font-size="8.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">3,20</text>
+<text x="650.8" y="292.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="middle">Nov</text>
+<rect x="691.7" y="82.9" width="31.8" height="185.1" rx="3" fill="#4453D3"/>
+<text x="707.6" y="96.9" font-size="8.6" font-weight="700" fill="#FFFFFF" text-anchor="middle">3,60</text>
+<text x="707.6" y="292.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="middle">Dez</text>
+<polyline fill="none" stroke="#8A97AB" stroke-width="1.8" points="82.4,166.4 139.2,171.0 196.1,157.1 252.9,152.5 309.8,147.9 366.6,147.9 423.4,143.3 480.2,143.3 537.1,138.7 593.9,129.4 650.8,120.2 707.6,101.8"/>
+<polyline fill="none" stroke="#111A2E" stroke-width="2" stroke-dasharray="4,3" points="82.4,150.4 139.2,155.7 196.1,139.7 252.9,134.4 309.8,129.0 366.6,129.0 423.4,123.7 480.2,123.7 537.1,118.3 593.9,107.6 650.8,96.9 707.6,75.6"/>
+<circle cx="82.4" cy="150.4" r="2.8" fill="#111A2E"/>
+<circle cx="139.2" cy="155.7" r="2.8" fill="#111A2E"/>
+<circle cx="196.1" cy="139.7" r="2.8" fill="#111A2E"/>
+<circle cx="252.9" cy="134.4" r="2.8" fill="#111A2E"/>
+<circle cx="309.8" cy="129.0" r="2.8" fill="#111A2E"/>
+<circle cx="366.6" cy="129.0" r="2.8" fill="#111A2E"/>
+<circle cx="423.4" cy="123.7" r="2.8" fill="#111A2E"/>
+<circle cx="480.2" cy="123.7" r="2.8" fill="#111A2E"/>
+<circle cx="537.1" cy="118.3" r="2.8" fill="#111A2E"/>
+<circle cx="593.9" cy="107.6" r="2.8" fill="#111A2E"/>
+<circle cx="650.8" cy="96.9" r="2.8" fill="#111A2E"/>
+<circle cx="707.6" cy="75.6" r="2.8" fill="#111A2E"/>
+</svg>

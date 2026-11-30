@@ -1,0 +1,52 @@
+relationship 35fd40a2-00d5-50d3-bfee-1cbedb7da076
+	fromColumn: fVendas.Data
+	toColumn: dCalendario.Data
+
+relationship 7ebac1a5-a976-5033-84da-81ed83e926fb
+	fromColumn: fVendas.'ID Cliente'
+	toColumn: dClientes.'ID Cliente'
+
+relationship 37a8f609-3d7f-5df5-bb02-216cff10ed19
+	fromColumn: fVendas.'ID Vendedor'
+	toColumn: dVendedores.'ID Vendedor'
+
+relationship ae6f1cbe-7d8a-5f08-89f4-906283ef9d5b
+	fromColumn: fVendas.'ID Produto'
+	toColumn: dProdutos.'ID Produto'
+
+relationship 64649cc1-9cfb-5508-b129-9175ddb39c6c
+	fromColumn: fMetas.Data
+	toColumn: dCalendario.Data
+
+relationship df3b39e5-54a4-504b-b3fb-03d781b3ab3e
+	fromColumn: fMetas.'ID Vendedor'
+	toColumn: dVendedores.'ID Vendedor'
+
+relationship 8ec75dc4-3703-57ba-83d9-06540e95c370
+	fromColumn: fPipeline.'Data Criação'
+	toColumn: dCalendario.Data
+
+relationship 9c7340f3-101d-511f-bd7b-e029dbf91dc7
+	fromColumn: fPipeline.'ID Vendedor'
+	toColumn: dVendedores.'ID Vendedor'
+
+relationship 8a440d19-7625-547b-8a73-7841843c6393
+	fromColumn: fPipeline.'ID Cliente'
+	toColumn: dClientes.'ID Cliente'
+
+relationship 914374fe-5d74-563f-afe4-3a4b1a18d2e0
+	fromColumn: fPipeline.'Canal de Origem'
+	toColumn: dCanal.Canal
+
+relationship 46153000-5016-5e00-87d0-8c51868a7310
+	fromColumn: fMarketing.Data
+	toColumn: dCalendario.Data
+
+relationship 0ae332af-2e76-5521-8c1e-bdcd36f255c9
+	fromColumn: fMarketing.'Canal de Origem'
+	toColumn: dCanal.Canal
+
+relationship f28508d0-ad57-537c-8ef2-2f01c0226510
+	fromColumn: fEstoque.'ID Produto'
+	toColumn: dProdutos.'ID Produto'
+

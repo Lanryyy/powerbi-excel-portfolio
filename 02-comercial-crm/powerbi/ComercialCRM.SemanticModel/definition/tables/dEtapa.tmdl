@@ -1,0 +1,26 @@
+table dEtapa
+	lineageTag: 181a0909-d493-51d4-b546-3d294ce7fd3b
+
+	column Etapa
+		dataType: string
+		lineageTag: 31b78282-1f06-5e14-b067-872d23e9ac4b
+		summarizeBy: none
+		sourceColumn: Etapa
+		sortByColumn: Ordem
+
+	column Ordem
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e701d7d5-3816-5345-a69c-c206ead92eb8
+		summarizeBy: none
+		sourceColumn: Ordem
+
+	partition dEtapa = m
+		mode: import
+		source =
+				let
+					Fonte = #table(type table [Etapa = text, Ordem = Int64.Type], {{"Prospecção", 1}, {"Qualificação", 2}, {"Proposta", 3}, {"Negociação", 4}, {"Fechado ganho", 5}})
+				in
+					Fonte
+

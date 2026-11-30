@@ -1,0 +1,68 @@
+table fFerias
+	lineageTag: 935755d8-9955-5bf3-b894-ae0067e1d369
+
+	column 'ID Férias'
+		dataType: int64
+		isHidden
+		lineageTag: 9abe77f5-08d2-56ca-807c-67ef70e10ea9
+		summarizeBy: none
+		sourceColumn: ID Férias
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: 804d5553-a5cf-594c-85ed-0850b2c16b76
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: 3328df00-e9c1-5a1b-8b17-56c7d7cfaa55
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Início Aquisitivo'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 174dd86d-ad9c-5ab3-b941-d3f108527bd9
+		summarizeBy: none
+		sourceColumn: Início Aquisitivo
+
+	column 'Fim Aquisitivo'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: d37ee890-e887-5d0b-8861-67d2a31847a1
+		summarizeBy: none
+		sourceColumn: Fim Aquisitivo
+
+	column 'Limite Concessão'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 1cf2d28a-d6f3-5094-92db-e52719019686
+		summarizeBy: none
+		sourceColumn: Limite Concessão
+
+	column 'Data Gozo'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 2ae56743-f88f-563b-86bc-a7774afd4fc3
+		summarizeBy: none
+		sourceColumn: Data Gozo
+
+	column Situação
+		dataType: string
+		lineageTag: d39f65db-38a2-587e-a55f-2f992099fab6
+		summarizeBy: none
+		sourceColumn: Situação
+
+	partition fFerias = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fFerias.csv"), [Delimiter = ";", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_ferias", Int64.Type}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"inicio_aquisitivo", type date}, {"fim_aquisitivo", type date}, {"limite_concessao", type date}, {"data_gozo", type date}, {"situacao", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_ferias", "ID Férias"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"inicio_aquisitivo", "Início Aquisitivo"}, {"fim_aquisitivo", "Fim Aquisitivo"}, {"limite_concessao", "Limite Concessão"}, {"data_gozo", "Data Gozo"}, {"situacao", "Situação"}})
+					in
+						Renomeado

@@ -1,0 +1,41 @@
+table fMarketing
+	lineageTag: 8fcaab4e-67ff-5432-9231-0569f25c226d
+
+	column Ano-Mês
+		dataType: string
+		lineageTag: 61140816-a6ae-5db9-b95b-05f9764a94e9
+		summarizeBy: none
+		sourceColumn: Ano-Mês
+
+	column 'Canal de Origem'
+		dataType: string
+		lineageTag: 33981ba9-92b6-5a9e-88db-218b6d86be55
+		summarizeBy: none
+		sourceColumn: Canal de Origem
+
+	column Investimento
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 884e53d5-f3c4-52b2-9c2f-8e902ac60bb0
+		summarizeBy: none
+		sourceColumn: Investimento
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 83c3d5e6-51e4-55bd-a7d0-4d3119ce2a76
+		summarizeBy: none
+		sourceColumn: Data
+
+	partition fMarketing = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fMarketing.csv"), [Delimiter = ";", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"ano_mes", type text}, {"canal_origem", type text}, {"investimento", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"ano_mes", "Ano-Mês"}, {"canal_origem", "Canal de Origem"}, {"investimento", "Investimento"}}),
+						ComData = Table.AddColumn(Renomeado, "Data", each Date.FromText([#"Ano-Mês"] & "-01", [Culture = "en-US"]), type date)
+					in
+						ComData
+

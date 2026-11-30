@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ComercialCRM"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "71fa1ad5-6699-5716-be98-3431a8754c80"
+  }
+}

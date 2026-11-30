@@ -1,0 +1,201 @@
+﻿id_produto;produto;categoria;custo_unitario;preco_tabela
+1;Iogurte natural 170 g;Laticínios;3.29;4.50
+2;Leite integral 1 L;Laticínios;3.80;5.20
+3;Queijo mussarela 500 g;Laticínios;20.45;28.00
+4;Refrigerante guaraná 2 L;Bebidas;6.37;8.50
+5;Suco de laranja integral 1 L;Bebidas;8.99;12.00
+6;Café torrado e moído 500 g;Bebidas;14.23;19.00
+7;Arroz agulhinha tipo 1 5 kg;Mercearia;19.57;27.50
+8;Óleo de soja 900 mL;Mercearia;5.55;7.80
+9;Queijo prato fatiado 500 g;Laticínios;21.18;29.00
+10;Suco de uva integral 1 L;Bebidas;9.74;13.00
+11;Arroz parboilizado 1 kg;Mercearia;4.63;6.50
+12;Detergente líquido neutro 500 mL;Higiene e Limpeza;1.68;2.80
+13;Queijo minas frescal 500 g;Laticínios;16.80;23.00
+14;Hambúrguer bovino pct 672 g;Congelados;15.17;22.50
+15;Copo descartável 50 mL para café;Descartáveis;1.85;2.90
+16;Papel sulfite A4 75 g pct 500 fls;Papelaria;17.31;28.00
+17;Pano de chão alvejado 50x70 cm;Utilidades;3.61;5.50
+18;Água mineral sem gás 500 mL;Bebidas;1.35;1.80
+19;Feijão carioca 1 kg;Mercearia;6.33;8.90
+20;Detergente líquido maçã 500 mL;Higiene e Limpeza;1.68;2.80
+21;Queijo parmesão ralado 100 g;Laticínios;6.21;8.50
+22;Hambúrguer de frango pct 672 g;Congelados;13.15;19.50
+23;Copo descartável 300 mL;Descartáveis;4.33;6.80
+24;Caneta esferográfica azul pct 50 un;Papelaria;21.63;35.00
+25;Pano de prato atoalhado;Utilidades;3.93;6.00
+26;Água mineral com gás 500 mL;Bebidas;1.57;2.10
+27;Feijão preto 1 kg;Mercearia;6.76;9.50
+28;Detergente líquido limão 500 mL;Higiene e Limpeza;1.68;2.80
+29;Batata palito congelada 2 kg;Congelados;18.88;28.00
+30;Prato descartável fundo 15 cm pct 50 un;Descartáveis;4.59;7.20
+31;Refrigerante cola 2 L;Bebidas;6.74;9.00
+32;Açúcar refinado 1 kg;Mercearia;3.49;4.90
+33;Sabão em pó tradicional 1 kg;Higiene e Limpeza;7.19;12.00
+34;Batata rústica congelada 1,5 kg;Congelados;16.86;25.00
+35;Refrigerante laranja 2 L;Bebidas;5.84;7.80
+36;Açúcar cristal 1 kg;Mercearia;3.20;4.50
+37;Sabão em pó ação total 2 kg;Higiene e Limpeza;13.49;22.50
+38;Refrigerante limão 2 L;Bebidas;5.84;7.80
+39;Açúcar mascavo 500 g;Mercearia;4.27;6.00
+40;Lava-louças em pasta 500 g;Higiene e Limpeza;3.00;5.00
+41;Suco de maçã integral 1 L;Bebidas;9.37;12.50
+42;Amaciante de roupas floral 2 L;Higiene e Limpeza;6.89;11.50
+43;Néctar de pêssego 1 L;Bebidas;5.39;7.20
+44;Néctar de maracujá 1 L;Bebidas;5.39;7.20
+45;Chá mate natural 1,5 L;Bebidas;5.09;6.80
+46;Chá verde com limão 1 L;Bebidas;5.54;7.40
+47;Energético tradicional 250 mL;Bebidas;6.67;8.90
+48;Água de coco integral 1 L;Bebidas;8.62;11.50
+49;Água de coco 200 mL;Bebidas;2.85;3.80
+50;Isotônico limão 500 mL;Bebidas;4.65;6.20
+51;Isotônico tangerina 500 mL;Bebidas;4.65;6.20
+52;Cerveja puro malte 350 mL;Bebidas;4.12;5.50
+53;Cerveja pilsen 350 mL;Bebidas;3.30;4.40
+54;Cerveja sem álcool 350 mL;Bebidas;4.35;5.80
+55;Vinho tinto de mesa 750 mL;Bebidas;13.49;18.00
+56;Vinho branco de mesa 750 mL;Bebidas;13.49;18.00
+57;Suco concentrado de caju 500 mL;Bebidas;5.17;6.90
+58;Suco concentrado de maracujá 500 mL;Bebidas;5.92;7.90
+59;Xarope de groselha 1 L;Bebidas;8.24;11.00
+60;Bebida láctea de chocolate 200 mL;Bebidas;2.25;3.00
+61;Bebida láctea de morango 200 mL;Bebidas;2.25;3.00
+62;Café solúvel tradicional 100 g;Bebidas;9.74;13.00
+63;Café solúvel extraforte 100 g;Bebidas;10.11;13.50
+64;Chá de camomila cx 10 sachês;Bebidas;3.37;4.50
+65;Chá de hortelã cx 10 sachês;Bebidas;3.37;4.50
+66;Óleo de girassol 900 mL;Mercearia;8.40;11.80
+67;Azeite de oliva extravirgem 500 mL;Mercearia;24.91;35.00
+68;Farinha de trigo especial 1 kg;Mercearia;3.91;5.50
+69;Farinha de mandioca torrada 500 g;Mercearia;3.56;5.00
+70;Farinha de milho amarela 500 g;Mercearia;2.99;4.20
+71;Macarrão espaguete 500 g;Mercearia;3.20;4.50
+72;Macarrão parafuso 500 g;Mercearia;3.20;4.50
+73;Macarrão penne 500 g;Mercearia;3.63;5.10
+74;Macarrão instantâneo 85 g;Mercearia;1.64;2.30
+75;Molho de tomate tradicional 300 g;Mercearia;1.99;2.80
+76;Extrato de tomate 340 g;Mercearia;3.20;4.50
+77;Maionese tradicional 500 g;Mercearia;5.12;7.20
+78;Ketchup tradicional 400 g;Mercearia;5.55;7.80
+79;Mostarda amarela 200 g;Mercearia;3.70;5.20
+80;Milho verde em conserva 170 g;Mercearia;2.78;3.90
+81;Ervilha em conserva 170 g;Mercearia;2.70;3.80
+82;Sardinha em óleo 125 g;Mercearia;4.41;6.20
+83;Atum ralado em óleo 140 g;Mercearia;6.05;8.50
+84;Sal refinado 1 kg;Mercearia;1.78;2.50
+85;Sal grosso para churrasco 1 kg;Mercearia;2.14;3.00
+86;Vinagre de álcool 750 mL;Mercearia;1.85;2.60
+87;Vinagre de maçã 750 mL;Mercearia;2.78;3.90
+88;Biscoito água e sal 400 g;Mercearia;4.13;5.80
+89;Biscoito cream cracker 400 g;Mercearia;4.13;5.80
+90;Biscoito recheado chocolate 130 g;Mercearia;2.28;3.20
+91;Biscoito recheado morango 130 g;Mercearia;2.28;3.20
+92;Biscoito wafer chocolate 115 g;Mercearia;2.56;3.60
+93;Achocolatado em pó 400 g;Mercearia;5.84;8.20
+94;Leite em pó integral 400 g;Mercearia;12.81;18.00
+95;Aveia em flocos finos 200 g;Mercearia;3.20;4.50
+96;Gelatina em pó morango 20 g;Mercearia;1.35;1.90
+97;Amaciante concentrado 500 mL;Higiene e Limpeza;6.59;11.00
+98;Desinfetante floral 1 L;Higiene e Limpeza;3.60;6.00
+99;Desinfetante pinho 1 L;Higiene e Limpeza;3.60;6.00
+100;Desinfetante lavanda 2 L;Higiene e Limpeza;6.29;10.50
+101;Copo descartável 200 mL;Descartáveis;3.18;5.00
+102;Caderno universitário;Papelaria;11.13;18.00
+103;Água sanitária tradicional 2 L;Higiene e Limpeza;3.12;5.20
+104;Água sanitária perfumada 1 L;Higiene e Limpeza;2.34;3.90
+105;Limpador multiuso 500 mL;Higiene e Limpeza;3.30;5.50
+106;Limpador perfumado lavanda 1 L;Higiene e Limpeza;4.68;7.80
+107;Limpador para vidros 500 mL;Higiene e Limpeza;4.08;6.80
+108;Limpador desengordurante 500 mL;Higiene e Limpeza;4.44;7.40
+109;Esponja multiuso pct 3 un;Higiene e Limpeza;2.52;4.20
+110;Lã de aço pct 8 un;Higiene e Limpeza;2.16;3.60
+111;Sabonete suave 90 g;Higiene e Limpeza;1.44;2.40
+112;Sabonete líquido neutro 500 mL;Higiene e Limpeza;5.09;8.50
+113;Creme dental menta 90 g;Higiene e Limpeza;2.52;4.20
+114;Escova dental cerdas médias;Higiene e Limpeza;3.30;5.50
+115;Shampoo suave 350 mL;Higiene e Limpeza;6.29;10.50
+116;Condicionador suave 350 mL;Higiene e Limpeza;6.89;11.50
+117;Papel higiênico folha dupla 4 rolos;Higiene e Limpeza;5.27;8.80
+118;Queijo provolone 400 g;Laticínios;19.72;27.00
+119;Requeijão cremoso 200 g;Laticínios;6.43;8.80
+120;Manteiga de primeira qualidade 200 g;Laticínios;8.62;11.80
+121;Manteiga sem sal 200 g;Laticínios;8.91;12.20
+122;Margarina com sal 500 g;Laticínios;5.26;7.20
+123;Creme de leite tradicional 200 g;Laticínios;2.85;3.90
+124;Creme de leite leve 200 g;Laticínios;3.07;4.20
+125;Leite condensado semidesnatado 395 g;Laticínios;5.70;7.80
+126;Leite desnatado 1 L;Laticínios;4.02;5.50
+127;Leite semidesnatado 1 L;Laticínios;3.94;5.40
+128;Leite zero lactose 1 L;Laticínios;4.97;6.80
+129;Iogurte morango 170 g;Laticínios;3.29;4.50
+130;Iogurte grego tradicional 100 g;Laticínios;3.80;5.20
+131;Iogurte grego frutas vermelhas 100 g;Laticínios;4.02;5.50
+132;Bebida láctea fermentada 850 g;Laticínios;5.70;7.80
+133;Sobremesa láctea chocolate 120 g;Laticínios;2.85;3.90
+134;Queijo coalho espeto 400 g;Laticínios;18.26;25.00
+135;Ricota fresca 400 g;Laticínios;9.86;13.50
+136;Nata pasteurizada 300 g;Laticínios;8.40;11.50
+137;Doce de leite tradicional 400 g;Laticínios;8.04;11.00
+138;Iogurte líquido ameixa 850 g;Laticínios;6.50;8.90
+139;Iogurte líquido morango 850 g;Laticínios;6.50;8.90
+140;Leite fermentado pct 6 un;Laticínios;5.26;7.20
+141;Queijo cheddar fatiado 150 g;Laticínios;9.13;12.50
+142;Pizza de mussarela congelada 400 g;Congelados;11.13;16.50
+143;Pizza de calabresa congelada 400 g;Congelados;11.13;16.50
+144;Pizza quatro queijos congelada 400 g;Congelados;12.14;18.00
+145;Lasanha bolonhesa congelada 600 g;Congelados;11.80;17.50
+146;Lasanha quatro queijos 600 g;Congelados;12.14;18.00
+147;Pão de queijo tradicional congelado 1 kg;Congelados;14.16;21.00
+148;Pão de queijo coquetel congelado 1 kg;Congelados;14.83;22.00
+149;Nuggets de frango crocante 300 g;Congelados;7.75;11.50
+150;Empanado de frango 300 g;Congelados;7.28;10.80
+151;Filé de tilápia congelado 800 g;Congelados;26.97;40.00
+152;Camarão descascado cozido 400 g;Congelados;33.71;50.00
+153;Polpa de açaí congelada 1 kg;Congelados;16.18;24.00
+154;Polpa de morango congelada 400 g;Congelados;8.09;12.00
+155;Polpa de maracujá congelada 400 g;Congelados;8.43;12.50
+156;Legumes seletos congelados 500 g;Congelados;6.61;9.80
+157;Brócolis congelado 400 g;Congelados;7.28;10.80
+158;Ervilha congelada 400 g;Congelados;6.61;9.80
+159;Milho congelado 400 g;Congelados;6.20;9.20
+160;Almôndegas bovinas congeladas 500 g;Congelados;12.14;18.00
+161;Coxinha de frango coquetel congelada 1 kg;Congelados;15.51;23.00
+162;Quibe congelado 1 kg;Congelados;16.18;24.00
+163;Torta de frango congelada 500 g;Congelados;12.81;19.00
+164;Prato descartável raso 18 cm pct 50 un;Descartáveis;5.22;8.20
+165;Talher garfo descartável pct 50 un;Descartáveis;3.69;5.80
+166;Talher faca descartável pct 50 un;Descartáveis;3.69;5.80
+167;Guardanapo de papel folha simples pct 50 un;Descartáveis;1.66;2.60
+168;Guardanapo de papel folha dupla pct 50 un;Descartáveis;2.87;4.50
+169;Papel toalha interfolhado pct 1000 fls;Descartáveis;12.10;19.00
+170;Filme plástico pvc 30 m;Descartáveis;3.95;6.20
+171;Papel alumínio bobina 7,5 m;Descartáveis;4.33;6.80
+172;Caneta esferográfica preta pct 50 un;Papelaria;21.63;35.00
+173;Caneta esferográfica vermelha pct 50 un;Papelaria;21.63;35.00
+174;Fita adesiva transparente 45 mm x 50 m;Papelaria;4.45;7.20
+175;Fita crepe 18 mm x 50 m;Papelaria;5.07;8.20
+176;Bloco auto-adesivo amarelo 76x76 mm;Papelaria;3.83;6.20
+177;Grampo para grampeador 26/6 cx 5000 un;Papelaria;4.82;7.80
+178;Clipes n 2/0 niquelados cx 100 un;Papelaria;2.23;3.60
+179;Envelopes saco pardo A4 pct 100 un;Papelaria;13.60;22.00
+180;Pasta polionda azul 20 mm;Papelaria;3.58;5.80
+181;Marcador de texto fluorescente amarelo;Papelaria;2.78;4.50
+182;Flanela para limpeza 30x40 cm;Utilidades;2.56;3.90
+183;Vassoura de nylon tipo piaçava sem cabo;Utilidades;6.88;10.50
+184;Vassoura de pelos sintéticos;Utilidades;8.52;13.00
+185;Rodo plástico duplo 40 cm;Utilidades;6.03;9.20
+186;Balde plástico graduado 10 L;Utilidades;7.87;12.00
+187;Bacia plástica redonda 15 L;Utilidades;9.51;14.50
+188;Pá de lixo plástica com cabo;Utilidades;7.21;11.00
+189;Luva de látex amarela tam M;Utilidades;4.06;6.20
+190;Luva de látex amarela tam G;Utilidades;4.06;6.20
+191;Saco para lixo 30 L reforçado pct 20 un;Utilidades;5.11;7.80
+192;Saco para lixo 50 L reforçado pct 20 un;Utilidades;7.21;11.00
+193;Saco para lixo 100 L reforçado pct 20 un;Utilidades;9.83;15.00
+194;Escova sanitária com suporte;Utilidades;7.54;11.50
+195;Escova de limpeza multiuso;Utilidades;4.46;6.80
+196;Desentupidor de pia plástico;Utilidades;3.80;5.80
+197;Pote hermético de vidro 1 L;Utilidades;13.11;20.00
+198;Pote plástico organizador 2 L;Utilidades;7.21;11.00
+199;Prendedor de roupas de madeira pct 12 un;Utilidades;2.62;4.00
+200;Prendedor de roupas plástico pct 12 un;Utilidades;2.95;4.50

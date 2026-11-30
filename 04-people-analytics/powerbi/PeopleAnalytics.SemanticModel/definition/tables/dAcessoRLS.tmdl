@@ -1,0 +1,32 @@
+table dAcessoRLS
+	isHidden
+	lineageTag: 8792ec7e-f6bd-58c6-b26d-c6961e5ebd08
+
+	column Email
+		dataType: string
+		lineageTag: 6c9126f5-c4f7-588c-b911-a2638c506d17
+		summarizeBy: none
+		sourceColumn: Email
+
+	column Perfil
+		dataType: string
+		lineageTag: efdabd28-433b-5daf-a017-e41fdd9be9c5
+		summarizeBy: none
+		sourceColumn: Perfil
+
+	column 'ID Centro Custo'
+		dataType: string
+		lineageTag: 2e014d2b-4cb2-5a05-8492-cfeaa144ae93
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	partition dAcessoRLS = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dAcessoRLS.csv"), [Delimiter = ";", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"email", type text}, {"perfil", type text}, {"id_centro_custo", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"email", "Email"}, {"perfil", "Perfil"}, {"id_centro_custo", "ID Centro Custo"}})
+					in
+						Renomeado

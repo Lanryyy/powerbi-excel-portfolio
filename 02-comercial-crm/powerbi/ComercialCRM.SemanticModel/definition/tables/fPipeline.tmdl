@@ -1,0 +1,97 @@
+table fPipeline
+	lineageTag: 44761b8a-e60a-5401-b974-c2cfcc5b12e2
+
+	column 'ID Oportunidade'
+		dataType: int64
+		formatString: 0
+		lineageTag: 75d7fd98-f560-5093-bc96-0626c12deb99
+		summarizeBy: none
+		sourceColumn: ID Oportunidade
+
+	column 'ID Cliente'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 74410690-c601-59d3-a2b2-fe51dd1ab7e4
+		summarizeBy: none
+		sourceColumn: ID Cliente
+
+	column 'Canal de Origem'
+		dataType: string
+		lineageTag: b112a4e5-758c-5a67-a91c-738beb9dd351
+		summarizeBy: none
+		sourceColumn: Canal de Origem
+
+	column 'ID Vendedor'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2e34c916-ecac-5919-90e4-bddb62b217c5
+		summarizeBy: none
+		sourceColumn: ID Vendedor
+
+	column 'Data Criação'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: b11db0c1-5f20-5b5b-8600-8addf96329dd
+		summarizeBy: none
+		sourceColumn: Data Criação
+
+	column 'Data Qualificação'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 4f44c640-7a73-5470-a8f2-b6e65d739a48
+		summarizeBy: none
+		sourceColumn: Data Qualificação
+
+	column 'Data Proposta'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 65571a27-0cfb-52a4-ac22-ace9c1d7ec3c
+		summarizeBy: none
+		sourceColumn: Data Proposta
+
+	column 'Data Negociação'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 3af025ec-c9ee-5f31-a848-a57de56349e6
+		summarizeBy: none
+		sourceColumn: Data Negociação
+
+	column 'Data Fechamento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: a7371413-6bac-557b-8500-bb8af5c265c2
+		summarizeBy: none
+		sourceColumn: Data Fechamento
+
+	column Resultado
+		dataType: string
+		lineageTag: ce47e176-8c0f-56d3-9bfa-170fd86da13c
+		summarizeBy: none
+		sourceColumn: Resultado
+
+	column Valor
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: fb78249c-21b6-5ea0-b028-46da3e56ccbc
+		summarizeBy: none
+		sourceColumn: Valor
+
+	column 'Motivo da Perda'
+		dataType: string
+		lineageTag: 039e0688-b59a-5ca1-bc95-a80045b85736
+		summarizeBy: none
+		sourceColumn: Motivo da Perda
+
+	partition fPipeline = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fPipeline.csv"), [Delimiter = ";", Columns = 12, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_oportunidade", Int64.Type}, {"id_cliente", Int64.Type}, {"canal_origem", type text}, {"id_vendedor", Int64.Type}, {"data_criacao", type date}, {"data_qualificacao", type date}, {"data_proposta", type date}, {"data_negociacao", type date}, {"data_fechamento", type date}, {"resultado", type text}, {"valor", type number}, {"motivo_perda", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_oportunidade", "ID Oportunidade"}, {"id_cliente", "ID Cliente"}, {"canal_origem", "Canal de Origem"}, {"id_vendedor", "ID Vendedor"}, {"data_criacao", "Data Criação"}, {"data_qualificacao", "Data Qualificação"}, {"data_proposta", "Data Proposta"}, {"data_negociacao", "Data Negociação"}, {"data_fechamento", "Data Fechamento"}, {"resultado", "Resultado"}, {"valor", "Valor"}, {"motivo_perda", "Motivo da Perda"}})
+					in
+						Renomeado
+

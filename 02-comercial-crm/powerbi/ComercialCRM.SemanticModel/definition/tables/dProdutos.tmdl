@@ -1,0 +1,48 @@
+table dProdutos
+	lineageTag: e6ac2298-5211-5019-a0b8-f179ce77ecd4
+
+	column 'ID Produto'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3bb90f46-eca3-5f9e-9072-dc75c2d29c24
+		summarizeBy: none
+		sourceColumn: ID Produto
+
+	column Produto
+		dataType: string
+		lineageTag: dcb335e2-caec-596a-b51b-115b13fe10e4
+		summarizeBy: none
+		sourceColumn: Produto
+
+	column Categoria
+		dataType: string
+		lineageTag: a4f0fc6e-f3a8-56e9-853c-1d7440a574a2
+		summarizeBy: none
+		sourceColumn: Categoria
+
+	column 'Custo Unitário'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 44bbb465-dbfc-5f1b-9929-2696dafca586
+		summarizeBy: none
+		sourceColumn: Custo Unitário
+
+	column 'Preço de Tabela'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 489baeba-279c-5417-abdf-bbaa66508a41
+		summarizeBy: none
+		sourceColumn: Preço de Tabela
+
+	partition dProdutos = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dProdutos.csv"), [Delimiter = ";", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_produto", Int64.Type}, {"produto", type text}, {"categoria", type text}, {"custo_unitario", type number}, {"preco_tabela", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_produto", "ID Produto"}, {"produto", "Produto"}, {"categoria", "Categoria"}, {"custo_unitario", "Custo Unitário"}, {"preco_tabela", "Preço de Tabela"}})
+					in
+						Renomeado
+

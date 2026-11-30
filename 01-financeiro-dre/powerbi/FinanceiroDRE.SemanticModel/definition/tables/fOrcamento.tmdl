@@ -1,0 +1,50 @@
+table fOrcamento
+	lineageTag: 7593d4cd-a632-58c3-995b-978d35fefdcf
+
+	column 'Ano-Mês'
+		dataType: string
+		lineageTag: 43a1fe99-92cd-51ea-aaac-8594251f8290
+		summarizeBy: none
+		sourceColumn: Ano-Mês
+
+	column 'ID Conta'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0ba36356-93b8-5e87-a2ee-4849c0bd56ca
+		summarizeBy: none
+		sourceColumn: ID Conta
+
+	column 'ID CC'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9ddcd50b-02bb-5ba9-b1e8-eb5bcdf7cb42
+		summarizeBy: none
+		sourceColumn: ID CC
+
+	column 'Valor Orçado'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: caa1ea06-d455-5667-8c9b-20dd5711f465
+		summarizeBy: none
+		sourceColumn: Valor Orçado
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: abde762b-b699-5ea4-b1d9-7cac19ff3df4
+		summarizeBy: none
+		sourceColumn: Data
+
+	partition fOrcamento = m
+		mode: import
+		source =
+			let
+					Origem = Csv.Document(File.Contents(pPastaDados & "\fOrcamento.csv"), [Delimiter = ";", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+					Tipos = Table.TransformColumnTypes(Cabecalho, {{"ano_mes", type text}, {"id_conta", Int64.Type}, {"id_cc", Int64.Type}, {"valor_orcado", type number}}, "en-US"),
+					Renomeado = Table.RenameColumns(Tipos, {{"ano_mes", "Ano-Mês"}, {"id_conta", "ID Conta"}, {"id_cc", "ID CC"}, {"valor_orcado", "Valor Orçado"}}),
+					ComData = Table.AddColumn(Renomeado, "Data", each Date.FromText([#"Ano-Mês"] & "-01", [Culture = "en-US"]), type date)
+				in
+					ComData

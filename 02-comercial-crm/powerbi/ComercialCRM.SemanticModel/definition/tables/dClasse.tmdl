@@ -1,0 +1,26 @@
+table dClasse
+	lineageTag: 22510826-e32a-5adc-9670-39d1734fb889
+
+	column Classe
+		dataType: string
+		lineageTag: 9def4a92-72a0-5906-9942-42c33ef9d055
+		summarizeBy: none
+		sourceColumn: Classe
+		sortByColumn: Ordem
+
+	column Ordem
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7cba0167-52ed-52f7-86d7-921dfa51125c
+		summarizeBy: none
+		sourceColumn: Ordem
+
+	partition dClasse = m
+		mode: import
+		source =
+				let
+					Fonte = #table(type table [Classe = text, Ordem = Int64.Type], {{"A", 1}, {"B", 2}, {"C", 3}})
+				in
+					Fonte
+

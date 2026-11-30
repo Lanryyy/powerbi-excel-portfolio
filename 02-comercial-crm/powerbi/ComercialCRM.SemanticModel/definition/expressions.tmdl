@@ -1,0 +1,5 @@
+expression pPastaDados = "C:\Projetos\Portfolio-Freelancer\02-comercial-crm\dados\csv" meta [IsParameterQuery = true, IsParameterQueryRequired = true, Type = "Text"]
+	lineageTag: 8d79da62-aada-55c2-a3bf-2bd6fab671b1
+
+	annotation PBI_ResultType = Text
+

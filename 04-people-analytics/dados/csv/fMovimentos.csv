@@ -1,0 +1,1976 @@
+﻿id_movimento;data;competencia;id_colaborador;id_centro_custo;tipo_movimento;motivo;salario_anterior;salario_novo
+1;2024-01-01;202401;1105;CC008;Admissão;Expansão de contrato;0.00;1769.40
+2;2024-01-01;202401;1109;CC009;Admissão;Expansão de contrato;0.00;1710.07
+3;2024-01-01;202401;1110;CC010;Admissão;Expansão de contrato;0.00;3720.56
+4;2024-01-02;202401;373;CC009;Desligamento voluntário;Motivo pessoal;1822.42;0.00
+5;2024-01-02;202401;769;CC021;Desligamento voluntário;Nova oportunidade;3404.74;0.00
+6;2024-01-02;202401;1135;CC027;Admissão;Expansão de contrato;0.00;2039.06
+7;2024-01-03;202401;279;CC007;Desligamento involuntário;Sem justa causa;3581.27;0.00
+8;2024-01-03;202401;1134;CC025;Admissão;Expansão de contrato;0.00;1891.52
+9;2024-01-04;202401;1096;CC002;Admissão;Expansão de contrato;0.00;1982.79
+10;2024-01-04;202401;1102;CC006;Admissão;Expansão de contrato;0.00;2159.07
+11;2024-01-04;202401;1116;CC014;Admissão;Expansão de contrato;0.00;1986.17
+12;2024-01-04;202401;1117;CC015;Admissão;Expansão de contrato;0.00;3337.70
+13;2024-01-04;202401;1132;CC024;Admissão;Expansão de contrato;0.00;3317.78
+14;2024-01-04;202401;1139;CC032;Admissão;Expansão de contrato;0.00;2565.10
+15;2024-01-05;202401;652;CC018;Desligamento involuntário;Sem justa causa;1921.55;0.00
+16;2024-01-05;202401;868;CC024;Desligamento voluntário;Motivo pessoal;3232.27;0.00
+17;2024-01-06;202401;1097;CC003;Admissão;Expansão de contrato;0.00;1928.99
+18;2024-01-06;202401;1104;CC008;Admissão;Expansão de contrato;0.00;1758.63
+19;2024-01-07;202401;1100;CC005;Admissão;Expansão de contrato;0.00;1899.36
+20;2024-01-07;202401;1108;CC009;Admissão;Expansão de contrato;0.00;1833.87
+21;2024-01-07;202401;1119;CC016;Admissão;Expansão de contrato;0.00;5493.10
+22;2024-01-08;202401;1123;CC018;Admissão;Expansão de contrato;0.00;1801.90
+23;2024-01-08;202401;1133;CC024;Admissão;Expansão de contrato;0.00;3580.33
+24;2024-01-09;202401;247;CC006;Desligamento involuntário;Término de contrato;2202.45;0.00
+25;2024-01-09;202401;1118;CC015;Admissão;Expansão de contrato;0.00;3383.10
+26;2024-01-09;202401;705;CC019;Desligamento voluntário;Nova oportunidade;2036.77;0.00
+27;2024-01-09;202401;1140;CC034;Admissão;Expansão de contrato;0.00;3971.94
+28;2024-01-10;202401;1095;CC002;Admissão;Expansão de contrato;0.00;1709.72
+29;2024-01-10;202401;488;CC013;Desligamento involuntário;Sem justa causa;3399.51;0.00
+30;2024-01-11;202401;602;CC016;Desligamento involuntário;Término de contrato;3818.91;0.00
+31;2024-01-11;202401;1120;CC016;Admissão;Expansão de contrato;0.00;2177.22
+32;2024-01-11;202401;816;CC023;Desligamento involuntário;Acordo / outros;2521.46;0.00
+33;2024-01-12;202401;179;CC004;Desligamento voluntário;Nova oportunidade;3659.39;0.00
+34;2024-01-12;202401;645;CC017;Desligamento voluntário;Pedido de demissão;2289.76;0.00
+35;2024-01-12;202401;1127;CC020;Admissão;Expansão de contrato;0.00;1743.83
+36;2024-01-12;202401;1136;CC027;Admissão;Expansão de contrato;0.00;1979.04
+37;2024-01-13;202401;307;CC008;Desligamento voluntário;Motivo pessoal;1933.98;0.00
+38;2024-01-13;202401;366;CC009;Desligamento involuntário;Sem justa causa;1842.19;0.00
+39;2024-01-13;202401;1122;CC017;Admissão;Expansão de contrato;0.00;4049.47
+40;2024-01-13;202401;1124;CC019;Admissão;Expansão de contrato;0.00;2158.56
+41;2024-01-13;202401;878;CC025;Desligamento involuntário;Sem justa causa;1795.92;0.00
+42;2024-01-14;202401;19;CC001;Desligamento involuntário;Sem justa causa;2156.13;0.00
+43;2024-01-14;202401;1126;CC020;Admissão;Expansão de contrato;0.00;1987.02
+44;2024-01-14;202401;1137;CC030;Admissão;Expansão de contrato;0.00;3392.26
+45;2024-01-15;202401;200;CC005;Desligamento involuntário;Sem justa causa;1850.47;0.00
+46;2024-01-15;202401;526;CC014;Desligamento involuntário;Sem justa causa;1741.55;0.00
+47;2024-01-15;202401;951;CC027;Desligamento involuntário;Sem justa causa;1864.20;0.00
+48;2024-01-15;202401;1008;CC030;Desligamento voluntário;Pedido de demissão;3349.16;0.00
+49;2024-01-16;202401;1101;CC006;Admissão;Expansão de contrato;0.00;1873.77
+50;2024-01-16;202401;1112;CC011;Admissão;Expansão de contrato;0.00;1865.66
+51;2024-01-16;202401;1114;CC013;Admissão;Expansão de contrato;0.00;3558.15
+52;2024-01-16;202401;715;CC020;Desligamento voluntário;Pedido de demissão;2044.83;0.00
+53;2024-01-16;202401;1131;CC023;Admissão;Expansão de contrato;0.00;5884.60
+54;2024-01-17;202401;1106;CC009;Admissão;Expansão de contrato;0.00;2574.32
+55;2024-01-17;202401;1129;CC021;Admissão;Expansão de contrato;0.00;3156.13
+56;2024-01-18;202401;75;CC002;Desligamento voluntário;Motivo pessoal;1870.31;0.00
+57;2024-01-20;202401;1103;CC007;Admissão;Expansão de contrato;0.00;3346.97
+58;2024-01-21;202401;360;CC009;Desligamento voluntário;Pedido de demissão;1849.52;0.00
+59;2024-01-21;202401;1121;CC017;Admissão;Expansão de contrato;0.00;2212.48
+60;2024-01-21;202401;1128;CC021;Admissão;Expansão de contrato;0.00;3085.48
+61;2024-01-21;202401;1138;CC030;Admissão;Expansão de contrato;0.00;3607.13
+62;2024-01-22;202401;1094;CC001;Admissão;Expansão de contrato;0.00;2288.13
+63;2024-01-22;202401;1107;CC009;Admissão;Expansão de contrato;0.00;1816.83
+64;2024-01-22;202401;1125;CC019;Admissão;Expansão de contrato;0.00;2163.22
+65;2024-01-23;202401;1093;CC001;Admissão;Expansão de contrato;0.00;2047.98
+66;2024-01-23;202401;1111;CC010;Admissão;Expansão de contrato;0.00;3439.12
+67;2024-01-23;202401;567;CC015;Desligamento involuntário;Sem justa causa;3662.79;0.00
+68;2024-01-24;202401;1099;CC004;Admissão;Expansão de contrato;0.00;3412.48
+69;2024-01-24;202401;399;CC010;Desligamento involuntário;Acordo / outros;3224.36;0.00
+70;2024-01-25;202401;1098;CC003;Admissão;Expansão de contrato;0.00;1813.24
+71;2024-01-25;202401;1113;CC011;Admissão;Expansão de contrato;0.00;1919.40
+72;2024-01-25;202401;1115;CC014;Admissão;Expansão de contrato;0.00;1899.78
+73;2024-01-25;202401;1130;CC023;Admissão;Expansão de contrato;0.00;1892.58
+74;2024-01-26;202401;140;CC003;Desligamento involuntário;Término de contrato;2569.86;0.00
+75;2024-01-27;202401;434;CC011;Desligamento involuntário;Sem justa causa;1802.49;0.00
+76;2024-02-01;202402;1146;CC004;Admissão;Expansão de contrato;0.00;3285.06
+77;2024-02-01;202402;1152;CC008;Admissão;Reposição de quadro;0.00;2042.05
+78;2024-02-01;202402;1153;CC009;Admissão;Expansão de contrato;0.00;2430.79
+79;2024-02-01;202402;1158;CC011;Admissão;Reposição de quadro;0.00;2140.19
+80;2024-02-01;202402;1166;CC019;Admissão;Expansão de contrato;0.00;1896.68
+81;2024-02-02;202402;1150;CC007;Admissão;Expansão de contrato;0.00;3163.50
+82;2024-02-02;202402;1163;CC017;Admissão;Reposição de quadro;0.00;2242.52
+83;2024-02-02;202402;1165;CC018;Admissão;Expansão de contrato;0.00;2538.92
+84;2024-02-02;202402;1167;CC019;Admissão;Expansão de contrato;0.00;2181.98
+85;2024-02-02;202402;822;CC023;Desligamento involuntário;Sem justa causa;1750.14;0.00
+86;2024-02-02;202402;1176;CC028;Admissão;Expansão de contrato;0.00;3644.20
+87;2024-02-03;202402;245;CC006;Desligamento voluntário;Pedido de demissão;1823.68;0.00
+88;2024-02-04;202402;1144;CC003;Admissão;Expansão de contrato;0.00;2145.72
+89;2024-02-04;202402;1160;CC014;Admissão;Reposição de quadro;0.00;2197.27
+90;2024-02-04;202402;1174;CC025;Admissão;Expansão de contrato;0.00;1979.02
+91;2024-02-04;202402;1175;CC028;Admissão;Expansão de contrato;0.00;3255.41
+92;2024-02-05;202402;1155;CC009;Admissão;Expansão de contrato;0.00;1884.99
+93;2024-02-05;202402;1157;CC010;Admissão;Reposição de quadro;0.00;3281.59
+94;2024-02-05;202402;1161;CC015;Admissão;Expansão de contrato;0.00;3657.94
+95;2024-02-06;202402;1142;CC002;Admissão;Reposição de quadro;0.00;1864.09
+96;2024-02-06;202402;211;CC005;Desligamento voluntário;Pedido de demissão;1976.76;0.00
+97;2024-02-06;202402;1147;CC005;Admissão;Expansão de contrato;0.00;2018.70
+98;2024-02-06;202402;672;CC019;Desligamento involuntário;Sem justa causa;1900.98;0.00
+99;2024-02-06;202402;1177;CC029;Admissão;Expansão de contrato;0.00;5904.27
+100;2024-02-07;202402;500;CC013;Desligamento voluntário;Nova oportunidade;3213.96;0.00
+101;2024-02-07;202402;1159;CC013;Admissão;Expansão de contrato;0.00;3884.80
+102;2024-02-07;202402;718;CC020;Desligamento voluntário;Nova oportunidade;1758.81;0.00
+103;2024-02-07;202402;1170;CC022;Admissão;Expansão de contrato;0.00;1843.95
+104;2024-02-08;202402;1145;CC004;Admissão;Expansão de contrato;0.00;4057.83
+105;2024-02-08;202402;624;CC017;Desligamento involuntário;Justa causa;1830.77;0.00
+106;2024-02-08;202402;1171;CC022;Admissão;Expansão de contrato;0.00;1711.60
+107;2024-02-08;202402;1173;CC024;Admissão;Reposição de quadro;0.00;3428.91
+108;2024-02-09;202402;554;CC015;Desligamento voluntário;Motivo pessoal;5640.90;0.00
+109;2024-02-09;202402;1172;CC023;Admissão;Expansão de contrato;0.00;2094.82
+110;2024-02-10;202402;1162;CC016;Admissão;Reposição de quadro;0.00;1819.13
+111;2024-02-11;202402;1149;CC006;Admissão;Reposição de quadro;0.00;1862.55
+112;2024-02-12;202402;282;CC007;Desligamento voluntário;Nova oportunidade;3375.72;0.00
+113;2024-02-12;202402;370;CC009;Desligamento involuntário;Sem justa causa;2085.38;0.00
+114;2024-02-12;202402;963;CC028;Desligamento voluntário;Nova oportunidade;3475.83;0.00
+115;2024-02-12;202402;1178;CC029;Admissão;Expansão de contrato;0.00;3750.44
+116;2024-02-14;202402;547;CC014;Desligamento voluntário;Nova oportunidade;1831.81;0.00
+117;2024-02-14;202402;1168;CC020;Admissão;Reposição de quadro;0.00;1955.65
+118;2024-02-15;202402;331;CC008;Desligamento involuntário;Término de contrato;2160.30;0.00
+119;2024-02-15;202402;756;CC021;Desligamento involuntário;Justa causa;3471.67;0.00
+120;2024-02-15;202402;24;CC007;Transferência;De Contrato Shopping Leste;1884.47;1884.47
+121;2024-02-15;202402;93;CC008;Transferência;De Contrato Hospital Central;1772.82;1772.82
+122;2024-02-15;202402;119;CC006;Transferência;De Contrato Torre Paulista;2376.52;2376.52
+123;2024-02-15;202402;156;CC003;Transferência;De Contrato Parque Logístico Sul;3510.66;3510.66
+124;2024-02-15;202402;186;CC004;Transferência;De Contrato Campus Barra Funda;1863.63;1863.63
+125;2024-02-15;202402;257;CC002;Transferência;De Contrato Condomínio Pinheiros;1825.14;1825.14
+126;2024-02-15;202402;292;CC005;Transferência;De Contrato Manutenção Industrial;3257.82;3257.82
+127;2024-02-15;202402;326;CC001;Transferência;De Contrato Centro Empresarial Vila;1919.18;1919.18
+128;2024-02-15;202402;350;CC012;Transferência;De Contrato Limpeza Campinas;2585.35;2585.35
+129;2024-02-15;202402;398;CC013;Transferência;De Contrato Polo Tecnológico;3124.04;3124.04
+130;2024-02-15;202402;450;CC013;Transferência;De Contrato Distrito Viracopos;1855.99;1855.99
+131;2024-02-15;202402;452;CC013;Transferência;De Contrato Residencial Taquaral;1876.97;1876.97
+132;2024-02-16;202402;1141;CC001;Admissão;Reposição de quadro;0.00;1921.65
+133;2024-02-16;202402;344;CC009;Desligamento involuntário;Sem justa causa;2445.30;0.00
+134;2024-02-17;202402;1169;CC021;Admissão;Reposição de quadro;0.00;3639.79
+135;2024-02-18;202402;1154;CC009;Admissão;Expansão de contrato;0.00;2321.07
+136;2024-02-18;202402;427;CC011;Desligamento involuntário;Sem justa causa;1992.07;0.00
+137;2024-02-19;202402;161;CC004;Desligamento involuntário;Sem justa causa;3675.13;0.00
+138;2024-02-19;202402;354;CC009;Desligamento voluntário;Pedido de demissão;3929.74;0.00
+139;2024-02-19;202402;594;CC016;Desligamento involuntário;Acordo / outros;1810.41;0.00
+140;2024-02-20;202402;670;CC018;Desligamento voluntário;Pedido de demissão;1898.64;0.00
+141;2024-02-21;202402;46;CC001;Desligamento involuntário;Sem justa causa;2173.39;0.00
+142;2024-02-21;202402;387;CC010;Desligamento voluntário;Pedido de demissão;3261.45;0.00
+143;2024-02-22;202402;1164;CC018;Admissão;Expansão de contrato;0.00;2189.11
+144;2024-02-22;202402;865;CC024;Desligamento voluntário;Pedido de demissão;3134.33;0.00
+145;2024-02-22;202402;979;CC029;Desligamento voluntário;Motivo pessoal;2102.87;0.00
+146;2024-02-23;202402;103;CC003;Desligamento involuntário;Sem justa causa;1808.34;0.00
+147;2024-02-23;202402;1143;CC003;Admissão;Expansão de contrato;0.00;1848.89
+148;2024-02-23;202402;879;CC025;Desligamento voluntário;Nova oportunidade;1758.18;0.00
+149;2024-02-24;202402;1148;CC005;Admissão;Expansão de contrato;0.00;1729.14
+150;2024-02-25;202402;1151;CC007;Admissão;Expansão de contrato;0.00;3045.31
+151;2024-02-25;202402;1156;CC009;Admissão;Expansão de contrato;0.00;1880.73
+152;2024-02-26;202402;54;CC002;Desligamento involuntário;Término de contrato;2012.99;0.00
+153;2024-02-27;202402;801;CC022;Desligamento voluntário;Nova oportunidade;2568.85;0.00
+154;2024-03-01;202403;1180;CC002;Admissão;Reposição de quadro;0.00;1989.44
+155;2024-03-02;202403;485;CC013;Desligamento involuntário;Sem justa causa;3283.96;0.00
+156;2024-03-02;202403;988;CC029;Desligamento voluntário;Motivo pessoal;1777.44;0.00
+157;2024-03-04;202403;175;CC004;Desligamento involuntário;Sem justa causa;3362.40;0.00
+158;2024-03-04;202403;1185;CC005;Admissão;Expansão de contrato;0.00;5844.65
+159;2024-03-04;202403;1195;CC011;Admissão;Expansão de contrato;0.00;1793.99
+160;2024-03-04;202403;1203;CC018;Admissão;Reposição de quadro;0.00;1927.53
+161;2024-03-04;202403;815;CC023;Desligamento voluntário;Nova oportunidade;1997.07;0.00
+162;2024-03-05;202403;320;CC008;Desligamento voluntário;Pedido de demissão;2060.85;0.00
+163;2024-03-05;202403;353;CC009;Desligamento voluntário;Nova oportunidade;2256.64;0.00
+164;2024-03-05;202403;1200;CC015;Admissão;Expansão de contrato;0.00;3561.51
+165;2024-03-06;202403;1184;CC005;Admissão;Expansão de contrato;0.00;1977.63
+166;2024-03-06;202403;1188;CC008;Admissão;Reposição de quadro;0.00;1858.60
+167;2024-03-06;202403;1192;CC009;Admissão;Expansão de contrato;0.00;1892.02
+168;2024-03-06;202403;1193;CC010;Admissão;Expansão de contrato;0.00;3565.30
+169;2024-03-06;202403;704;CC019;Desligamento voluntário;Motivo pessoal;1880.53;0.00
+170;2024-03-06;202403;767;CC021;Desligamento voluntário;Motivo pessoal;3574.53;0.00
+171;2024-03-08;202403;530;CC014;Desligamento voluntário;Motivo pessoal;1879.65;0.00
+172;2024-03-08;202403;623;CC017;Desligamento involuntário;Sem justa causa;1825.95;0.00
+173;2024-03-08;202403;1204;CC019;Admissão;Reposição de quadro;0.00;2291.09
+174;2024-03-09;202403;1202;CC017;Admissão;Reposição de quadro;0.00;1825.45
+175;2024-03-09;202403;1212;CC025;Admissão;Expansão de contrato;0.00;1911.31
+176;2024-03-09;202403;1217;CC029;Admissão;Reposição de quadro;0.00;2143.16
+177;2024-03-10;202403;792;CC022;Desligamento involuntário;Acordo / outros;1793.89;0.00
+178;2024-03-10;202403;849;CC024;Desligamento voluntário;Pedido de demissão;3112.61;0.00
+179;2024-03-10;202403;1218;CC030;Admissão;Reposição de quadro;0.00;3329.15
+180;2024-03-11;202403;1189;CC009;Admissão;Expansão de contrato;0.00;2125.35
+181;2024-03-11;202403;1194;CC010;Admissão;Expansão de contrato;0.00;3615.16
+182;2024-03-11;202403;1196;CC011;Admissão;Expansão de contrato;0.00;1948.35
+183;2024-03-11;202403;1207;CC022;Admissão;Reposição de quadro;0.00;1836.46
+184;2024-03-11;202403;1134;CC025;Desligamento voluntário;Motivo pessoal;1891.52;0.00
+185;2024-03-12;202403;1191;CC009;Admissão;Expansão de contrato;0.00;2112.23
+186;2024-03-12;202403;1210;CC024;Admissão;Reposição de quadro;0.00;3072.87
+187;2024-03-14;202403;391;CC010;Desligamento involuntário;Sem justa causa;3187.51;0.00
+188;2024-03-14;202403;1206;CC021;Admissão;Reposição de quadro;0.00;3761.48
+189;2024-03-14;202403;1214;CC026;Admissão;Expansão de contrato;0.00;1797.35
+190;2024-03-15;202403;1190;CC009;Admissão;Expansão de contrato;0.00;1959.66
+191;2024-03-15;202403;1198;CC014;Admissão;Reposição de quadro;0.00;2546.31
+192;2024-03-15;202403;1201;CC016;Admissão;Reposição de quadro;0.00;2070.80
+193;2024-03-16;202403;1179;CC001;Admissão;Reposição de quadro;0.00;1979.49
+194;2024-03-16;202403;266;CC007;Desligamento involuntário;Acordo / outros;3072.72;0.00
+195;2024-03-16;202403;1199;CC015;Admissão;Expansão de contrato;0.00;3410.60
+196;2024-03-16;202403;609;CC016;Desligamento voluntário;Pedido de demissão;1877.04;0.00
+197;2024-03-17;202403;217;CC005;Desligamento involuntário;Término de contrato;1771.97;0.00
+198;2024-03-17;202403;1211;CC025;Admissão;Expansão de contrato;0.00;1805.66
+199;2024-03-17;202403;1213;CC026;Admissão;Expansão de contrato;0.00;1786.04
+200;2024-03-18;202403;564;CC015;Desligamento involuntário;Acordo / outros;3437.07;0.00
+201;2024-03-18;202403;946;CC027;Desligamento voluntário;Pedido de demissão;1718.92;0.00
+202;2024-03-19;202403;1183;CC004;Admissão;Expansão de contrato;0.00;3532.55
+203;2024-03-19;202403;1186;CC006;Admissão;Reposição de quadro;0.00;1862.64
+204;2024-03-19;202403;1208;CC023;Admissão;Expansão de contrato;0.00;2124.97
+205;2024-03-20;202403;55;CC002;Desligamento voluntário;Nova oportunidade;1748.84;0.00
+206;2024-03-20;202403;1182;CC004;Admissão;Expansão de contrato;0.00;3285.96
+207;2024-03-20;202403;430;CC011;Desligamento involuntário;Sem justa causa;1830.37;0.00
+208;2024-03-20;202403;1197;CC013;Admissão;Reposição de quadro;0.00;3376.47
+209;2024-03-20;202403;1205;CC020;Admissão;Reposição de quadro;0.00;1950.79
+210;2024-03-20;202403;922;CC026;Desligamento involuntário;Sem justa causa;1794.35;0.00
+211;2024-03-21;202403;1181;CC003;Admissão;Reposição de quadro;0.00;1822.68
+212;2024-03-21;202403;1187;CC007;Admissão;Expansão de contrato;0.00;3621.73
+213;2024-03-21;202403;1209;CC023;Admissão;Expansão de contrato;0.00;1732.52
+214;2024-03-21;202403;1216;CC028;Admissão;Reposição de quadro;0.00;3442.86
+215;2024-03-22;202403;721;CC020;Desligamento voluntário;Pedido de demissão;1874.13;0.00
+216;2024-03-22;202403;954;CC028;Desligamento involuntário;Sem justa causa;3855.61;0.00
+217;2024-03-23;202403;1215;CC027;Admissão;Reposição de quadro;0.00;1777.52
+218;2024-03-25;202403;380;CC009;Desligamento voluntário;Motivo pessoal;1979.10;0.00
+219;2024-03-25;202403;1022;CC030;Desligamento voluntário;Pedido de demissão;3345.28;0.00
+220;2024-03-26;202403;658;CC018;Desligamento involuntário;Sem justa causa;2552.54;0.00
+221;2024-03-27;202403;144;CC003;Desligamento involuntário;Sem justa causa;2312.43;0.00
+222;2024-03-27;202403;357;CC009;Desligamento voluntário;Pedido de demissão;2269.60;0.00
+223;2024-03-28;202403;25;CC001;Desligamento voluntário;Nova oportunidade;1864.60;0.00
+224;2024-03-28;202403;244;CC006;Desligamento involuntário;Sem justa causa;2208.09;0.00
+225;2024-04-02;202404;111;CC003;Desligamento involuntário;Sem justa causa;2600.06;0.00
+226;2024-04-02;202404;178;CC004;Desligamento voluntário;Pedido de demissão;3087.24;0.00
+227;2024-04-02;202404;978;CC028;Desligamento involuntário;Término de contrato;3367.02;0.00
+228;2024-04-03;202404;1221;CC003;Admissão;Reposição de quadro;0.00;1824.90
+229;2024-04-03;202404;450;CC013;Desligamento involuntário;Sem justa causa;1855.99;0.00
+230;2024-04-03;202404;1128;CC021;Desligamento voluntário;Motivo pessoal;3085.48;0.00
+231;2024-04-03;202404;1239;CC022;Admissão;Reposição de quadro;0.00;1878.98
+232;2024-04-04;202404;76;CC002;Desligamento voluntário;Motivo pessoal;1724.19;0.00
+233;2024-04-04;202404;1233;CC014;Admissão;Reposição de quadro;0.00;1844.85
+234;2024-04-06;202404;1222;CC004;Admissão;Reposição de quadro;0.00;3445.42
+235;2024-04-06;202404;1242;CC025;Admissão;Reposição de quadro;0.00;2003.91
+236;2024-04-08;202404;795;CC022;Desligamento voluntário;Pedido de demissão;2543.42;0.00
+237;2024-04-09;202404;1227;CC008;Admissão;Reposição de quadro;0.00;1990.97
+238;2024-04-09;202404;1231;CC012;Admissão;Expansão de contrato;0.00;1934.69
+239;2024-04-10;202404;28;CC001;Promoção;Mérito operacional;1982.70;2220.62
+240;2024-04-10;202404;61;CC002;Promoção;Mérito operacional;2622.92;2937.67
+241;2024-04-10;202404;126;CC003;Promoção;Mérito operacional;2226.21;2493.36
+242;2024-04-10;202404;174;CC004;Promoção;Mérito operacional;3550.33;3976.37
+243;2024-04-10;202404;187;CC005;Promoção;Mérito operacional;1761.05;1972.38
+244;2024-04-10;202404;1186;CC006;Promoção;Mérito operacional;1862.64;2086.16
+245;2024-04-10;202404;287;CC007;Promoção;Mérito operacional;3243.19;3632.37
+246;2024-04-10;202404;325;CC008;Promoção;Mérito operacional;1865.49;2089.35
+247;2024-04-10;202404;374;CC009;Promoção;Mérito operacional;3933.78;4405.83
+248;2024-04-10;202404;394;CC010;Promoção;Mérito operacional;3547.98;3973.74
+249;2024-04-10;202404;424;CC011;Promoção;Mérito operacional;1732.96;1940.92
+250;2024-04-10;202404;469;CC012;Promoção;Mérito operacional;1785.93;2000.24
+251;2024-04-10;202404;1114;CC013;Promoção;Mérito operacional;3558.15;3985.13
+252;2024-04-10;202404;544;CC014;Promoção;Mérito operacional;2189.97;2452.77
+253;2024-04-10;202404;550;CC015;Promoção;Mérito operacional;3110.19;3483.41
+254;2024-04-10;202404;1119;CC016;Promoção;Mérito operacional;5493.10;6152.27
+255;2024-04-10;202404;620;CC017;Promoção;Mérito operacional;1853.69;2076.13
+256;2024-04-10;202404;669;CC018;Promoção;Mérito operacional;2636.02;2952.34
+257;2024-04-10;202404;703;CC019;Promoção;Mérito operacional;1873.39;2098.20
+258;2024-04-10;202404;1237;CC020;Admissão;Reposição de quadro;0.00;1718.91
+259;2024-04-10;202404;717;CC020;Promoção;Mérito operacional;1840.69;2061.57
+260;2024-04-10;202404;768;CC021;Promoção;Mérito operacional;3479.98;3897.58
+261;2024-04-10;202404;775;CC022;Promoção;Mérito operacional;2162.23;2421.70
+262;2024-04-10;202404;1130;CC023;Promoção;Mérito operacional;1892.58;2119.69
+263;2024-04-10;202404;1241;CC024;Admissão;Reposição de quadro;0.00;3351.11
+264;2024-04-10;202404;871;CC024;Promoção;Mérito operacional;3422.29;3832.96
+265;2024-04-10;202404;886;CC025;Promoção;Mérito operacional;1909.79;2138.96
+266;2024-04-10;202404;1243;CC026;Promoção;Mérito operacional;2061.45;2308.82
+267;2024-04-10;202404;930;CC027;Promoção;Mérito operacional;1968.10;2204.27
+268;2024-04-10;202404;970;CC028;Promoção;Mérito operacional;5511.37;6172.73
+269;2024-04-10;202404;986;CC029;Promoção;Mérito operacional;1978.50;2215.92
+270;2024-04-10;202404;1013;CC030;Promoção;Mérito operacional;3093.28;3464.47
+271;2024-04-10;202404;1035;CC031;Promoção;Mérito operacional;2671.47;2992.05
+272;2024-04-10;202404;1039;CC032;Promoção;Mérito operacional;4631.80;5187.62
+273;2024-04-10;202404;1057;CC033;Promoção;Mérito operacional;4327.90;4847.25
+274;2024-04-10;202404;1066;CC034;Promoção;Mérito operacional;2614.14;2927.84
+275;2024-04-10;202404;1077;CC035;Promoção;Mérito operacional;11239.36;12588.08
+276;2024-04-10;202404;1084;CC036;Promoção;Mérito operacional;4636.67;5193.07
+277;2024-04-11;202404;226;CC006;Desligamento voluntário;Nova oportunidade;2207.70;0.00
+278;2024-04-12;202404;1228;CC009;Admissão;Reposição de quadro;0.00;1965.96
+279;2024-04-12;202404;1230;CC010;Admissão;Reposição de quadro;0.00;3277.10
+280;2024-04-12;202404;1006;CC030;Desligamento involuntário;Justa causa;3346.94;0.00
+281;2024-04-13;202404;514;CC014;Desligamento involuntário;Sem justa causa;2116.56;0.00
+282;2024-04-13;202404;1240;CC023;Admissão;Reposição de quadro;0.00;2110.97
+283;2024-04-13;202404;1246;CC029;Admissão;Reposição de quadro;0.00;1739.46
+284;2024-04-13;202404;1247;CC030;Admissão;Reposição de quadro;0.00;3382.03
+285;2024-04-14;202404;1220;CC002;Admissão;Reposição de quadro;0.00;1958.82
+286;2024-04-14;202404;1229;CC009;Admissão;Reposição de quadro;0.00;1851.08
+287;2024-04-15;202404;471;CC012;Desligamento involuntário;Sem justa causa;2090.10;0.00
+288;2024-04-15;202404;736;CC020;Desligamento involuntário;Sem justa causa;2104.87;0.00
+289;2024-04-16;202404;1225;CC007;Admissão;Expansão de contrato;0.00;3347.66
+290;2024-04-17;202404;363;CC009;Desligamento involuntário;Sem justa causa;1709.33;0.00
+291;2024-04-17;202404;643;CC017;Desligamento involuntário;Sem justa causa;1794.90;0.00
+292;2024-04-17;202404;1238;CC021;Admissão;Reposição de quadro;0.00;3238.10
+293;2024-04-17;202404;902;CC026;Desligamento voluntário;Pedido de demissão;1986.58;0.00
+294;2024-04-17;202404;992;CC029;Desligamento voluntário;Nova oportunidade;1918.17;0.00
+295;2024-04-18;202404;1223;CC005;Admissão;Reposição de quadro;0.00;3841.03
+296;2024-04-18;202404;583;CC015;Desligamento voluntário;Motivo pessoal;3241.15;0.00
+297;2024-04-19;202404;185;CC005;Desligamento involuntário;Acordo / outros;1788.71;0.00
+298;2024-04-19;202404;1234;CC015;Admissão;Reposição de quadro;0.00;3440.61
+299;2024-04-19;202404;860;CC024;Desligamento voluntário;Pedido de demissão;3158.75;0.00
+300;2024-04-19;202404;877;CC025;Desligamento voluntário;Motivo pessoal;1869.29;0.00
+301;2024-04-19;202404;1245;CC028;Admissão;Reposição de quadro;0.00;3329.44
+302;2024-04-20;202404;1232;CC013;Admissão;Reposição de quadro;0.00;3123.63
+303;2024-04-20;202404;1244;CC027;Admissão;Reposição de quadro;0.00;1803.12
+304;2024-04-21;202404;400;CC010;Desligamento voluntário;Motivo pessoal;3374.43;0.00
+305;2024-04-21;202404;927;CC027;Desligamento involuntário;Término de contrato;2474.11;0.00
+306;2024-04-23;202404;326;CC001;Desligamento involuntário;Sem justa causa;1919.18;0.00
+307;2024-04-23;202404;1224;CC006;Admissão;Reposição de quadro;0.00;2218.04
+308;2024-04-23;202404;1226;CC007;Admissão;Expansão de contrato;0.00;3391.52
+309;2024-04-23;202404;1243;CC026;Admissão;Reposição de quadro;0.00;2061.45
+310;2024-04-24;202404;1219;CC001;Admissão;Reposição de quadro;0.00;2053.88
+311;2024-04-24;202404;1235;CC017;Admissão;Reposição de quadro;0.00;1965.85
+312;2024-04-25;202404;1236;CC019;Admissão;Reposição de quadro;0.00;4139.23
+313;2024-04-26;202404;365;CC009;Desligamento involuntário;Sem justa causa;3764.01;0.00
+314;2024-04-28;202404;289;CC007;Desligamento involuntário;Sem justa causa;3315.11;0.00
+315;2024-04-28;202404;323;CC008;Desligamento involuntário;Sem justa causa;1781.73;0.00
+316;2024-04-28;202404;1125;CC019;Desligamento involuntário;Término de contrato;2163.22;0.00
+317;2024-04-28;202404;837;CC023;Desligamento voluntário;Nova oportunidade;4102.46;0.00
+318;2024-05-01;202405;5;CC001;Alteração salarial;Reajuste anual;1732.96;1841.55
+319;2024-05-01;202405;30;CC001;Alteração salarial;Reajuste anual;1884.88;1982.92
+320;2024-05-01;202405;31;CC001;Alteração salarial;Reajuste anual;2113.64;2211.12
+321;2024-05-01;202405;40;CC001;Alteração salarial;Reajuste anual;1783.41;1861.55
+322;2024-05-01;202405;42;CC001;Alteração salarial;Reajuste anual;1964.79;2057.63
+323;2024-05-01;202405;52;CC001;Alteração salarial;Reajuste anual;1872.03;1960.63
+324;2024-05-01;202405;1219;CC001;Alteração salarial;Reajuste anual;2053.88;2189.04
+325;2024-05-01;202405;56;CC002;Alteração salarial;Reajuste anual;1857.94;1978.15
+326;2024-05-01;202405;59;CC002;Alteração salarial;Reajuste anual;1720.13;1792.33
+327;2024-05-01;202405;61;CC002;Alteração salarial;Reajuste anual;2937.67;3093.88
+328;2024-05-01;202405;66;CC002;Alteração salarial;Reajuste anual;4091.79;4335.04
+329;2024-05-01;202405;79;CC002;Alteração salarial;Reajuste anual;1794.15;1899.05
+330;2024-05-01;202405;84;CC002;Alteração salarial;Reajuste anual;1820.43;1898.45
+331;2024-05-01;202405;90;CC002;Alteração salarial;Reajuste anual;2059.81;2175.75
+332;2024-05-01;202405;104;CC003;Alteração salarial;Reajuste anual;1903.35;1987.09
+333;2024-05-01;202405;105;CC003;Alteração salarial;Reajuste anual;1718.40;1833.46
+334;2024-05-01;202405;108;CC003;Alteração salarial;Reajuste anual;2429.40;2536.20
+335;2024-05-01;202405;110;CC003;Alteração salarial;Reajuste anual;2086.70;2200.87
+336;2024-05-01;202405;115;CC003;Alteração salarial;Reajuste anual;2053.03;2149.17
+337;2024-05-01;202405;122;CC003;Alteração salarial;Reajuste anual;1853.31;1950.56
+338;2024-05-01;202405;127;CC003;Alteração salarial;Reajuste anual;1739.88;1852.26
+339;2024-05-01;202405;130;CC003;Alteração salarial;Reajuste anual;1951.37;2070.07
+340;2024-05-01;202405;139;CC003;Alteração salarial;Reajuste anual;1894.08;1982.72
+341;2024-05-01;202405;142;CC003;Alteração salarial;Reajuste anual;1750.20;1863.46
+342;2024-05-01;202405;1098;CC003;Alteração salarial;Reajuste anual;1813.24;1899.35
+343;2024-05-01;202405;151;CC004;Alteração salarial;Reajuste anual;3654.23;3824.72
+344;2024-05-01;202405;166;CC004;Alteração salarial;Reajuste anual;3194.62;3413.76
+345;2024-05-01;202405;168;CC004;Alteração salarial;Reajuste anual;3485.92;3671.99
+346;2024-05-01;202405;172;CC004;Alteração salarial;Reajuste anual;3317.14;3545.54
+347;2024-05-01;202405;1146;CC004;Alteração salarial;Reajuste anual;3285.06;3429.39
+348;2024-05-01;202405;190;CC005;Alteração salarial;Reajuste anual;1723.63;1801.65
+349;2024-05-01;202405;195;CC005;Alteração salarial;Reajuste anual;2567.08;2706.20
+350;2024-05-01;202405;203;CC005;Alteração salarial;Reajuste anual;2233.54;2339.78
+351;2024-05-01;202405;205;CC005;Alteração salarial;Reajuste anual;1924.32;2005.98
+352;2024-05-01;202405;207;CC005;Alteração salarial;Reajuste anual;1891.36;2017.34
+353;2024-05-01;202405;213;CC005;Alteração salarial;Reajuste anual;5422.17;5765.10
+354;2024-05-01;202405;220;CC005;Alteração salarial;Reajuste anual;1795.61;1883.78
+355;2024-05-01;202405;221;CC005;Alteração salarial;Reajuste anual;2353.22;2481.14
+356;2024-05-01;202405;1147;CC005;Alteração salarial;Reajuste anual;2018.70;2133.02
+357;2024-05-01;202405;224;CC006;Alteração salarial;Reajuste anual;1901.44;1995.50
+358;2024-05-01;202405;225;CC006;Alteração salarial;Reajuste anual;1907.69;1985.64
+359;2024-05-01;202405;237;CC006;Alteração salarial;Reajuste anual;1977.85;2111.82
+360;2024-05-01;202405;249;CC006;Alteração salarial;Reajuste anual;2193.53;2344.32
+361;2024-05-01;202405;252;CC006;Alteração salarial;Reajuste anual;2117.89;2243.99
+362;2024-05-01;202405;254;CC006;Alteração salarial;Reajuste anual;1892.65;1978.06
+363;2024-05-01;202405;255;CC006;Alteração salarial;Reajuste anual;1835.89;1961.27
+364;2024-05-01;202405;1224;CC006;Alteração salarial;Reajuste anual;2218.04;2309.24
+365;2024-05-01;202405;260;CC007;Alteração salarial;Reajuste anual;3794.39;4042.11
+366;2024-05-01;202405;278;CC007;Alteração salarial;Reajuste anual;3200.18;3384.20
+367;2024-05-01;202405;287;CC007;Alteração salarial;Reajuste anual;3632.37;3875.47
+368;2024-05-01;202405;290;CC007;Alteração salarial;Reajuste anual;3524.69;3667.14
+369;2024-05-01;202405;311;CC008;Alteração salarial;Reajuste anual;4025.62;4237.51
+370;2024-05-01;202405;313;CC008;Alteração salarial;Reajuste anual;1872.56;1949.69
+371;2024-05-01;202405;1255;CC008;Alteração salarial;Reajuste anual;1825.52;1945.83
+372;2024-05-01;202405;338;CC009;Alteração salarial;Reajuste anual;2075.50;2188.04
+373;2024-05-01;202405;339;CC009;Alteração salarial;Reajuste anual;1981.80;2104.58
+374;2024-05-01;202405;347;CC009;Alteração salarial;Reajuste anual;2051.29;2134.70
+375;2024-05-01;202405;368;CC009;Alteração salarial;Reajuste anual;1871.17;1993.14
+376;2024-05-01;202405;372;CC009;Alteração salarial;Reajuste anual;1997.03;2133.73
+377;2024-05-01;202405;374;CC009;Alteração salarial;Reajuste anual;4405.83;4660.06
+378;2024-05-01;202405;384;CC009;Alteração salarial;Reajuste anual;2093.00;2179.32
+379;2024-05-01;202405;1192;CC009;Alteração salarial;Reajuste anual;1892.02;1974.20
+380;2024-05-01;202405;1260;CC010;Admissão;Reposição de quadro;0.00;3659.84
+381;2024-05-01;202405;396;CC010;Alteração salarial;Reajuste anual;3836.81;4059.26
+382;2024-05-01;202405;402;CC010;Alteração salarial;Reajuste anual;3534.00;3725.86
+383;2024-05-01;202405;406;CC010;Alteração salarial;Reajuste anual;3190.36;3331.42
+384;2024-05-01;202405;409;CC010;Alteração salarial;Reajuste anual;5995.51;6346.03
+385;2024-05-01;202405;412;CC010;Alteração salarial;Reajuste anual;3468.49;3624.98
+386;2024-05-01;202405;416;CC010;Alteração salarial;Reajuste anual;3100.40;3230.78
+387;2024-05-01;202405;419;CC010;Alteração salarial;Reajuste anual;3668.49;3901.71
+388;2024-05-01;202405;1157;CC010;Alteração salarial;Reajuste anual;3281.59;3462.46
+389;2024-05-01;202405;1260;CC010;Alteração salarial;Reajuste anual;3659.84;3914.31
+390;2024-05-01;202405;420;CC011;Alteração salarial;Reajuste anual;1800.54;1874.95
+391;2024-05-01;202405;421;CC011;Alteração salarial;Reajuste anual;1894.31;1974.98
+392;2024-05-01;202405;424;CC011;Alteração salarial;Reajuste anual;1940.92;2019.98
+393;2024-05-01;202405;425;CC011;Alteração salarial;Reajuste anual;1968.39;2089.28
+394;2024-05-01;202405;443;CC011;Alteração salarial;Reajuste anual;4075.18;4351.39
+395;2024-05-01;202405;451;CC012;Alteração salarial;Reajuste anual;1758.79;1875.58
+396;2024-05-01;202405;457;CC012;Alteração salarial;Reajuste anual;1801.39;1912.50
+397;2024-05-01;202405;474;CC012;Alteração salarial;Reajuste anual;1741.33;1860.43
+398;2024-05-01;202405;476;CC012;Alteração salarial;Reajuste anual;2087.69;2229.30
+399;2024-05-01;202405;482;CC013;Alteração salarial;Reajuste anual;3247.54;3417.32
+400;2024-05-01;202405;487;CC013;Alteração salarial;Reajuste anual;3374.20;3572.79
+401;2024-05-01;202405;493;CC013;Alteração salarial;Reajuste anual;3137.84;3344.71
+402;2024-05-01;202405;1114;CC013;Alteração salarial;Reajuste anual;3985.13;4202.01
+403;2024-05-01;202405;1197;CC013;Alteração salarial;Reajuste anual;3376.47;3556.29
+404;2024-05-01;202405;518;CC014;Alteração salarial;Reajuste anual;1710.42;1826.14
+405;2024-05-01;202405;532;CC014;Alteração salarial;Reajuste anual;2077.03;2164.46
+406;2024-05-01;202405;541;CC014;Alteração salarial;Reajuste anual;2458.40;2587.20
+407;2024-05-01;202405;546;CC014;Alteração salarial;Reajuste anual;2100.48;2237.10
+408;2024-05-01;202405;1160;CC014;Alteração salarial;Reajuste anual;2197.27;2288.35
+409;2024-05-01;202405;1198;CC014;Alteração salarial;Reajuste anual;2546.31;2696.20
+410;2024-05-01;202405;1233;CC014;Alteração salarial;Reajuste anual;1844.85;1942.14
+411;2024-05-01;202405;549;CC015;Alteração salarial;Reajuste anual;5890.96;6138.24
+412;2024-05-01;202405;550;CC015;Alteração salarial;Reajuste anual;3483.41;3714.84
+413;2024-05-01;202405;556;CC015;Alteração salarial;Reajuste anual;3305.66;3519.24
+414;2024-05-01;202405;570;CC015;Alteração salarial;Reajuste anual;3494.14;3703.25
+415;2024-05-01;202405;577;CC015;Alteração salarial;Reajuste anual;3908.39;4174.79
+416;2024-05-01;202405;578;CC015;Alteração salarial;Reajuste anual;3382.01;3560.79
+417;2024-05-01;202405;1118;CC015;Alteração salarial;Reajuste anual;3383.10;3523.57
+418;2024-05-01;202405;1161;CC015;Alteração salarial;Reajuste anual;3657.94;3901.13
+419;2024-05-01;202405;598;CC016;Alteração salarial;Reajuste anual;2157.12;2272.01
+420;2024-05-01;202405;599;CC016;Alteração salarial;Reajuste anual;2068.38;2186.06
+421;2024-05-01;202405;600;CC016;Alteração salarial;Reajuste anual;1912.72;1993.87
+422;2024-05-01;202405;603;CC016;Alteração salarial;Reajuste anual;2059.22;2157.86
+423;2024-05-01;202405;626;CC017;Alteração salarial;Reajuste anual;1900.15;2024.83
+424;2024-05-01;202405;635;CC017;Alteração salarial;Reajuste anual;2583.80;2713.48
+425;2024-05-01;202405;636;CC017;Alteração salarial;Reajuste anual;2122.24;2262.10
+426;2024-05-01;202405;649;CC018;Alteração salarial;Reajuste anual;1927.56;2022.98
+427;2024-05-01;202405;651;CC018;Alteração salarial;Reajuste anual;2164.39;2269.26
+428;2024-05-01;202405;654;CC018;Alteração salarial;Reajuste anual;1918.66;2049.54
+429;2024-05-01;202405;659;CC018;Alteração salarial;Reajuste anual;5442.48;5759.72
+430;2024-05-01;202405;1267;CC018;Alteração salarial;Reajuste anual;1805.79;1899.92
+431;2024-05-01;202405;684;CC019;Alteração salarial;Reajuste anual;2233.28;2324.67
+432;2024-05-01;202405;691;CC019;Alteração salarial;Reajuste anual;2146.44;2250.43
+433;2024-05-01;202405;694;CC019;Alteração salarial;Reajuste anual;3731.92;3916.57
+434;2024-05-01;202405;696;CC019;Alteração salarial;Reajuste anual;2083.03;2197.31
+435;2024-05-01;202405;1166;CC019;Alteração salarial;Reajuste anual;1896.68;1987.79
+436;2024-05-01;202405;717;CC020;Alteração salarial;Reajuste anual;2061.57;2144.58
+437;2024-05-01;202405;724;CC020;Alteração salarial;Reajuste anual;1912.64;1993.96
+438;2024-05-01;202405;731;CC020;Alteração salarial;Reajuste anual;5660.88;5970.53
+439;2024-05-01;202405;734;CC020;Alteração salarial;Reajuste anual;2090.33;2199.26
+440;2024-05-01;202405;735;CC020;Alteração salarial;Reajuste anual;2130.53;2276.93
+441;2024-05-01;202405;740;CC021;Alteração salarial;Reajuste anual;3302.32;3526.47
+442;2024-05-01;202405;741;CC021;Alteração salarial;Reajuste anual;3077.93;3245.45
+443;2024-05-01;202405;746;CC021;Alteração salarial;Reajuste anual;3636.47;3854.75
+444;2024-05-01;202405;747;CC021;Alteração salarial;Reajuste anual;3292.61;3499.87
+445;2024-05-01;202405;750;CC021;Alteração salarial;Reajuste anual;3253.69;3402.76
+446;2024-05-01;202405;752;CC021;Alteração salarial;Reajuste anual;3919.34;4098.13
+447;2024-05-01;202405;768;CC021;Alteração salarial;Reajuste anual;3897.58;4104.85
+448;2024-05-01;202405;1238;CC021;Alteração salarial;Reajuste anual;3238.10;3393.19
+449;2024-05-01;202405;782;CC022;Alteração salarial;Reajuste anual;1913.98;2031.53
+450;2024-05-01;202405;783;CC022;Alteração salarial;Reajuste anual;5601.79;5884.61
+451;2024-05-01;202405;800;CC022;Alteração salarial;Reajuste anual;2147.14;2283.68
+452;2024-05-01;202405;1207;CC022;Alteração salarial;Reajuste anual;1836.46;1913.24
+453;2024-05-01;202405;1270;CC022;Alteração salarial;Reajuste anual;2223.91;2334.71
+454;2024-05-01;202405;805;CC023;Alteração salarial;Reajuste anual;1771.75;1863.67
+455;2024-05-01;202405;808;CC023;Alteração salarial;Reajuste anual;2208.10;2315.78
+456;2024-05-01;202405;812;CC023;Alteração salarial;Reajuste anual;1958.99;2053.87
+457;2024-05-01;202405;819;CC023;Alteração salarial;Reajuste anual;2013.85;2142.11
+458;2024-05-01;202405;825;CC023;Alteração salarial;Reajuste anual;2273.67;2415.41
+459;2024-05-01;202405;826;CC023;Alteração salarial;Reajuste anual;2170.21;2291.96
+460;2024-05-01;202405;832;CC023;Alteração salarial;Reajuste anual;1841.05;1954.02
+461;2024-05-01;202405;833;CC023;Alteração salarial;Reajuste anual;2265.04;2360.16
+462;2024-05-01;202405;835;CC023;Alteração salarial;Reajuste anual;1842.91;1924.49
+463;2024-05-01;202405;1131;CC023;Alteração salarial;Reajuste anual;5884.60;6123.13
+464;2024-05-01;202405;1172;CC023;Alteração salarial;Reajuste anual;2094.82;2216.67
+465;2024-05-01;202405;847;CC024;Alteração salarial;Reajuste anual;3195.96;3356.71
+466;2024-05-01;202405;863;CC024;Alteração salarial;Reajuste anual;3525.08;3681.69
+467;2024-05-01;202405;867;CC024;Alteração salarial;Reajuste anual;3424.37;3580.96
+468;2024-05-01;202405;1133;CC024;Alteração salarial;Reajuste anual;3580.33;3820.87
+469;2024-05-01;202405;1210;CC024;Alteração salarial;Reajuste anual;3072.87;3213.34
+470;2024-05-01;202405;880;CC025;Alteração salarial;Reajuste anual;2298.71;2400.14
+471;2024-05-01;202405;897;CC025;Alteração salarial;Reajuste anual;1836.74;1914.28
+472;2024-05-01;202405;899;CC025;Alteração salarial;Reajuste anual;1829.76;1948.98
+473;2024-05-01;202405;900;CC025;Alteração salarial;Reajuste anual;1843.53;1941.84
+474;2024-05-01;202405;904;CC026;Alteração salarial;Reajuste anual;1779.66;1879.22
+475;2024-05-01;202405;906;CC026;Alteração salarial;Reajuste anual;1732.77;1806.40
+476;2024-05-01;202405;911;CC026;Alteração salarial;Reajuste anual;1735.14;1809.33
+477;2024-05-01;202405;914;CC026;Alteração salarial;Reajuste anual;2222.29;2334.56
+478;2024-05-01;202405;915;CC026;Alteração salarial;Reajuste anual;1884.73;1994.69
+479;2024-05-01;202405;923;CC026;Alteração salarial;Reajuste anual;1846.25;1943.22
+480;2024-05-01;202405;926;CC026;Alteração salarial;Reajuste anual;1875.03;1990.06
+481;2024-05-01;202405;932;CC027;Alteração salarial;Reajuste anual;3871.70;4058.89
+482;2024-05-01;202405;938;CC027;Alteração salarial;Reajuste anual;1906.67;1997.94
+483;2024-05-01;202405;942;CC027;Alteração salarial;Reajuste anual;2566.33;2731.57
+484;2024-05-01;202405;968;CC028;Alteração salarial;Reajuste anual;3096.78;3234.27
+485;2024-05-01;202405;970;CC028;Alteração salarial;Reajuste anual;6172.73;6459.03
+486;2024-05-01;202405;976;CC028;Alteração salarial;Reajuste anual;3154.28;3339.85
+487;2024-05-01;202405;1175;CC028;Alteração salarial;Reajuste anual;3255.41;3416.49
+488;2024-05-01;202405;1216;CC028;Alteração salarial;Reajuste anual;3442.86;3599.00
+489;2024-05-01;202405;982;CC029;Alteração salarial;Reajuste anual;1965.41;2087.43
+490;2024-05-01;202405;987;CC029;Alteração salarial;Reajuste anual;2204.13;2326.80
+491;2024-05-01;202405;990;CC029;Alteração salarial;Reajuste anual;1921.02;2042.49
+492;2024-05-01;202405;999;CC029;Alteração salarial;Reajuste anual;2058.98;2174.17
+493;2024-05-01;202405;1002;CC030;Alteração salarial;Reajuste anual;3421.16;3594.55
+494;2024-05-01;202405;1012;CC030;Alteração salarial;Reajuste anual;3376.35;3559.86
+495;2024-05-01;202405;1013;CC030;Alteração salarial;Reajuste anual;3464.47;3681.69
+496;2024-05-01;202405;1014;CC030;Alteração salarial;Reajuste anual;3712.13;3957.06
+497;2024-05-01;202405;1021;CC030;Alteração salarial;Reajuste anual;3149.87;3322.40
+498;2024-05-01;202405;1138;CC030;Alteração salarial;Reajuste anual;3607.13;3832.04
+499;2024-05-01;202405;1247;CC030;Alteração salarial;Reajuste anual;3382.03;3540.53
+500;2024-05-01;202405;1035;CC031;Alteração salarial;Reajuste anual;2992.05;3186.55
+501;2024-05-01;202405;1039;CC032;Alteração salarial;Reajuste anual;5187.62;5461.76
+502;2024-05-01;202405;1041;CC032;Alteração salarial;Reajuste anual;11570.93;12045.13
+503;2024-05-01;202405;1055;CC033;Alteração salarial;Reajuste anual;4878.04;5198.29
+504;2024-05-01;202405;1056;CC033;Alteração salarial;Reajuste anual;4739.65;4938.01
+505;2024-05-01;202405;1067;CC034;Alteração salarial;Reajuste anual;4448.62;4712.07
+506;2024-05-01;202405;1070;CC034;Alteração salarial;Reajuste anual;4398.96;4610.88
+507;2024-05-01;202405;1075;CC035;Alteração salarial;Reajuste anual;11642.71;12214.34
+508;2024-05-01;202405;1076;CC035;Alteração salarial;Reajuste anual;4905.64;5169.82
+509;2024-05-01;202405;1079;CC035;Alteração salarial;Reajuste anual;5058.36;5346.38
+510;2024-05-01;202405;1086;CC036;Alteração salarial;Reajuste anual;4437.76;4710.25
+511;2024-05-01;202405;1088;CC036;Alteração salarial;Reajuste anual;4210.80;4489.75
+512;2024-05-01;202405;1091;CC036;Alteração salarial;Reajuste anual;4320.11;4578.93
+513;2024-05-02;202405;73;CC002;Desligamento involuntário;Término de contrato;1767.56;0.00
+514;2024-05-02;202405;1263;CC014;Admissão;Reposição de quadro;0.00;1986.09
+515;2024-05-02;202405;698;CC019;Desligamento involuntário;Justa causa;1775.23;0.00
+516;2024-05-03;202405;1259;CC009;Admissão;Expansão de contrato;0.00;1834.89
+517;2024-05-04;202405;1252;CC005;Admissão;Reposição de quadro;0.00;2518.30
+518;2024-05-04;202405;667;CC018;Desligamento involuntário;Sem justa causa;2440.40;0.00
+519;2024-05-05;202405;165;CC004;Desligamento voluntário;Nova oportunidade;3623.60;0.00
+520;2024-05-05;202405;856;CC024;Desligamento involuntário;Sem justa causa;3237.98;0.00
+521;2024-05-06;202405;197;CC005;Desligamento involuntário;Término de contrato;2098.48;0.00
+522;2024-05-06;202405;1276;CC028;Admissão;Reposição de quadro;0.00;3389.28
+523;2024-05-07;202405;1257;CC009;Admissão;Expansão de contrato;0.00;2165.48
+524;2024-05-07;202405;1196;CC011;Desligamento voluntário;Nova oportunidade;1948.35;0.00
+525;2024-05-08;202405;337;CC009;Desligamento voluntário;Motivo pessoal;1931.62;0.00
+526;2024-05-08;202405;1117;CC015;Desligamento involuntário;Sem justa causa;3337.70;0.00
+527;2024-05-09;202405;314;CC008;Desligamento voluntário;Pedido de demissão;1818.78;0.00
+528;2024-05-09;202405;785;CC022;Desligamento involuntário;Sem justa causa;3975.38;0.00
+529;2024-05-10;202405;1269;CC021;Admissão;Reposição de quadro;0.00;3077.94
+530;2024-05-10;202405;1275;CC027;Admissão;Reposição de quadro;0.00;1729.60
+531;2024-05-10;202405;964;CC028;Desligamento voluntário;Nova oportunidade;3663.57;0.00
+532;2024-05-11;202405;1159;CC013;Desligamento involuntário;Término de contrato;3884.80;0.00
+533;2024-05-11;202405;606;CC016;Desligamento voluntário;Pedido de demissão;2040.69;0.00
+534;2024-05-11;202405;1271;CC023;Admissão;Reposição de quadro;0.00;1728.39
+535;2024-05-12;202405;1253;CC006;Admissão;Reposição de quadro;0.00;1888.55
+536;2024-05-12;202405;1274;CC026;Admissão;Reposição de quadro;0.00;1827.71
+537;2024-05-13;202405;522;CC014;Desligamento voluntário;Nova oportunidade;3764.98;0.00
+538;2024-05-15;202405;1254;CC007;Admissão;Reposição de quadro;0.00;3191.20
+539;2024-05-15;202405;763;CC021;Desligamento voluntário;Nova oportunidade;3469.32;0.00
+540;2024-05-16;202405;1248;CC001;Admissão;Reposição de quadro;0.00;1798.39
+541;2024-05-16;202405;1249;CC002;Admissão;Reposição de quadro;0.00;2395.21
+542;2024-05-16;202405;1270;CC022;Admissão;Reposição de quadro;0.00;2223.91
+543;2024-05-17;202405;1256;CC009;Admissão;Expansão de contrato;0.00;2240.94
+544;2024-05-17;202405;1273;CC025;Admissão;Reposição de quadro;0.00;1806.31
+545;2024-05-19;202405;1179;CC001;Desligamento involuntário;Justa causa;1979.49;0.00
+546;2024-05-19;202405;1262;CC013;Admissão;Reposição de quadro;0.00;3198.01
+547;2024-05-19;202405;820;CC023;Desligamento involuntário;Término de contrato;1996.05;0.00
+548;2024-05-20;202405;1250;CC003;Admissão;Reposição de quadro;0.00;1815.49
+549;2024-05-20;202405;1268;CC019;Admissão;Reposição de quadro;0.00;2486.09
+550;2024-05-20;202405;875;CC025;Desligamento voluntário;Nova oportunidade;2087.79;0.00
+551;2024-05-21;202405;1251;CC004;Admissão;Reposição de quadro;0.00;3450.83
+552;2024-05-21;202405;1265;CC016;Admissão;Reposição de quadro;0.00;1909.97
+553;2024-05-21;202405;627;CC017;Desligamento involuntário;Sem justa causa;1986.39;0.00
+554;2024-05-22;202405;361;CC009;Desligamento voluntário;Motivo pessoal;2173.07;0.00
+555;2024-05-22;202405;1194;CC010;Desligamento involuntário;Término de contrato;3615.16;0.00
+556;2024-05-22;202405;1264;CC015;Admissão;Reposição de quadro;0.00;3530.61
+557;2024-05-22;202405;1267;CC018;Admissão;Reposição de quadro;0.00;1805.79
+558;2024-05-22;202405;931;CC027;Desligamento involuntário;Acordo / outros;1787.30;0.00
+559;2024-05-23;202405;1258;CC009;Admissão;Expansão de contrato;0.00;1842.30
+560;2024-05-23;202405;1266;CC017;Admissão;Reposição de quadro;0.00;1828.86
+561;2024-05-23;202405;1272;CC024;Admissão;Reposição de quadro;0.00;3210.58
+562;2024-05-24;202405;123;CC003;Desligamento involuntário;Acordo / outros;1811.80;0.00
+563;2024-05-24;202405;1261;CC011;Admissão;Reposição de quadro;0.00;1750.84
+564;2024-05-25;202405;1255;CC008;Admissão;Reposição de quadro;0.00;1825.52
+565;2024-05-26;202405;359;CC009;Desligamento voluntário;Nova oportunidade;1745.64;0.00
+566;2024-05-26;202405;913;CC026;Desligamento involuntário;Sem justa causa;2205.67;0.00
+567;2024-05-27;202405;242;CC006;Desligamento involuntário;Término de contrato;1997.20;0.00
+568;2024-05-27;202405;24;CC007;Desligamento involuntário;Sem justa causa;1884.47;0.00
+569;2024-06-01;202406;1282;CC006;Admissão;Reposição de quadro;0.00;1736.35
+570;2024-06-01;202406;1287;CC009;Admissão;Reposição de quadro;0.00;2062.27
+571;2024-06-01;202406;1305;CC029;Admissão;Reposição de quadro;0.00;1782.19
+572;2024-06-02;202406;557;CC015;Desligamento involuntário;Término de contrato;3467.97;0.00
+573;2024-06-02;202406;1294;CC015;Admissão;Reposição de quadro;0.00;3137.65
+574;2024-06-03;202406;64;CC002;Desligamento involuntário;Sem justa causa;1761.71;0.00
+575;2024-06-03;202406;506;CC013;Desligamento involuntário;Sem justa causa;3458.97;0.00
+576;2024-06-03;202406;695;CC019;Desligamento involuntário;Sem justa causa;1824.10;0.00
+577;2024-06-04;202406;1291;CC012;Admissão;Expansão de contrato;0.00;4031.86
+578;2024-06-04;202406;1300;CC022;Admissão;Reposição de quadro;0.00;2037.69
+579;2024-06-05;202406;1290;CC012;Admissão;Expansão de contrato;0.00;4070.68
+580;2024-06-05;202406;517;CC014;Desligamento involuntário;Sem justa causa;1832.66;0.00
+581;2024-06-05;202406;1295;CC016;Admissão;Reposição de quadro;0.00;2167.53
+582;2024-06-05;202406;855;CC024;Desligamento voluntário;Nova oportunidade;3085.15;0.00
+583;2024-06-06;202406;591;CC016;Desligamento voluntário;Pedido de demissão;1811.44;0.00
+584;2024-06-07;202406;1289;CC011;Admissão;Reposição de quadro;0.00;1826.39
+585;2024-06-07;202406;461;CC012;Desligamento voluntário;Nova oportunidade;2211.78;0.00
+586;2024-06-08;202406;342;CC009;Desligamento involuntário;Sem justa causa;2122.76;0.00
+587;2024-06-09;202406;1279;CC003;Admissão;Reposição de quadro;0.00;2180.71
+588;2024-06-09;202406;1284;CC008;Admissão;Reposição de quadro;0.00;2158.59
+589;2024-06-09;202406;1301;CC023;Admissão;Reposição de quadro;0.00;2160.44
+590;2024-06-10;202406;1278;CC002;Admissão;Reposição de quadro;0.00;1976.52
+591;2024-06-10;202406;1286;CC009;Admissão;Reposição de quadro;0.00;1760.61
+592;2024-06-10;202406;733;CC020;Desligamento involuntário;Acordo / outros;2401.46;0.00
+593;2024-06-11;202406;1296;CC018;Admissão;Reposição de quadro;0.00;1725.13
+594;2024-06-13;202406;401;CC010;Desligamento voluntário;Nova oportunidade;3200.13;0.00
+595;2024-06-15;202406;1297;CC019;Admissão;Reposição de quadro;0.00;1862.65
+596;2024-06-16;202406;291;CC007;Desligamento voluntário;Nova oportunidade;3339.37;0.00
+597;2024-06-16;202406;1285;CC009;Admissão;Reposição de quadro;0.00;1839.62
+598;2024-06-17;202406;1277;CC001;Admissão;Reposição de quadro;0.00;1777.85
+599;2024-06-17;202406;189;CC005;Desligamento voluntário;Motivo pessoal;4105.56;0.00
+600;2024-06-17;202406;984;CC029;Desligamento voluntário;Nova oportunidade;1843.77;0.00
+601;2024-06-18;202406;1283;CC007;Admissão;Reposição de quadro;0.00;3382.28
+602;2024-06-18;202406;1113;CC011;Desligamento involuntário;Término de contrato;1919.40;0.00
+603;2024-06-19;202406;169;CC004;Desligamento voluntário;Pedido de demissão;3649.43;0.00
+604;2024-06-19;202406;1154;CC009;Desligamento voluntário;Motivo pessoal;2321.07;0.00
+605;2024-06-19;202406;1293;CC014;Admissão;Reposição de quadro;0.00;1716.84
+606;2024-06-19;202406;977;CC028;Desligamento voluntário;Motivo pessoal;3488.36;0.00
+607;2024-06-20;202406;1281;CC005;Admissão;Reposição de quadro;0.00;1987.19
+608;2024-06-20;202406;119;CC006;Desligamento voluntário;Motivo pessoal;2376.52;0.00
+609;2024-06-20;202406;1304;CC028;Admissão;Reposição de quadro;0.00;3248.97
+610;2024-06-21;202406;1299;CC021;Admissão;Reposição de quadro;0.00;3822.26
+611;2024-06-21;202406;1302;CC024;Admissão;Reposição de quadro;0.00;3443.13
+612;2024-06-22;202406;1280;CC004;Admissão;Reposição de quadro;0.00;3793.62
+613;2024-06-22;202406;1288;CC010;Admissão;Reposição de quadro;0.00;3521.60
+614;2024-06-22;202406;662;CC018;Desligamento voluntário;Motivo pessoal;2276.69;0.00
+615;2024-06-22;202406;880;CC025;Desligamento involuntário;Término de contrato;2400.14;0.00
+616;2024-06-23;202406;334;CC008;Desligamento involuntário;Acordo / outros;3827.79;0.00
+617;2024-06-23;202406;1292;CC013;Admissão;Reposição de quadro;0.00;4149.98
+618;2024-06-23;202406;750;CC021;Desligamento involuntário;Justa causa;3402.76;0.00
+619;2024-06-24;202406;1298;CC020;Admissão;Reposição de quadro;0.00;1809.05
+620;2024-06-24;202406;1303;CC025;Admissão;Reposição de quadro;0.00;2625.91
+621;2024-06-26;202406;786;CC022;Desligamento involuntário;Sem justa causa;2095.19;0.00
+622;2024-06-27;202406;48;CC001;Desligamento voluntário;Nova oportunidade;2187.38;0.00
+623;2024-06-27;202406;104;CC003;Desligamento involuntário;Sem justa causa;1987.09;0.00
+624;2024-06-27;202406;808;CC023;Desligamento voluntário;Nova oportunidade;2315.78;0.00
+625;2024-06-28;202406;378;CC009;Desligamento involuntário;Sem justa causa;2643.00;0.00
+626;2024-07-01;202407;1321;CC015;Admissão;Reposição de quadro;0.00;3649.92
+627;2024-07-03;202407;1330;CC026;Admissão;Reposição de quadro;0.00;4136.42
+628;2024-07-03;202407;949;CC027;Desligamento involuntário;Término de contrato;1972.50;0.00
+629;2024-07-04;202407;142;CC003;Desligamento involuntário;Sem justa causa;1863.46;0.00
+630;2024-07-04;202407;1316;CC009;Admissão;Reposição de quadro;0.00;1778.91
+631;2024-07-04;202407;960;CC028;Desligamento involuntário;Acordo / outros;3719.35;0.00
+632;2024-07-05;202407;446;CC011;Desligamento involuntário;Término de contrato;2193.24;0.00
+633;2024-07-05;202407;568;CC015;Desligamento involuntário;Término de contrato;3271.50;0.00
+634;2024-07-05;202407;1324;CC019;Admissão;Reposição de quadro;0.00;2214.22
+635;2024-07-05;202407;1332;CC028;Admissão;Reposição de quadro;0.00;3400.21
+636;2024-07-06;202407;1319;CC013;Admissão;Reposição de quadro;0.00;3418.83
+637;2024-07-07;202407;1312;CC007;Admissão;Reposição de quadro;0.00;3328.81
+638;2024-07-07;202407;1320;CC014;Admissão;Reposição de quadro;0.00;1709.90
+639;2024-07-07;202407;1326;CC021;Admissão;Reposição de quadro;0.00;3282.37
+640;2024-07-08;202407;1306;CC001;Admissão;Reposição de quadro;0.00;1840.11
+641;2024-07-08;202407;1314;CC009;Admissão;Reposição de quadro;0.00;3955.98
+642;2024-07-08;202407;406;CC010;Desligamento voluntário;Pedido de demissão;3331.42;0.00
+643;2024-07-08;202407;679;CC019;Desligamento voluntário;Nova oportunidade;1782.88;0.00
+644;2024-07-09;202407;329;CC008;Desligamento voluntário;Nova oportunidade;2142.55;0.00
+645;2024-07-10;202407;914;CC026;Desligamento involuntário;Sem justa causa;2334.56;0.00
+646;2024-07-11;202407;1307;CC002;Admissão;Reposição de quadro;0.00;1995.28
+647;2024-07-11;202407;259;CC007;Desligamento involuntário;Sem justa causa;3300.30;0.00
+648;2024-07-11;202407;1240;CC023;Desligamento involuntário;Término de contrato;2110.97;0.00
+649;2024-07-12;202407;80;CC002;Desligamento involuntário;Acordo / outros;2075.36;0.00
+650;2024-07-12;202407;1315;CC009;Admissão;Reposição de quadro;0.00;1806.25
+651;2024-07-13;202407;1325;CC020;Admissão;Reposição de quadro;0.00;1838.30
+652;2024-07-14;202407;1308;CC003;Admissão;Reposição de quadro;0.00;1981.47
+653;2024-07-14;202407;345;CC009;Desligamento voluntário;Motivo pessoal;1839.06;0.00
+654;2024-07-14;202407;535;CC014;Desligamento involuntário;Sem justa causa;1795.22;0.00
+655;2024-07-14;202407;712;CC020;Desligamento voluntário;Pedido de demissão;4133.44;0.00
+656;2024-07-14;202407;800;CC022;Desligamento involuntário;Sem justa causa;2283.68;0.00
+657;2024-07-15;202407;1328;CC023;Admissão;Reposição de quadro;0.00;2089.38
+658;2024-07-16;202407;1121;CC017;Desligamento voluntário;Motivo pessoal;2212.48;0.00
+659;2024-07-16;202407;1322;CC017;Admissão;Reposição de quadro;0.00;2310.61
+660;2024-07-16;202407;1123;CC018;Desligamento voluntário;Motivo pessoal;1801.90;0.00
+661;2024-07-16;202407;1323;CC018;Admissão;Reposição de quadro;0.00;2581.85
+662;2024-07-16;202407;1331;CC027;Admissão;Reposição de quadro;0.00;2114.51
+663;2024-07-17;202407;52;CC001;Desligamento voluntário;Nova oportunidade;1960.63;0.00
+664;2024-07-18;202407;1310;CC005;Admissão;Reposição de quadro;0.00;1752.55
+665;2024-07-18;202407;230;CC006;Desligamento involuntário;Término de contrato;1852.13;0.00
+666;2024-07-19;202407;153;CC004;Desligamento involuntário;Sem justa causa;3575.05;0.00
+667;2024-07-20;202407;1238;CC021;Desligamento involuntário;Sem justa causa;3393.19;0.00
+668;2024-07-20;202407;1327;CC022;Admissão;Reposição de quadro;0.00;2177.65
+669;2024-07-21;202407;1147;CC005;Desligamento voluntário;Nova oportunidade;2133.02;0.00
+670;2024-07-21;202407;1313;CC008;Admissão;Reposição de quadro;0.00;2166.06
+671;2024-07-22;202407;1309;CC004;Admissão;Reposição de quadro;0.00;3899.56
+672;2024-07-22;202407;1311;CC006;Admissão;Reposição de quadro;0.00;1920.04
+673;2024-07-23;202407;1317;CC010;Admissão;Reposição de quadro;0.00;3745.28
+674;2024-07-23;202407;1318;CC011;Admissão;Reposição de quadro;0.00;2640.36
+675;2024-07-24;202407;1333;CC030;Admissão;Reposição de quadro;0.00;3195.98
+676;2024-07-25;202407;492;CC013;Desligamento involuntário;Término de contrato;3145.52;0.00
+677;2024-07-25;202407;1329;CC024;Admissão;Reposição de quadro;0.00;3617.56
+678;2024-07-26;202407;1257;CC009;Desligamento involuntário;Sem justa causa;2165.48;0.00
+679;2024-07-26;202407;850;CC024;Desligamento involuntário;Justa causa;3084.47;0.00
+680;2024-07-26;202407;1137;CC030;Desligamento voluntário;Pedido de demissão;3392.26;0.00
+681;2024-07-27;202407;1156;CC009;Desligamento involuntário;Sem justa causa;1880.73;0.00
+682;2024-08-01;202408;1341;CC008;Admissão;Reposição de quadro;0.00;1928.77
+683;2024-08-01;202408;1345;CC010;Admissão;Reposição de quadro;0.00;3430.63
+684;2024-08-02;202408;1337;CC004;Admissão;Reposição de quadro;0.00;3565.85
+685;2024-08-03;202408;1336;CC003;Admissão;Reposição de quadro;0.00;2267.95
+686;2024-08-03;202408;752;CC021;Desligamento involuntário;Término de contrato;4098.13;0.00
+687;2024-08-04;202408;32;CC001;Desligamento involuntário;Sem justa causa;2173.08;0.00
+688;2024-08-04;202408;1338;CC005;Admissão;Reposição de quadro;0.00;1810.89
+689;2024-08-04;202408;1346;CC011;Admissão;Reposição de quadro;0.00;2147.67
+690;2024-08-04;202408;1350;CC016;Admissão;Reposição de quadro;0.00;1771.78
+691;2024-08-04;202408;828;CC023;Desligamento involuntário;Justa causa;1914.44;0.00
+692;2024-08-05;202408;1334;CC001;Admissão;Reposição de quadro;0.00;2621.85
+693;2024-08-05;202408;1342;CC009;Admissão;Reposição de quadro;0.00;2123.55
+694;2024-08-05;202408;947;CC027;Desligamento voluntário;Motivo pessoal;2186.42;0.00
+695;2024-08-05;202408;1360;CC029;Admissão;Reposição de quadro;0.00;1919.60
+696;2024-08-07;202408;495;CC013;Desligamento voluntário;Motivo pessoal;3144.39;0.00
+697;2024-08-07;202408;1348;CC013;Admissão;Reposição de quadro;0.00;3504.94
+698;2024-08-08;202408;1335;CC002;Admissão;Reposição de quadro;0.00;2191.48
+699;2024-08-08;202408;1340;CC007;Admissão;Reposição de quadro;0.00;3444.02
+700;2024-08-08;202408;625;CC017;Desligamento involuntário;Sem justa causa;2133.16;0.00
+701;2024-08-08;202408;1358;CC025;Admissão;Reposição de quadro;0.00;1917.48
+702;2024-08-10;202408;726;CC020;Desligamento voluntário;Motivo pessoal;1736.65;0.00
+703;2024-08-11;202408;270;CC007;Desligamento voluntário;Motivo pessoal;3912.59;0.00
+704;2024-08-12;202408;102;CC003;Desligamento voluntário;Pedido de demissão;1916.47;0.00
+705;2024-08-13;202408;201;CC005;Desligamento voluntário;Motivo pessoal;2548.83;0.00
+706;2024-08-13;202408;995;CC029;Desligamento involuntário;Acordo / outros;5869.73;0.00
+707;2024-08-15;202408;1343;CC009;Admissão;Reposição de quadro;0.00;2006.06
+708;2024-08-15;202408;1344;CC009;Admissão;Reposição de quadro;0.00;2120.47
+709;2024-08-15;202408;551;CC015;Desligamento involuntário;Término de contrato;3821.83;0.00
+710;2024-08-15;202408;12;CC002;Transferência;De Contrato Shopping Leste;1955.63;1955.63
+711;2024-08-15;202408;81;CC001;Transferência;De Contrato Hospital Central;3858.44;3858.44
+712;2024-08-15;202408;120;CC006;Transferência;De Contrato Torre Paulista;2202.94;2202.94
+713;2024-08-15;202408;1280;CC003;Transferência;De Contrato Parque Logístico Sul;3793.62;3793.62
+714;2024-08-15;202408;292;CC007;Transferência;De Contrato Campus Barra Funda;3257.82;3257.82
+715;2024-08-15;202408;227;CC008;Transferência;De Contrato Condomínio Pinheiros;1815.42;1815.42
+716;2024-08-15;202408;288;CC005;Transferência;De Contrato Manutenção Industrial;3170.97;3170.97
+717;2024-08-15;202408;328;CC007;Transferência;De Contrato Centro Empresarial Vila;3970.70;3970.70
+718;2024-08-15;202408;358;CC012;Transferência;De Contrato Limpeza Campinas;1914.86;1914.86
+719;2024-08-15;202408;407;CC012;Transferência;De Contrato Polo Tecnológico;3417.95;3417.95
+720;2024-08-15;202408;433;CC012;Transferência;De Contrato Distrito Viracopos;3773.70;3773.70
+721;2024-08-15;202408;469;CC011;Transferência;De Contrato Residencial Taquaral;2000.24;2000.24
+722;2024-08-17;202408;458;CC012;Desligamento involuntário;Sem justa causa;2141.17;0.00
+723;2024-08-17;202408;1356;CC023;Admissão;Reposição de quadro;0.00;2309.65
+724;2024-08-18;202408;392;CC010;Desligamento involuntário;Término de contrato;3316.55;0.00
+725;2024-08-18;202408;1351;CC017;Admissão;Reposição de quadro;0.00;2165.59
+726;2024-08-18;202408;1352;CC019;Admissão;Reposição de quadro;0.00;2192.66
+727;2024-08-18;202408;1353;CC020;Admissão;Reposição de quadro;0.00;1810.01
+728;2024-08-18;202408;1357;CC024;Admissão;Reposição de quadro;0.00;3849.02
+729;2024-08-19;202408;1339;CC006;Admissão;Reposição de quadro;0.00;1790.30
+730;2024-08-19;202408;775;CC022;Desligamento involuntário;Sem justa causa;2421.70;0.00
+731;2024-08-19;202408;881;CC025;Desligamento involuntário;Sem justa causa;1794.59;0.00
+732;2024-08-19;202408;1359;CC027;Admissão;Reposição de quadro;0.00;1911.03
+733;2024-08-20;202408;65;CC002;Desligamento voluntário;Motivo pessoal;2116.16;0.00
+734;2024-08-20;202408;233;CC006;Desligamento voluntário;Pedido de demissão;1799.10;0.00
+735;2024-08-20;202408;841;CC024;Desligamento involuntário;Acordo / outros;3084.82;0.00
+736;2024-08-22;202408;154;CC004;Desligamento voluntário;Pedido de demissão;3555.56;0.00
+737;2024-08-23;202408;384;CC009;Desligamento involuntário;Sem justa causa;2179.32;0.00
+738;2024-08-24;202408;346;CC009;Desligamento voluntário;Motivo pessoal;2450.46;0.00
+739;2024-08-24;202408;438;CC011;Desligamento involuntário;Sem justa causa;2500.59;0.00
+740;2024-08-25;202408;1347;CC012;Admissão;Reposição de quadro;0.00;1785.12
+741;2024-08-25;202408;1349;CC015;Admissão;Reposição de quadro;0.00;3198.84
+742;2024-08-25;202408;587;CC016;Desligamento involuntário;Sem justa causa;1810.45;0.00
+743;2024-08-25;202408;1354;CC021;Admissão;Reposição de quadro;0.00;3297.06
+744;2024-08-25;202408;1355;CC022;Admissão;Reposição de quadro;0.00;2182.92
+745;2024-08-26;202408;321;CC008;Desligamento voluntário;Nova oportunidade;1751.19;0.00
+746;2024-08-27;202408;1228;CC009;Desligamento involuntário;Sem justa causa;1965.96;0.00
+747;2024-08-27;202408;676;CC019;Desligamento involuntário;Término de contrato;2095.28;0.00
+748;2024-09-01;202409;1384;CC027;Admissão;Reposição de quadro;0.00;2067.66
+749;2024-09-01;202409;1386;CC030;Admissão;Reposição de quadro;0.00;3871.84
+750;2024-09-02;202409;1361;CC001;Admissão;Reposição de quadro;0.00;2112.39
+751;2024-09-02;202409;1369;CC009;Admissão;Reposição de quadro;0.00;1835.18
+752;2024-09-02;202409;1371;CC011;Admissão;Reposição de quadro;0.00;2228.52
+753;2024-09-02;202409;1373;CC014;Admissão;Reposição de quadro;0.00;1950.44
+754;2024-09-02;202409;1381;CC024;Admissão;Reposição de quadro;0.00;3119.26
+755;2024-09-03;202409;87;CC002;Desligamento voluntário;Pedido de demissão;1720.44;0.00
+756;2024-09-03;202409;176;CC004;Desligamento involuntário;Término de contrato;3354.29;0.00
+757;2024-09-03;202409;729;CC020;Desligamento involuntário;Sem justa causa;1851.54;0.00
+758;2024-09-04;202409;1366;CC006;Admissão;Reposição de quadro;0.00;1830.78
+759;2024-09-04;202409;339;CC009;Desligamento voluntário;Nova oportunidade;2104.58;0.00
+760;2024-09-04;202409;742;CC021;Desligamento voluntário;Motivo pessoal;3249.03;0.00
+761;2024-09-06;202409;215;CC005;Desligamento voluntário;Nova oportunidade;1759.67;0.00
+762;2024-09-07;202409;1367;CC007;Admissão;Reposição de quadro;0.00;3313.07
+763;2024-09-07;202409;1370;CC009;Admissão;Reposição de quadro;0.00;2063.40
+764;2024-09-07;202409;1383;CC026;Admissão;Reposição de quadro;0.00;2127.07
+765;2024-09-08;202409;781;CC022;Desligamento voluntário;Pedido de demissão;1843.76;0.00
+766;2024-09-09;202409;1362;CC002;Admissão;Reposição de quadro;0.00;1790.23
+767;2024-09-10;202409;44;CC001;Promoção;Mérito operacional;2531.17;2834.91
+768;2024-09-10;202409;67;CC002;Promoção;Mérito operacional;1856.38;2079.15
+769;2024-09-10;202409;131;CC003;Promoção;Mérito operacional;2404.09;2692.58
+770;2024-09-10;202409;1145;CC004;Promoção;Mérito operacional;4057.83;4544.77
+771;2024-09-10;202409;209;CC005;Promoção;Mérito operacional;2186.91;2449.34
+772;2024-09-10;202409;239;CC006;Promoção;Mérito operacional;1871.93;2096.56
+773;2024-09-10;202409;302;CC007;Promoção;Mérito operacional;3368.19;3772.37
+774;2024-09-10;202409;330;CC008;Promoção;Mérito operacional;1909.96;2139.16
+775;2024-09-10;202409;1343;CC009;Promoção;Mérito operacional;2006.06;2246.79
+776;2024-09-10;202409;396;CC010;Promoção;Mérito operacional;4059.26;4546.37
+777;2024-09-10;202409;448;CC011;Promoção;Mérito operacional;1836.38;2056.75
+778;2024-09-10;202409;456;CC012;Promoção;Mérito operacional;1826.93;2046.16
+779;2024-09-10;202409;481;CC013;Promoção;Mérito operacional;3227.76;3615.09
+780;2024-09-10;202409;533;CC014;Promoção;Mérito operacional;3842.53;4303.63
+781;2024-09-10;202409;571;CC015;Promoção;Mérito operacional;3348.85;3750.71
+782;2024-09-10;202409;612;CC016;Promoção;Mérito operacional;2095.75;2347.24
+783;2024-09-10;202409;634;CC017;Promoção;Mérito operacional;1727.16;1934.42
+784;2024-09-10;202409;650;CC018;Promoção;Mérito operacional;1816.82;2034.84
+785;2024-09-10;202409;692;CC019;Promoção;Mérito operacional;2058.34;2305.34
+786;2024-09-10;202409;1325;CC020;Promoção;Mérito operacional;1838.30;2058.90
+787;2024-09-10;202409;754;CC021;Promoção;Mérito operacional;3483.22;3901.21
+788;2024-09-10;202409;777;CC022;Promoção;Mérito operacional;1713.83;1919.49
+789;2024-09-10;202409;805;CC023;Promoção;Mérito operacional;1863.67;2087.31
+790;2024-09-10;202409;852;CC024;Promoção;Mérito operacional;3266.42;3658.39
+791;2024-09-10;202409;884;CC025;Promoção;Mérito operacional;2166.35;2426.31
+792;2024-09-10;202409;1330;CC026;Promoção;Mérito operacional;4136.42;4632.79
+793;2024-09-10;202409;935;CC027;Promoção;Mérito operacional;1802.07;2018.32
+794;2024-09-10;202409;961;CC028;Promoção;Mérito operacional;3445.67;3859.15
+795;2024-09-10;202409;1177;CC029;Desligamento involuntário;Término de contrato;5904.27;0.00
+796;2024-09-10;202409;1385;CC029;Promoção;Mérito operacional;1783.71;1997.76
+797;2024-09-10;202409;1021;CC030;Desligamento involuntário;Sem justa causa;3322.40;0.00
+798;2024-09-10;202409;1014;CC030;Promoção;Mérito operacional;3957.06;4431.91
+799;2024-09-10;202409;1036;CC031;Promoção;Mérito operacional;4264.75;4776.52
+800;2024-09-10;202409;1037;CC032;Promoção;Mérito operacional;11805.68;13222.36
+801;2024-09-10;202409;1051;CC033;Promoção;Mérito operacional;2679.97;3001.57
+802;2024-09-10;202409;1072;CC034;Promoção;Mérito operacional;4017.39;4499.48
+803;2024-09-10;202409;1077;CC035;Promoção;Mérito operacional;12588.08;14098.65
+804;2024-09-10;202409;1090;CC036;Promoção;Mérito operacional;5117.67;5731.79
+805;2024-09-11;202409;1364;CC004;Admissão;Expansão de contrato;0.00;3387.53
+806;2024-09-11;202409;1372;CC012;Admissão;Reposição de quadro;0.00;2180.49
+807;2024-09-11;202409;1376;CC019;Admissão;Reposição de quadro;0.00;1831.91
+808;2024-09-11;202409;908;CC026;Desligamento voluntário;Nova oportunidade;1818.59;0.00
+809;2024-09-12;202409;832;CC023;Desligamento involuntário;Acordo / outros;1954.02;0.00
+810;2024-09-13;202409;1379;CC022;Admissão;Reposição de quadro;0.00;2173.69
+811;2024-09-15;202409;379;CC009;Desligamento voluntário;Motivo pessoal;1989.89;0.00
+812;2024-09-15;202409;443;CC011;Desligamento involuntário;Sem justa causa;4351.39;0.00
+813;2024-09-15;202409;675;CC019;Desligamento voluntário;Motivo pessoal;1870.07;0.00
+814;2024-09-15;202409;1211;CC025;Desligamento voluntário;Pedido de demissão;1805.66;0.00
+815;2024-09-16;202409;305;CC008;Desligamento voluntário;Motivo pessoal;2019.94;0.00
+816;2024-09-16;202409;556;CC015;Desligamento involuntário;Sem justa causa;3519.24;0.00
+817;2024-09-17;202409;1363;CC003;Admissão;Reposição de quadro;0.00;1962.52
+818;2024-09-17;202409;542;CC014;Desligamento voluntário;Nova oportunidade;2149.42;0.00
+819;2024-09-18;202409;112;CC003;Desligamento voluntário;Motivo pessoal;1846.90;0.00
+820;2024-09-18;202409;1378;CC021;Admissão;Reposição de quadro;0.00;3191.17
+821;2024-09-20;202409;1374;CC015;Admissão;Reposição de quadro;0.00;3309.85
+822;2024-09-21;202409;37;CC001;Desligamento involuntário;Acordo / outros;1809.45;0.00
+823;2024-09-21;202409;1382;CC025;Admissão;Reposição de quadro;0.00;1818.74
+824;2024-09-22;202409;1365;CC005;Admissão;Reposição de quadro;0.00;2137.08
+825;2024-09-22;202409;640;CC017;Desligamento involuntário;Acordo / outros;1871.56;0.00
+826;2024-09-22;202409;938;CC027;Desligamento voluntário;Nova oportunidade;1997.94;0.00
+827;2024-09-22;202409;1385;CC029;Admissão;Reposição de quadro;0.00;1783.71
+828;2024-09-23;202409;350;CC012;Desligamento involuntário;Sem justa causa;2585.35;0.00
+829;2024-09-23;202409;1375;CC017;Admissão;Reposição de quadro;0.00;1783.53
+830;2024-09-24;202409;1380;CC023;Admissão;Reposição de quadro;0.00;1772.06
+831;2024-09-25;202409;1368;CC008;Admissão;Reposição de quadro;0.00;2122.72
+832;2024-09-25;202409;1377;CC020;Admissão;Reposição de quadro;0.00;5533.31
+833;2024-09-26;202409;1312;CC007;Desligamento voluntário;Nova oportunidade;3328.81;0.00
+834;2024-09-27;202409;251;CC006;Desligamento involuntário;Acordo / outros;1777.25;0.00
+835;2024-09-27;202409;843;CC024;Desligamento involuntário;Término de contrato;3247.90;0.00
+836;2024-10-01;202410;1391;CC004;Admissão;Expansão de contrato;0.00;3141.33
+837;2024-10-01;202410;1399;CC010;Admissão;Expansão de contrato;0.00;3635.99
+838;2024-10-01;202410;1401;CC012;Admissão;Reposição de quadro;0.00;1855.75
+839;2024-10-02;202410;271;CC007;Desligamento voluntário;Nova oportunidade;3529.40;0.00
+840;2024-10-02;202410;692;CC019;Desligamento involuntário;Sem justa causa;2305.34;0.00
+841;2024-10-02;202410;1411;CC022;Admissão;Reposição de quadro;0.00;3814.51
+842;2024-10-03;202410;1405;CC016;Admissão;Reposição de quadro;0.00;2194.68
+843;2024-10-04;202410;1389;CC003;Admissão;Reposição de quadro;0.00;1979.02
+844;2024-10-04;202410;1396;CC009;Admissão;Reposição de quadro;0.00;1853.03
+845;2024-10-04;202410;394;CC010;Desligamento voluntário;Nova oportunidade;3973.74;0.00
+846;2024-10-04;202410;1414;CC026;Admissão;Reposição de quadro;0.00;1798.31
+847;2024-10-05;202410;68;CC002;Desligamento voluntário;Pedido de demissão;2166.70;0.00
+848;2024-10-05;202410;659;CC018;Desligamento voluntário;Motivo pessoal;5759.72;0.00
+849;2024-10-06;202410;1394;CC007;Admissão;Reposição de quadro;0.00;3923.91
+850;2024-10-06;202410;511;CC013;Desligamento voluntário;Nova oportunidade;3741.46;0.00
+851;2024-10-07;202410;1404;CC015;Admissão;Reposição de quadro;0.00;3285.87
+852;2024-10-07;202410;1408;CC019;Admissão;Reposição de quadro;0.00;1963.04
+853;2024-10-08;202410;369;CC009;Desligamento voluntário;Nova oportunidade;1873.21;0.00
+854;2024-10-08;202410;1397;CC009;Admissão;Reposição de quadro;0.00;1844.20
+855;2024-10-08;202410;1407;CC018;Admissão;Reposição de quadro;0.00;3837.89
+856;2024-10-10;202410;1388;CC002;Admissão;Reposição de quadro;0.00;2212.96
+857;2024-10-10;202410;1406;CC017;Admissão;Reposição de quadro;0.00;2151.94
+858;2024-10-11;202410;1392;CC005;Admissão;Reposição de quadro;0.00;2537.79
+859;2024-10-12;202410;1403;CC014;Admissão;Reposição de quadro;0.00;3879.81
+860;2024-10-12;202410;604;CC016;Desligamento involuntário;Sem justa causa;1761.26;0.00
+861;2024-10-12;202410;1412;CC023;Admissão;Reposição de quadro;0.00;1943.32
+862;2024-10-13;202410;1395;CC008;Admissão;Reposição de quadro;0.00;2423.38
+863;2024-10-13;202410;543;CC014;Desligamento voluntário;Motivo pessoal;2160.84;0.00
+864;2024-10-13;202410;1413;CC024;Admissão;Reposição de quadro;0.00;3251.78
+865;2024-10-14;202410;817;CC023;Desligamento involuntário;Acordo / outros;2192.10;0.00
+866;2024-10-15;202410;1390;CC004;Admissão;Expansão de contrato;0.00;3747.50
+867;2024-10-15;202410;1400;CC011;Admissão;Reposição de quadro;0.00;1787.48
+868;2024-10-15;202410;1168;CC020;Desligamento involuntário;Sem justa causa;1955.65;0.00
+869;2024-10-16;202410;1387;CC001;Admissão;Reposição de quadro;0.00;2105.41
+870;2024-10-16;202410;870;CC024;Desligamento voluntário;Nova oportunidade;3555.86;0.00
+871;2024-10-17;202410;1183;CC004;Desligamento involuntário;Término de contrato;3532.55;0.00
+872;2024-10-17;202410;308;CC008;Desligamento voluntário;Nova oportunidade;1906.41;0.00
+873;2024-10-17;202410;558;CC015;Desligamento involuntário;Término de contrato;3318.26;0.00
+874;2024-10-18;202410;1398;CC010;Admissão;Expansão de contrato;0.00;3609.37
+875;2024-10-18;202410;431;CC011;Desligamento voluntário;Pedido de demissão;4034.81;0.00
+876;2024-10-18;202410;1243;CC026;Desligamento voluntário;Motivo pessoal;2308.82;0.00
+877;2024-10-19;202410;1416;CC028;Admissão;Reposição de quadro;0.00;3135.17
+878;2024-10-20;202410;1402;CC013;Admissão;Reposição de quadro;0.00;3228.02
+879;2024-10-21;202410;343;CC009;Desligamento voluntário;Pedido de demissão;1995.44;0.00
+880;2024-10-21;202410;618;CC017;Desligamento involuntário;Acordo / outros;2196.41;0.00
+881;2024-10-21;202410;1410;CC021;Admissão;Reposição de quadro;0.00;3344.68
+882;2024-10-21;202410;1019;CC030;Desligamento involuntário;Término de contrato;3372.10;0.00
+883;2024-10-22;202410;1409;CC020;Admissão;Reposição de quadro;0.00;1965.49
+884;2024-10-23;202410;1393;CC006;Admissão;Reposição de quadro;0.00;1818.81
+885;2024-10-23;202410;796;CC022;Desligamento voluntário;Motivo pessoal;2583.95;0.00
+886;2024-10-24;202410;138;CC003;Desligamento involuntário;Término de contrato;2118.39;0.00
+887;2024-10-24;202410;238;CC006;Desligamento voluntário;Nova oportunidade;1856.79;0.00
+888;2024-10-25;202410;28;CC001;Desligamento involuntário;Sem justa causa;2220.62;0.00
+889;2024-10-25;202410;193;CC005;Desligamento voluntário;Motivo pessoal;2002.85;0.00
+890;2024-10-25;202410;950;CC027;Desligamento involuntário;Sem justa causa;1799.27;0.00
+891;2024-10-25;202410;1415;CC027;Admissão;Reposição de quadro;0.00;2162.29
+892;2024-10-25;202410;1417;CC030;Admissão;Reposição de quadro;0.00;3171.31
+893;2024-10-26;202410;457;CC012;Desligamento involuntário;Sem justa causa;1912.50;0.00
+894;2024-10-26;202410;1299;CC021;Desligamento voluntário;Pedido de demissão;3822.26;0.00
+895;2024-10-28;202410;975;CC028;Desligamento voluntário;Motivo pessoal;3229.63;0.00
+896;2024-11-01;202411;1423;CC006;Admissão;Reposição de quadro;0.00;2592.36
+897;2024-11-01;202411;1425;CC008;Admissão;Reposição de quadro;0.00;1821.82
+898;2024-11-01;202411;1435;CC015;Admissão;Reposição de quadro;0.00;3608.89
+899;2024-11-02;202411;1119;CC016;Desligamento voluntário;Nova oportunidade;6152.27;0.00
+900;2024-11-03;202411;1439;CC020;Admissão;Reposição de quadro;0.00;1979.60
+901;2024-11-04;202411;1433;CC013;Admissão;Reposição de quadro;0.00;3294.86
+902;2024-11-04;202411;1444;CC025;Admissão;Reposição de quadro;0.00;1885.46
+903;2024-11-06;202411;422;CC011;Desligamento involuntário;Sem justa causa;2163.38;0.00
+904;2024-11-07;202411;1427;CC009;Admissão;Expansão de contrato;0.00;1793.79
+905;2024-11-07;202411;1176;CC028;Desligamento involuntário;Sem justa causa;3644.20;0.00
+906;2024-11-08;202411;1418;CC001;Admissão;Reposição de quadro;0.00;3878.11
+907;2024-11-08;202411;61;CC002;Desligamento involuntário;Sem justa causa;3093.88;0.00
+908;2024-11-08;202411;1187;CC007;Desligamento involuntário;Justa causa;3621.73;0.00
+909;2024-11-09;202411;1419;CC002;Admissão;Reposição de quadro;0.00;1971.20
+910;2024-11-09;202411;1430;CC010;Admissão;Reposição de quadro;0.00;3309.40
+911;2024-11-10;202411;1422;CC005;Admissão;Reposição de quadro;0.00;2196.57
+912;2024-11-10;202411;1443;CC024;Admissão;Reposição de quadro;0.00;3450.17
+913;2024-11-11;202411;1432;CC012;Admissão;Reposição de quadro;0.00;1816.56
+914;2024-11-11;202411;1438;CC019;Admissão;Reposição de quadro;0.00;1992.99
+915;2024-11-12;202411;728;CC020;Desligamento involuntário;Sem justa causa;1858.02;0.00
+916;2024-11-13;202411;1316;CC009;Desligamento involuntário;Término de contrato;1778.91;0.00
+917;2024-11-13;202411;368;CC009;Desligamento involuntário;Sem justa causa;1993.14;0.00
+918;2024-11-13;202411;483;CC013;Desligamento voluntário;Nova oportunidade;3559.51;0.00
+919;2024-11-13;202411;1442;CC023;Admissão;Reposição de quadro;0.00;2030.12
+920;2024-11-13;202411;985;CC029;Desligamento involuntário;Término de contrato;2210.20;0.00
+921;2024-11-14;202411;1426;CC009;Admissão;Expansão de contrato;0.00;2019.99
+922;2024-11-14;202411;1429;CC009;Admissão;Expansão de contrato;0.00;1869.54
+923;2024-11-14;202411;1436;CC016;Admissão;Reposição de quadro;0.00;2081.94
+924;2024-11-15;202411;1421;CC004;Admissão;Reposição de quadro;0.00;3782.96
+925;2024-11-15;202411;382;CC009;Desligamento involuntário;Sem justa causa;1847.81;0.00
+926;2024-11-15;202411;1111;CC010;Desligamento involuntário;Término de contrato;3439.12;0.00
+927;2024-11-15;202411;1161;CC015;Desligamento involuntário;Sem justa causa;3901.13;0.00
+928;2024-11-15;202411;621;CC017;Desligamento involuntário;Sem justa causa;1779.26;0.00
+929;2024-11-15;202411;809;CC023;Desligamento involuntário;Sem justa causa;2115.79;0.00
+930;2024-11-15;202411;45;CC003;Transferência;De Contrato Shopping Leste;2129.89;2129.89
+931;2024-11-15;202411;82;CC007;Transferência;De Contrato Hospital Central;2105.55;2105.55
+932;2024-11-15;202411;107;CC001;Transferência;De Contrato Torre Paulista;5379.51;5379.51
+933;2024-11-15;202411;150;CC007;Transferência;De Contrato Parque Logístico Sul;3227.78;3227.78
+934;2024-11-15;202411;1148;CC001;Transferência;De Contrato Campus Barra Funda;1729.14;1729.14
+935;2024-11-15;202411;1393;CC004;Transferência;De Contrato Condomínio Pinheiros;1818.81;1818.81
+936;2024-11-15;202411;269;CC002;Transferência;De Contrato Manutenção Industrial;3434.60;3434.60
+937;2024-11-15;202411;306;CC003;Transferência;De Contrato Centro Empresarial Vila;1742.66;1742.66
+938;2024-11-15;202411;1315;CC012;Transferência;De Contrato Limpeza Campinas;1806.25;1806.25
+939;2024-11-15;202411;1288;CC009;Transferência;De Contrato Polo Tecnológico;3521.60;3521.60
+940;2024-11-15;202411;1261;CC012;Transferência;De Contrato Distrito Viracopos;1750.84;1750.84
+941;2024-11-15;202411;479;CC013;Transferência;De Contrato Residencial Taquaral;1840.20;1840.20
+942;2024-11-16;202411;324;CC008;Desligamento involuntário;Sem justa causa;1805.21;0.00
+943;2024-11-16;202411;1167;CC019;Desligamento involuntário;Sem justa causa;2181.98;0.00
+944;2024-11-17;202411;1420;CC003;Admissão;Reposição de quadro;0.00;1975.17
+945;2024-11-17;202411;1428;CC009;Admissão;Expansão de contrato;0.00;2423.19
+946;2024-11-17;202411;1434;CC014;Admissão;Reposição de quadro;0.00;2163.76
+947;2024-11-18;202411;1263;CC014;Desligamento involuntário;Sem justa causa;1986.09;0.00
+948;2024-11-18;202411;1437;CC017;Admissão;Reposição de quadro;0.00;5555.02
+949;2024-11-18;202411;745;CC021;Desligamento involuntário;Sem justa causa;3235.83;0.00
+950;2024-11-18;202411;1446;CC029;Admissão;Reposição de quadro;0.00;1775.01
+951;2024-11-19;202411;127;CC003;Desligamento voluntário;Motivo pessoal;1852.26;0.00
+952;2024-11-19;202411;472;CC012;Desligamento involuntário;Sem justa causa;1836.65;0.00
+953;2024-11-19;202411;846;CC024;Desligamento involuntário;Sem justa causa;3322.22;0.00
+954;2024-11-20;202411;49;CC001;Desligamento involuntário;Sem justa causa;2099.44;0.00
+955;2024-11-20;202411;1431;CC011;Admissão;Reposição de quadro;0.00;1865.06
+956;2024-11-21;202411;1424;CC007;Admissão;Reposição de quadro;0.00;3356.94
+957;2024-11-22;202411;1441;CC022;Admissão;Reposição de quadro;0.00;1917.10
+958;2024-11-22;202411;1445;CC028;Admissão;Reposição de quadro;0.00;3294.72
+959;2024-11-23;202411;1440;CC021;Admissão;Reposição de quadro;0.00;3439.13
+960;2024-11-24;202411;896;CC025;Desligamento voluntário;Motivo pessoal;1985.13;0.00
+961;2024-11-25;202411;240;CC006;Desligamento involuntário;Sem justa causa;2250.95;0.00
+962;2024-11-28;202411;145;CC004;Desligamento voluntário;Pedido de demissão;3765.52;0.00
+963;2024-11-28;202411;202;CC005;Desligamento voluntário;Motivo pessoal;1991.34;0.00
+964;2024-11-28;202411;783;CC022;Desligamento involuntário;Sem justa causa;5884.61;0.00
+965;2024-12-01;202412;1452;CC005;Admissão;Expansão de contrato;0.00;1997.87
+966;2024-12-01;202412;1476;CC027;Admissão;Reposição de quadro;0.00;1886.97
+967;2024-12-03;202412;1097;CC003;Desligamento involuntário;Justa causa;1928.99;0.00
+968;2024-12-03;202412;188;CC005;Desligamento involuntário;Sem justa causa;2464.25;0.00
+969;2024-12-03;202412;1472;CC022;Admissão;Reposição de quadro;0.00;1879.00
+970;2024-12-03;202412;971;CC028;Desligamento involuntário;Acordo / outros;3319.04;0.00
+971;2024-12-04;202412;1458;CC009;Admissão;Reposição de quadro;0.00;2124.77
+972;2024-12-04;202412;889;CC025;Desligamento voluntário;Pedido de demissão;1827.98;0.00
+973;2024-12-05;202412;1225;CC007;Desligamento voluntário;Pedido de demissão;3347.66;0.00
+974;2024-12-05;202412;490;CC013;Desligamento voluntário;Motivo pessoal;3689.88;0.00
+975;2024-12-06;202412;1464;CC013;Admissão;Reposição de quadro;0.00;3428.84
+976;2024-12-06;202412;777;CC022;Desligamento involuntário;Sem justa causa;1919.49;0.00
+977;2024-12-07;202412;1451;CC005;Admissão;Expansão de contrato;0.00;1989.28
+978;2024-12-07;202412;371;CC009;Desligamento voluntário;Motivo pessoal;2206.26;0.00
+979;2024-12-07;202412;1460;CC010;Admissão;Expansão de contrato;0.00;3381.94
+980;2024-12-08;202412;1457;CC009;Admissão;Reposição de quadro;0.00;1883.75
+981;2024-12-08;202412;713;CC020;Desligamento voluntário;Nova oportunidade;1805.47;0.00
+982;2024-12-09;202412;1463;CC012;Admissão;Reposição de quadro;0.00;1883.51
+983;2024-12-10;202412;390;CC010;Desligamento voluntário;Nova oportunidade;3095.22;0.00
+984;2024-12-10;202412;537;CC014;Desligamento involuntário;Sem justa causa;1778.57;0.00
+985;2024-12-11;202412;1456;CC008;Admissão;Expansão de contrato;0.00;1872.25
+986;2024-12-11;202412;1459;CC010;Admissão;Expansão de contrato;0.00;3097.88
+987;2024-12-11;202412;1465;CC014;Admissão;Reposição de quadro;0.00;1828.48
+988;2024-12-11;202412;1469;CC019;Admissão;Reposição de quadro;0.00;2533.14
+989;2024-12-12;202412;1449;CC003;Admissão;Reposição de quadro;0.00;1900.86
+990;2024-12-12;202412;829;CC023;Desligamento involuntário;Término de contrato;1885.46;0.00
+991;2024-12-13;202412;107;CC001;Desligamento voluntário;Nova oportunidade;5379.51;0.00
+992;2024-12-13;202412;148;CC004;Desligamento involuntário;Término de contrato;3353.95;0.00
+993;2024-12-13;202412;1105;CC008;Desligamento voluntário;Nova oportunidade;1769.40;0.00
+994;2024-12-14;202412;549;CC015;Desligamento involuntário;Sem justa causa;6138.24;0.00
+995;2024-12-14;202412;1470;CC020;Admissão;Reposição de quadro;0.00;1847.50
+996;2024-12-15;202412;1335;CC002;Desligamento involuntário;Sem justa causa;2191.48;0.00
+997;2024-12-16;202412;1447;CC001;Admissão;Reposição de quadro;0.00;1969.69
+998;2024-12-16;202412;1235;CC017;Desligamento voluntário;Pedido de demissão;1965.85;0.00
+999;2024-12-16;202412;1474;CC024;Admissão;Reposição de quadro;0.00;3496.32
+1000;2024-12-17;202412;1454;CC006;Admissão;Expansão de contrato;0.00;1856.19
+1001;2024-12-18;202412;243;CC006;Desligamento voluntário;Nova oportunidade;1726.65;0.00
+1002;2024-12-18;202412;1453;CC006;Admissão;Expansão de contrato;0.00;1720.58
+1003;2024-12-19;202412;649;CC018;Desligamento involuntário;Sem justa causa;2022.98;0.00
+1004;2024-12-19;202412;768;CC021;Desligamento voluntário;Motivo pessoal;4104.85;0.00
+1005;2024-12-20;202412;681;CC019;Desligamento voluntário;Nova oportunidade;1859.14;0.00
+1006;2024-12-21;202412;1448;CC002;Admissão;Reposição de quadro;0.00;1842.74
+1007;2024-12-21;202412;1467;CC017;Admissão;Reposição de quadro;0.00;2578.43
+1008;2024-12-21;202412;1471;CC021;Admissão;Reposição de quadro;0.00;3243.64
+1009;2024-12-22;202412;1466;CC015;Admissão;Reposição de quadro;0.00;3709.96
+1010;2024-12-22;202412;1477;CC028;Admissão;Reposição de quadro;0.00;3449.34
+1011;2024-12-23;202412;1450;CC004;Admissão;Reposição de quadro;0.00;3424.94
+1012;2024-12-23;202412;1455;CC007;Admissão;Reposição de quadro;0.00;3089.11
+1013;2024-12-23;202412;1468;CC018;Admissão;Reposição de quadro;0.00;1852.26
+1014;2024-12-23;202412;1473;CC023;Admissão;Reposição de quadro;0.00;1721.48
+1015;2024-12-24;202412;1461;CC011;Admissão;Expansão de contrato;0.00;1876.93
+1016;2024-12-24;202412;451;CC012;Desligamento involuntário;Sem justa causa;1875.58;0.00
+1017;2024-12-24;202412;1475;CC025;Admissão;Reposição de quadro;0.00;1854.27
+1018;2024-12-25;202412;1462;CC011;Admissão;Expansão de contrato;0.00;1835.94
+1019;2024-12-26;202412;1153;CC009;Desligamento involuntário;Sem justa causa;2430.79;0.00
+1020;2024-12-27;202412;1371;CC011;Desligamento involuntário;Término de contrato;2228.52;0.00
+1021;2024-12-28;202412;847;CC024;Desligamento involuntário;Sem justa causa;3356.71;0.00
+1022;2024-12-28;202412;1384;CC027;Desligamento voluntário;Nova oportunidade;2067.66;0.00
+1023;2025-01-01;202501;1478;CC001;Admissão;Expansão de contrato;0.00;2168.21
+1024;2025-01-01;202501;1481;CC002;Admissão;Expansão de contrato;0.00;2012.85
+1025;2025-01-02;202501;410;CC010;Desligamento involuntário;Sem justa causa;3110.43;0.00
+1026;2025-01-02;202501;1497;CC014;Admissão;Expansão de contrato;0.00;2221.93
+1027;2025-01-02;202501;1120;CC016;Desligamento voluntário;Motivo pessoal;2177.22;0.00
+1028;2025-01-02;202501;1503;CC018;Admissão;Expansão de contrato;0.00;1845.03
+1029;2025-01-02;202501;1507;CC020;Admissão;Expansão de contrato;0.00;1776.34
+1030;2025-01-02;202501;863;CC024;Desligamento involuntário;Término de contrato;3681.69;0.00
+1031;2025-01-03;202501;1479;CC001;Admissão;Expansão de contrato;0.00;2036.99
+1032;2025-01-03;202501;1482;CC003;Admissão;Reposição de quadro;0.00;1869.18
+1033;2025-01-03;202501;1287;CC009;Desligamento involuntário;Acordo / outros;2062.27;0.00
+1034;2025-01-03;202501;1406;CC017;Desligamento involuntário;Acordo / outros;2151.94;0.00
+1035;2025-01-03;202501;1515;CC027;Admissão;Expansão de contrato;0.00;2021.31
+1036;2025-01-04;202501;1480;CC002;Admissão;Expansão de contrato;0.00;1791.68
+1037;2025-01-04;202501;177;CC004;Desligamento involuntário;Sem justa causa;3163.64;0.00
+1038;2025-01-04;202501;1496;CC014;Admissão;Expansão de contrato;0.00;2164.91
+1039;2025-01-04;202501;1514;CC026;Admissão;Expansão de contrato;0.00;1873.04
+1040;2025-01-05;202501;89;CC002;Desligamento voluntário;Pedido de demissão;1746.53;0.00
+1041;2025-01-05;202501;1510;CC024;Admissão;Expansão de contrato;0.00;3351.70
+1042;2025-01-06;202501;1495;CC013;Admissão;Reposição de quadro;0.00;3401.90
+1043;2025-01-06;202501;1504;CC018;Admissão;Expansão de contrato;0.00;2142.64
+1044;2025-01-07;202501;1487;CC007;Admissão;Reposição de quadro;0.00;3077.81
+1045;2025-01-07;202501;484;CC013;Desligamento involuntário;Sem justa causa;3445.63;0.00
+1046;2025-01-07;202501;1175;CC028;Desligamento voluntário;Pedido de demissão;3416.49;0.00
+1047;2025-01-07;202501;1518;CC028;Admissão;Expansão de contrato;0.00;3300.64
+1048;2025-01-08;202501;1493;CC011;Admissão;Expansão de contrato;0.00;1918.81
+1049;2025-01-08;202501;1347;CC012;Desligamento involuntário;Sem justa causa;1785.12;0.00
+1050;2025-01-08;202501;1298;CC020;Desligamento involuntário;Término de contrato;1809.05;0.00
+1051;2025-01-09;202501;1498;CC015;Admissão;Expansão de contrato;0.00;3532.48
+1052;2025-01-10;202501;1509;CC023;Admissão;Expansão de contrato;0.00;1755.94
+1053;2025-01-10;202501;890;CC025;Desligamento involuntário;Sem justa causa;1777.93;0.00
+1054;2025-01-12;202501;1367;CC007;Desligamento involuntário;Sem justa causa;3313.07;0.00
+1055;2025-01-12;202501;1131;CC023;Desligamento involuntário;Término de contrato;6123.13;0.00
+1056;2025-01-12;202501;1512;CC025;Admissão;Expansão de contrato;0.00;1759.38
+1057;2025-01-12;202501;923;CC026;Desligamento involuntário;Término de contrato;1943.22;0.00
+1058;2025-01-13;202501;441;CC011;Desligamento involuntário;Sem justa causa;1973.74;0.00
+1059;2025-01-13;202501;1501;CC017;Admissão;Expansão de contrato;0.00;3985.18
+1060;2025-01-13;202501;1508;CC020;Admissão;Expansão de contrato;0.00;1723.47
+1061;2025-01-14;202501;1483;CC004;Admissão;Expansão de contrato;0.00;3187.22
+1062;2025-01-14;202501;1492;CC011;Admissão;Expansão de contrato;0.00;1974.98
+1063;2025-01-14;202501;1511;CC025;Admissão;Expansão de contrato;0.00;3820.10
+1064;2025-01-14;202501;1513;CC026;Admissão;Expansão de contrato;0.00;1997.57
+1065;2025-01-15;202501;1488;CC008;Admissão;Expansão de contrato;0.00;1764.80
+1066;2025-01-17;202501;1486;CC005;Admissão;Expansão de contrato;0.00;1959.27
+1067;2025-01-17;202501;1506;CC019;Admissão;Expansão de contrato;0.00;1970.90
+1068;2025-01-18;202501;1499;CC016;Admissão;Expansão de contrato;0.00;1908.69
+1069;2025-01-18;202501;684;CC019;Desligamento involuntário;Acordo / outros;2324.67;0.00
+1070;2025-01-19;202501;1494;CC012;Admissão;Reposição de quadro;0.00;3960.51
+1071;2025-01-19;202501;1500;CC016;Admissão;Expansão de contrato;0.00;2058.25
+1072;2025-01-19;202501;1517;CC028;Admissão;Expansão de contrato;0.00;3432.85
+1073;2025-01-20;202501;1485;CC005;Admissão;Expansão de contrato;0.00;1857.51
+1074;2025-01-20;202501;651;CC018;Desligamento involuntário;Término de contrato;2269.26;0.00
+1075;2025-01-20;202501;1505;CC019;Admissão;Expansão de contrato;0.00;2148.66
+1076;2025-01-21;202501;1484;CC004;Admissão;Expansão de contrato;0.00;3255.23
+1077;2025-01-21;202501;1491;CC010;Admissão;Expansão de contrato;0.00;3314.96
+1078;2025-01-21;202501;1516;CC027;Admissão;Expansão de contrato;0.00;1900.37
+1079;2025-01-22;202501;1502;CC017;Admissão;Expansão de contrato;0.00;1785.23
+1080;2025-01-23;202501;531;CC014;Desligamento voluntário;Motivo pessoal;1725.37;0.00
+1081;2025-01-24;202501;1490;CC010;Admissão;Expansão de contrato;0.00;3334.67
+1082;2025-01-25;202501;118;CC003;Desligamento voluntário;Nova oportunidade;1983.07;0.00
+1083;2025-01-25;202501;1489;CC009;Admissão;Reposição de quadro;0.00;2222.00
+1084;2025-01-27;202501;187;CC005;Desligamento voluntário;Pedido de demissão;1972.38;0.00
+1085;2025-01-27;202501;548;CC015;Desligamento involuntário;Sem justa causa;3289.55;0.00
+1086;2025-01-27;202501;1415;CC027;Desligamento voluntário;Motivo pessoal;2162.29;0.00
+1087;2025-01-28;202501;44;CC001;Desligamento involuntário;Sem justa causa;2834.91;0.00
+1088;2025-02-01;202502;1536;CC021;Admissão;Expansão de contrato;0.00;3436.67
+1089;2025-02-02;202502;1537;CC021;Admissão;Expansão de contrato;0.00;3440.51
+1090;2025-02-03;202502;20;CC001;Desligamento involuntário;Acordo / outros;1800.39;0.00
+1091;2025-02-04;202502;1522;CC004;Admissão;Reposição de quadro;0.00;3598.49
+1092;2025-02-04;202502;1313;CC008;Desligamento involuntário;Sem justa causa;2166.06;0.00
+1093;2025-02-04;202502;858;CC024;Desligamento voluntário;Nova oportunidade;3878.49;0.00
+1094;2025-02-05;202502;903;CC026;Desligamento voluntário;Motivo pessoal;1965.73;0.00
+1095;2025-02-06;202502;1528;CC012;Admissão;Reposição de quadro;0.00;2197.05
+1096;2025-02-06;202502;487;CC013;Desligamento voluntário;Nova oportunidade;3572.79;0.00
+1097;2025-02-07;202502;1307;CC002;Desligamento voluntário;Motivo pessoal;1995.28;0.00
+1098;2025-02-07;202502;1529;CC013;Admissão;Reposição de quadro;0.00;3996.92
+1099;2025-02-08;202502;1525;CC008;Admissão;Expansão de contrato;0.00;1878.74
+1100;2025-02-08;202502;1532;CC015;Admissão;Expansão de contrato;0.00;4115.76
+1101;2025-02-08;202502;1538;CC022;Admissão;Expansão de contrato;0.00;2159.48
+1102;2025-02-09;202502;1523;CC005;Admissão;Reposição de quadro;0.00;1762.67
+1103;2025-02-11;202502;1546;CC029;Admissão;Expansão de contrato;0.00;1994.49
+1104;2025-02-12;202502;1519;CC001;Admissão;Reposição de quadro;0.00;2109.13
+1105;2025-02-12;202502;1526;CC009;Admissão;Reposição de quadro;0.00;1940.82
+1106;2025-02-12;202502;1217;CC029;Desligamento involuntário;Acordo / outros;2143.16;0.00
+1107;2025-02-13;202502;1294;CC015;Desligamento involuntário;Sem justa causa;3137.65;0.00
+1108;2025-02-14;202502;82;CC007;Desligamento involuntário;Sem justa causa;2105.55;0.00
+1109;2025-02-14;202502;1524;CC007;Admissão;Reposição de quadro;0.00;3655.84
+1110;2025-02-15;202502;1099;CC004;Desligamento involuntário;Sem justa causa;3412.48;0.00
+1111;2025-02-15;202502;349;CC009;Desligamento voluntário;Motivo pessoal;1780.32;0.00
+1112;2025-02-15;202502;1531;CC015;Admissão;Expansão de contrato;0.00;3687.96
+1113;2025-02-15;202502;1539;CC022;Admissão;Expansão de contrato;0.00;4093.98
+1114;2025-02-15;202502;1541;CC023;Admissão;Expansão de contrato;0.00;5730.62
+1115;2025-02-15;202502;31;CC008;Transferência;De Contrato Shopping Leste;2211.12;2211.12
+1116;2025-02-15;202502;71;CC008;Transferência;De Contrato Hospital Central;1851.22;1851.22
+1117;2025-02-15;202502;1098;CC008;Transferência;De Contrato Torre Paulista;1899.35;1899.35
+1118;2025-02-15;202502;149;CC008;Transferência;De Contrato Parque Logístico Sul;3465.69;3465.69
+1119;2025-02-15;202502;1100;CC007;Transferência;De Contrato Campus Barra Funda;1899.36;1899.36
+1120;2025-02-15;202502;248;CC002;Transferência;De Contrato Condomínio Pinheiros;1848.30;1848.30
+1121;2025-02-15;202502;287;CC008;Transferência;De Contrato Manutenção Industrial;3875.47;3875.47
+1122;2025-02-15;202502;316;CC005;Transferência;De Contrato Centro Empresarial Vila;2166.47;2166.47
+1123;2025-02-15;202502;1344;CC011;Transferência;De Contrato Limpeza Campinas;2120.47;2120.47
+1124;2025-02-15;202502;393;CC012;Transferência;De Contrato Polo Tecnológico;3314.94;3314.94
+1125;2025-02-15;202502;439;CC012;Transferência;De Contrato Distrito Viracopos;1799.01;1799.01
+1126;2025-02-15;202502;1290;CC009;Transferência;De Contrato Residencial Taquaral;4070.68;4070.68
+1127;2025-02-16;202502;1527;CC010;Admissão;Reposição de quadro;0.00;3555.06
+1128;2025-02-17;202502;1520;CC002;Admissão;Expansão de contrato;0.00;1864.27
+1129;2025-02-17;202502;1411;CC022;Desligamento voluntário;Pedido de demissão;3814.51;0.00
+1130;2025-02-17;202502;1542;CC024;Admissão;Expansão de contrato;0.00;4013.03
+1131;2025-02-18;202502;1206;CC021;Desligamento involuntário;Término de contrato;3761.48;0.00
+1132;2025-02-19;202502;1530;CC014;Admissão;Reposição de quadro;0.00;2174.19
+1133;2025-02-20;202502;1533;CC016;Admissão;Reposição de quadro;0.00;2092.06
+1134;2025-02-20;202502;1534;CC019;Admissão;Reposição de quadro;0.00;1992.30
+1135;2025-02-21;202502;1166;CC019;Desligamento voluntário;Pedido de demissão;1987.79;0.00
+1136;2025-02-22;202502;1338;CC005;Desligamento involuntário;Justa causa;1810.89;0.00
+1137;2025-02-22;202502;1535;CC020;Admissão;Reposição de quadro;0.00;2087.19
+1138;2025-02-23;202502;1521;CC003;Admissão;Reposição de quadro;0.00;1877.87
+1139;2025-02-23;202502;899;CC025;Desligamento involuntário;Acordo / outros;1948.98;0.00
+1140;2025-02-24;202502;1157;CC010;Desligamento voluntário;Motivo pessoal;3462.46;0.00
+1141;2025-02-24;202502;1540;CC023;Admissão;Expansão de contrato;0.00;1784.04
+1142;2025-02-25;202502;607;CC016;Desligamento involuntário;Término de contrato;1887.21;0.00
+1143;2025-02-25;202502;732;CC020;Desligamento voluntário;Motivo pessoal;1943.14;0.00
+1144;2025-02-25;202502;1543;CC024;Admissão;Expansão de contrato;0.00;3268.61
+1145;2025-02-25;202502;1544;CC025;Admissão;Reposição de quadro;0.00;2267.01
+1146;2025-02-25;202502;1545;CC026;Admissão;Reposição de quadro;0.00;1907.71
+1147;2025-02-26;202502;407;CC012;Desligamento voluntário;Nova oportunidade;3417.95;0.00
+1148;2025-02-27;202502;515;CC014;Desligamento voluntário;Nova oportunidade;2114.43;0.00
+1149;2025-02-28;202502;114;CC003;Desligamento voluntário;Pedido de demissão;1833.04;0.00
+1150;2025-02-28;202502;839;CC023;Desligamento voluntário;Nova oportunidade;2212.00;0.00
+1151;2025-03-01;202503;1560;CC005;Admissão;Reposição de quadro;0.00;1856.95
+1152;2025-03-01;202503;1567;CC008;Admissão;Reposição de quadro;0.00;4085.74
+1153;2025-03-01;202503;1589;CC018;Admissão;Reposição de quadro;0.00;1766.24
+1154;2025-03-01;202503;1599;CC023;Admissão;Reposição de quadro;0.00;1970.33
+1155;2025-03-01;202503;1603;CC025;Admissão;Reposição de quadro;0.00;1851.02
+1156;2025-03-02;202503;1580;CC013;Admissão;Reposição de quadro;0.00;3351.23
+1157;2025-03-02;202503;853;CC024;Desligamento involuntário;Sem justa causa;3502.77;0.00
+1158;2025-03-03;202503;1551;CC002;Admissão;Expansão de contrato;0.00;2126.93
+1159;2025-03-03;202503;218;CC005;Desligamento voluntário;Nova oportunidade;1765.23;0.00
+1160;2025-03-03;202503;1575;CC011;Admissão;Reposição de quadro;0.00;2273.73
+1161;2025-03-04;202503;1600;CC023;Admissão;Reposição de quadro;0.00;2082.82
+1162;2025-03-04;202503;1607;CC027;Admissão;Reposição de quadro;0.00;2202.06
+1163;2025-03-04;202503;1611;CC029;Admissão;Reposição de quadro;0.00;1806.50
+1164;2025-03-05;202503;1558;CC004;Admissão;Expansão de contrato;0.00;3644.73
+1165;2025-03-05;202503;1571;CC009;Admissão;Reposição de quadro;0.00;2299.85
+1166;2025-03-05;202503;1577;CC012;Admissão;Reposição de quadro;0.00;1774.89
+1167;2025-03-05;202503;1591;CC019;Admissão;Reposição de quadro;0.00;1738.04
+1168;2025-03-05;202503;757;CC021;Desligamento voluntário;Pedido de demissão;3531.06;0.00
+1169;2025-03-05;202503;1596;CC021;Admissão;Reposição de quadro;0.00;3466.82
+1170;2025-03-06;202503;1614;CC030;Admissão;Expansão de contrato;0.00;3552.18
+1171;2025-03-07;202503;521;CC014;Desligamento voluntário;Pedido de demissão;1827.81;0.00
+1172;2025-03-08;202503;1573;CC010;Admissão;Expansão de contrato;0.00;3894.19
+1173;2025-03-08;202503;683;CC019;Desligamento involuntário;Sem justa causa;1991.73;0.00
+1174;2025-03-08;202503;1595;CC021;Admissão;Reposição de quadro;0.00;3177.19
+1175;2025-03-08;202503;1609;CC028;Admissão;Reposição de quadro;0.00;3430.24
+1176;2025-03-09;202503;63;CC002;Desligamento voluntário;Pedido de demissão;1986.83;0.00
+1177;2025-03-09;202503;1554;CC002;Admissão;Expansão de contrato;0.00;2183.38
+1178;2025-03-09;202503;1566;CC007;Admissão;Reposição de quadro;0.00;3773.20
+1179;2025-03-09;202503;1568;CC008;Admissão;Reposição de quadro;0.00;1907.67
+1180;2025-03-09;202503;1574;CC010;Admissão;Expansão de contrato;0.00;3181.26
+1181;2025-03-09;202503;1606;CC026;Admissão;Reposição de quadro;0.00;1860.63
+1182;2025-03-10;202503;1564;CC007;Admissão;Reposição de quadro;0.00;3163.26
+1183;2025-03-10;202503;722;CC020;Desligamento involuntário;Sem justa causa;2052.19;0.00
+1184;2025-03-10;202503;1598;CC022;Admissão;Reposição de quadro;0.00;2087.29
+1185;2025-03-11;202503;1559;CC005;Admissão;Reposição de quadro;0.00;2045.09
+1186;2025-03-11;202503;1570;CC009;Admissão;Reposição de quadro;0.00;1926.67
+1187;2025-03-11;202503;1586;CC016;Admissão;Reposição de quadro;0.00;1891.20
+1188;2025-03-11;202503;1588;CC017;Admissão;Reposição de quadro;0.00;1967.59
+1189;2025-03-11;202503;1592;CC019;Admissão;Reposição de quadro;0.00;4046.23
+1190;2025-03-11;202503;1604;CC025;Admissão;Reposição de quadro;0.00;1715.02
+1191;2025-03-12;202503;1563;CC007;Admissão;Reposição de quadro;0.00;3687.76
+1192;2025-03-12;202503;1431;CC011;Desligamento involuntário;Sem justa causa;1865.06;0.00
+1193;2025-03-12;202503;1593;CC020;Admissão;Reposição de quadro;0.00;2249.47
+1194;2025-03-12;202503;1601;CC024;Admissão;Reposição de quadro;0.00;3669.46
+1195;2025-03-13;202503;408;CC010;Desligamento voluntário;Motivo pessoal;3472.46;0.00
+1196;2025-03-13;202503;1581;CC014;Admissão;Reposição de quadro;0.00;3850.05
+1197;2025-03-13;202503;1597;CC022;Admissão;Reposição de quadro;0.00;2060.79
+1198;2025-03-13;202503;1612;CC029;Admissão;Reposição de quadro;0.00;1750.90
+1199;2025-03-13;202503;1613;CC030;Admissão;Expansão de contrato;0.00;3404.88
+1200;2025-03-14;202503;1556;CC003;Admissão;Expansão de contrato;0.00;2189.59
+1201;2025-03-14;202503;311;CC008;Desligamento involuntário;Sem justa causa;4237.51;0.00
+1202;2025-03-14;202503;1587;CC017;Admissão;Reposição de quadro;0.00;2173.84
+1203;2025-03-14;202503;1473;CC023;Desligamento involuntário;Sem justa causa;1721.48;0.00
+1204;2025-03-14;202503;1304;CC028;Desligamento involuntário;Justa causa;3248.97;0.00
+1205;2025-03-14;202503;1610;CC028;Admissão;Reposição de quadro;0.00;3301.73
+1206;2025-03-15;202503;1555;CC003;Admissão;Expansão de contrato;0.00;1773.96
+1207;2025-03-15;202503;1366;CC006;Desligamento involuntário;Término de contrato;1830.78;0.00
+1208;2025-03-15;202503;338;CC009;Desligamento voluntário;Nova oportunidade;2188.04;0.00
+1209;2025-03-16;202503;1569;CC009;Admissão;Reposição de quadro;0.00;1750.65
+1210;2025-03-16;202503;1584;CC015;Admissão;Reposição de quadro;0.00;3513.02
+1211;2025-03-16;202503;1016;CC030;Desligamento involuntário;Sem justa causa;5797.23;0.00
+1212;2025-03-17;202503;1552;CC002;Admissão;Expansão de contrato;0.00;3749.38
+1213;2025-03-17;202503;1583;CC015;Admissão;Reposição de quadro;0.00;3273.87
+1214;2025-03-18;202503;1557;CC004;Admissão;Expansão de contrato;0.00;5487.84
+1215;2025-03-18;202503;1576;CC011;Admissão;Reposição de quadro;0.00;1952.52
+1216;2025-03-18;202503;1579;CC013;Admissão;Reposição de quadro;0.00;3776.94
+1217;2025-03-19;202503;1549;CC001;Admissão;Expansão de contrato;0.00;1987.45
+1218;2025-03-19;202503;1550;CC001;Admissão;Expansão de contrato;0.00;1928.63
+1219;2025-03-19;202503;290;CC007;Desligamento involuntário;Sem justa causa;3667.14;0.00
+1220;2025-03-19;202503;1578;CC012;Admissão;Reposição de quadro;0.00;1784.99
+1221;2025-03-20;202503;1553;CC002;Admissão;Expansão de contrato;0.00;2155.13
+1222;2025-03-21;202503;1585;CC016;Admissão;Reposição de quadro;0.00;1727.68
+1223;2025-03-21;202503;1605;CC026;Admissão;Reposição de quadro;0.00;1883.16
+1224;2025-03-22;202503;1565;CC007;Admissão;Reposição de quadro;0.00;3468.22
+1225;2025-03-22;202503;1572;CC009;Admissão;Reposição de quadro;0.00;1838.42
+1226;2025-03-22;202503;1594;CC020;Admissão;Reposição de quadro;0.00;1805.88
+1227;2025-03-23;202503;1548;CC001;Admissão;Expansão de contrato;0.00;1846.70
+1228;2025-03-23;202503;1562;CC006;Admissão;Expansão de contrato;0.00;1777.36
+1229;2025-03-23;202503;1582;CC014;Admissão;Reposição de quadro;0.00;2009.83
+1230;2025-03-23;202503;639;CC017;Desligamento involuntário;Sem justa causa;1788.91;0.00
+1231;2025-03-23;202503;909;CC026;Desligamento involuntário;Sem justa causa;4156.81;0.00
+1232;2025-03-25;202503;22;CC001;Desligamento involuntário;Sem justa causa;1846.46;0.00
+1233;2025-03-25;202503;1547;CC001;Admissão;Expansão de contrato;0.00;1897.92
+1234;2025-03-25;202503;1561;CC006;Admissão;Expansão de contrato;0.00;1867.66
+1235;2025-03-25;202503;1590;CC018;Admissão;Reposição de quadro;0.00;2536.32
+1236;2025-03-25;202503;1602;CC024;Admissão;Reposição de quadro;0.00;4034.02
+1237;2025-03-25;202503;1608;CC027;Admissão;Reposição de quadro;0.00;1790.24
+1238;2025-03-27;202503;1182;CC004;Desligamento involuntário;Sem justa causa;3285.96;0.00
+1239;2025-03-27;202503;579;CC015;Desligamento involuntário;Sem justa causa;5833.08;0.00
+1240;2025-03-27;202503;1350;CC016;Desligamento involuntário;Término de contrato;1771.78;0.00
+1241;2025-03-28;202503;133;CC003;Desligamento voluntário;Motivo pessoal;1827.66;0.00
+1242;2025-04-02;202504;1636;CC021;Admissão;Reposição de quadro;0.00;3717.20
+1243;2025-04-03;202504;525;CC014;Desligamento involuntário;Término de contrato;1747.35;0.00
+1244;2025-04-03;202504;1631;CC016;Admissão;Reposição de quadro;0.00;2158.17
+1245;2025-04-05;202504;1277;CC001;Desligamento voluntário;Nova oportunidade;1777.85;0.00
+1246;2025-04-05;202504;1620;CC006;Admissão;Expansão de contrato;0.00;1743.18
+1247;2025-04-05;202504;322;CC008;Desligamento involuntário;Término de contrato;2145.13;0.00
+1248;2025-04-06;202504;1226;CC007;Desligamento involuntário;Sem justa causa;3391.52;0.00
+1249;2025-04-07;202504;440;CC011;Desligamento voluntário;Nova oportunidade;2079.71;0.00
+1250;2025-04-08;202504;943;CC027;Desligamento voluntário;Motivo pessoal;2450.58;0.00
+1251;2025-04-09;202504;1632;CC017;Admissão;Reposição de quadro;0.00;1801.18
+1252;2025-04-09;202504;1633;CC018;Admissão;Reposição de quadro;0.00;1856.27
+1253;2025-04-10;202504;47;CC001;Promoção;Mérito operacional;1711.06;1916.39
+1254;2025-04-10;202504;1448;CC002;Promoção;Mérito operacional;1842.74;2063.87
+1255;2025-04-10;202504;121;CC003;Promoção;Mérito operacional;2152.25;2410.52
+1256;2025-04-10;202504;1309;CC004;Promoção;Mérito operacional;3899.56;4367.51
+1257;2025-04-10;202504;1223;CC005;Desligamento voluntário;Motivo pessoal;3841.03;0.00
+1258;2025-04-10;202504;1422;CC005;Promoção;Mérito operacional;2196.57;2460.16
+1259;2025-04-10;202504;1453;CC006;Promoção;Mérito operacional;1720.58;1927.05
+1260;2025-04-10;202504;294;CC007;Promoção;Mérito operacional;3696.59;4140.18
+1261;2025-04-10;202504;309;CC008;Promoção;Mérito operacional;2199.10;2462.99
+1262;2025-04-10;202504;1229;CC009;Promoção;Mérito operacional;1851.08;2073.21
+1263;2025-04-10;202504;414;CC010;Desligamento voluntário;Pedido de demissão;3529.22;0.00
+1264;2025-04-10;202504;1230;CC010;Promoção;Mérito operacional;3277.10;3670.35
+1265;2025-04-10;202504;447;CC011;Promoção;Mérito operacional;1890.25;2117.08
+1266;2025-04-10;202504;454;CC012;Promoção;Mérito operacional;2207.18;2472.04
+1267;2025-04-10;202504;452;CC013;Desligamento voluntário;Nova oportunidade;1876.97;0.00
+1268;2025-04-10;202504;480;CC013;Promoção;Mérito operacional;3814.70;4272.46
+1269;2025-04-10;202504;1293;CC014;Promoção;Mérito operacional;1716.84;1922.86
+1270;2025-04-10;202504;1630;CC015;Admissão;Reposição de quadro;0.00;4008.73
+1271;2025-04-10;202504;573;CC015;Promoção;Mérito operacional;3892.05;4359.10
+1272;2025-04-10;202504;1295;CC016;Promoção;Mérito operacional;2167.53;2427.63
+1273;2025-04-10;202504;630;CC017;Promoção;Mérito operacional;1880.91;2106.62
+1274;2025-04-10;202504;1503;CC018;Promoção;Mérito operacional;1845.03;2066.43
+1275;2025-04-10;202504;1469;CC019;Promoção;Mérito operacional;2533.14;2837.12
+1276;2025-04-10;202504;710;CC020;Promoção;Mérito operacional;2065.41;2313.26
+1277;2025-04-10;202504;1440;CC021;Promoção;Mérito operacional;3439.13;3851.83
+1278;2025-04-10;202504;788;CC022;Promoção;Mérito operacional;1745.01;1954.41
+1279;2025-04-10;202504;1638;CC023;Admissão;Reposição de quadro;0.00;1915.79
+1280;2025-04-10;202504;1172;CC023;Promoção;Mérito operacional;2216.67;2482.67
+1281;2025-04-10;202504;1132;CC024;Promoção;Mérito operacional;3317.78;3715.91
+1282;2025-04-10;202504;884;CC025;Promoção;Mérito operacional;2426.31;2717.47
+1283;2025-04-10;202504;1383;CC026;Promoção;Mérito operacional;2127.07;2382.32
+1284;2025-04-10;202504;1640;CC027;Admissão;Reposição de quadro;0.00;1748.06
+1285;2025-04-10;202504;1359;CC027;Promoção;Mérito operacional;1911.03;2140.35
+1286;2025-04-10;202504;957;CC028;Promoção;Mérito operacional;3452.46;3866.76
+1287;2025-04-10;202504;1385;CC029;Promoção;Mérito operacional;1997.76;2237.49
+1288;2025-04-10;202504;1007;CC030;Promoção;Mérito operacional;3599.43;4031.36
+1289;2025-04-10;202504;1034;CC031;Promoção;Mérito operacional;2714.62;3040.37
+1290;2025-04-10;202504;1039;CC032;Promoção;Mérito operacional;5461.76;6117.17
+1291;2025-04-10;202504;1060;CC033;Promoção;Mérito operacional;4530.10;5073.71
+1292;2025-04-10;202504;1064;CC034;Promoção;Mérito operacional;5001.03;5601.15
+1293;2025-04-10;202504;1081;CC035;Promoção;Mérito operacional;4034.55;4518.70
+1294;2025-04-10;202504;1083;CC036;Promoção;Mérito operacional;4239.18;4747.88
+1295;2025-04-11;202504;1617;CC003;Admissão;Reposição de quadro;0.00;4149.52
+1296;2025-04-12;202504;1615;CC001;Admissão;Reposição de quadro;0.00;1863.62
+1297;2025-04-12;202504;664;CC018;Desligamento voluntário;Pedido de demissão;1797.13;0.00
+1298;2025-04-13;202504;1618;CC004;Admissão;Reposição de quadro;0.00;3213.71
+1299;2025-04-13;202504;1199;CC015;Desligamento voluntário;Motivo pessoal;3410.60;0.00
+1300;2025-04-13;202504;633;CC017;Desligamento voluntário;Motivo pessoal;1919.73;0.00
+1301;2025-04-14;202504;1627;CC012;Admissão;Reposição de quadro;0.00;1808.93
+1302;2025-04-14;202504;1639;CC025;Admissão;Reposição de quadro;0.00;1810.85
+1303;2025-04-15;202504;1635;CC020;Admissão;Reposição de quadro;0.00;1917.69
+1304;2025-04-15;202504;1637;CC022;Admissão;Reposição de quadro;0.00;2141.56
+1305;2025-04-16;202504;1628;CC013;Admissão;Reposição de quadro;0.00;3718.86
+1306;2025-04-16;202504;1500;CC016;Desligamento voluntário;Motivo pessoal;2058.25;0.00
+1307;2025-04-17;202504;1621;CC006;Admissão;Expansão de contrato;0.00;2061.88
+1308;2025-04-17;202504;1626;CC011;Admissão;Reposição de quadro;0.00;1890.69
+1309;2025-04-17;202504;803;CC022;Desligamento involuntário;Término de contrato;2194.18;0.00
+1310;2025-04-17;202504;1442;CC023;Desligamento voluntário;Pedido de demissão;2030.12;0.00
+1311;2025-04-18;202504;1623;CC008;Admissão;Reposição de quadro;0.00;1782.25
+1312;2025-04-18;202504;888;CC025;Desligamento involuntário;Acordo / outros;1781.74;0.00
+1313;2025-04-19;202504;1619;CC005;Admissão;Reposição de quadro;0.00;1868.24
+1314;2025-04-19;202504;234;CC006;Desligamento involuntário;Acordo / outros;1826.70;0.00
+1315;2025-04-19;202504;1622;CC007;Admissão;Reposição de quadro;0.00;3583.84
+1316;2025-04-19;202504;724;CC020;Desligamento involuntário;Término de contrato;1993.96;0.00
+1317;2025-04-21;202504;1629;CC014;Admissão;Reposição de quadro;0.00;1857.93
+1318;2025-04-21;202504;1634;CC019;Admissão;Reposição de quadro;0.00;1844.25
+1319;2025-04-22;202504;1624;CC009;Admissão;Reposição de quadro;0.00;1949.96
+1320;2025-04-22;202504;1641;CC028;Admissão;Reposição de quadro;0.00;3366.14
+1321;2025-04-24;202504;1278;CC002;Desligamento voluntário;Pedido de demissão;1976.52;0.00
+1322;2025-04-24;202504;1363;CC003;Desligamento involuntário;Sem justa causa;1962.52;0.00
+1323;2025-04-24;202504;1290;CC009;Desligamento involuntário;Sem justa causa;4070.68;0.00
+1324;2025-04-24;202504;1625;CC010;Admissão;Reposição de quadro;0.00;3239.74
+1325;2025-04-25;202504;1616;CC002;Admissão;Reposição de quadro;0.00;1721.07
+1326;2025-04-25;202504;758;CC021;Desligamento involuntário;Término de contrato;5819.71;0.00
+1327;2025-04-26;202504;1276;CC028;Desligamento voluntário;Motivo pessoal;3389.28;0.00
+1328;2025-04-27;202504;1222;CC004;Desligamento involuntário;Sem justa causa;3445.42;0.00
+1329;2025-04-27;202504;393;CC012;Desligamento involuntário;Sem justa causa;3314.94;0.00
+1330;2025-04-27;202504;697;CC019;Desligamento involuntário;Término de contrato;1761.19;0.00
+1331;2025-05-01;202505;10;CC001;Alteração salarial;Reajuste anual;2120.15;2225.01
+1332;2025-05-01;202505;23;CC001;Alteração salarial;Reajuste anual;2012.42;2127.95
+1333;2025-05-01;202505;38;CC001;Alteração salarial;Reajuste anual;2268.11;2382.82
+1334;2025-05-01;202505;1094;CC001;Alteração salarial;Reajuste anual;2288.13;2422.42
+1335;2025-05-01;202505;58;CC002;Alteração salarial;Reajuste anual;1909.85;1994.19
+1336;2025-05-01;202505;59;CC002;Alteração salarial;Reajuste anual;1792.33;1907.34
+1337;2025-05-01;202505;70;CC002;Alteração salarial;Reajuste anual;2019.29;2148.13
+1338;2025-05-01;202505;72;CC002;Alteração salarial;Reajuste anual;2164.36;2311.51
+1339;2025-05-01;202505;90;CC002;Alteração salarial;Reajuste anual;2175.75;2307.80
+1340;2025-05-01;202505;94;CC002;Alteração salarial;Reajuste anual;1993.35;2091.47
+1341;2025-05-01;202505;100;CC002;Alteração salarial;Reajuste anual;2162.20;2299.97
+1342;2025-05-01;202505;12;CC002;Alteração salarial;Reajuste anual;1955.63;2083.75
+1343;2025-05-01;202505;1481;CC002;Alteração salarial;Reajuste anual;2012.85;2111.92
+1344;2025-05-01;202505;108;CC003;Alteração salarial;Reajuste anual;2536.20;2705.54
+1345;2025-05-01;202505;113;CC003;Alteração salarial;Reajuste anual;2428.80;2555.02
+1346;2025-05-01;202505;131;CC003;Alteração salarial;Reajuste anual;2692.58;2828.97
+1347;2025-05-01;202505;143;CC003;Alteração salarial;Reajuste anual;1917.11;2042.90
+1348;2025-05-01;202505;1389;CC003;Alteração salarial;Reajuste anual;1979.02;2109.17
+1349;2025-05-01;202505;167;CC004;Alteração salarial;Reajuste anual;3679.53;3885.78
+1350;2025-05-01;202505;1337;CC004;Alteração salarial;Reajuste anual;3565.85;3795.93
+1351;2025-05-01;202505;1391;CC004;Alteração salarial;Reajuste anual;3141.33;3349.59
+1352;2025-05-01;202505;1421;CC004;Alteração salarial;Reajuste anual;3782.96;3943.97
+1353;2025-05-01;202505;1483;CC004;Alteração salarial;Reajuste anual;3187.22;3381.19
+1354;2025-05-01;202505;196;CC005;Alteração salarial;Reajuste anual;1733.14;1830.07
+1355;2025-05-01;202505;1184;CC005;Alteração salarial;Reajuste anual;1977.63;2103.77
+1356;2025-05-01;202505;288;CC005;Alteração salarial;Reajuste anual;3170.97;3309.07
+1357;2025-05-01;202505;1523;CC005;Alteração salarial;Reajuste anual;1762.67;1860.74
+1358;2025-05-01;202505;1645;CC005;Alteração salarial;Reajuste anual;1739.91;1835.19
+1359;2025-05-01;202505;231;CC006;Alteração salarial;Reajuste anual;2195.93;2314.41
+1360;2025-05-01;202505;1149;CC006;Alteração salarial;Reajuste anual;1862.55;1966.34
+1361;2025-05-01;202505;1186;CC006;Alteração salarial;Reajuste anual;2086.16;2213.37
+1362;2025-05-01;202505;1282;CC006;Alteração salarial;Reajuste anual;1736.35;1843.70
+1363;2025-05-01;202505;1311;CC006;Alteração salarial;Reajuste anual;1920.04;2039.16
+1364;2025-05-01;202505;1561;CC006;Alteração salarial;Reajuste anual;1867.66;1991.46
+1365;2025-05-01;202505;1620;CC006;Alteração salarial;Reajuste anual;1743.18;1817.06
+1366;2025-05-01;202505;263;CC007;Alteração salarial;Reajuste anual;3568.05;3729.05
+1367;2025-05-01;202505;267;CC007;Alteração salarial;Reajuste anual;3535.82;3729.14
+1368;2025-05-01;202505;272;CC007;Alteração salarial;Reajuste anual;3302.75;3527.39
+1369;2025-05-01;202505;274;CC007;Alteração salarial;Reajuste anual;3507.10;3745.45
+1370;2025-05-01;202505;296;CC007;Alteração salarial;Reajuste anual;3535.26;3768.75
+1371;2025-05-01;202505;299;CC007;Alteração salarial;Reajuste anual;3237.87;3447.13
+1372;2025-05-01;202505;300;CC007;Alteração salarial;Reajuste anual;3449.94;3670.84
+1373;2025-05-01;202505;1283;CC007;Alteração salarial;Reajuste anual;3382.28;3576.77
+1374;2025-05-01;202505;1563;CC007;Alteração salarial;Reajuste anual;3687.76;3894.13
+1375;2025-05-01;202505;1622;CC007;Alteração salarial;Reajuste anual;3583.84;3757.20
+1376;2025-05-01;202505;304;CC008;Alteração salarial;Reajuste anual;1764.72;1847.26
+1377;2025-05-01;202505;325;CC008;Alteração salarial;Reajuste anual;2089.35;2229.34
+1378;2025-05-01;202505;333;CC008;Alteração salarial;Reajuste anual;2023.46;2132.36
+1379;2025-05-01;202505;335;CC008;Alteração salarial;Reajuste anual;1868.18;1993.39
+1380;2025-05-01;202505;1104;CC008;Alteração salarial;Reajuste anual;1758.63;1832.73
+1381;2025-05-01;202505;1152;CC008;Alteração salarial;Reajuste anual;2042.05;2136.11
+1382;2025-05-01;202505;1284;CC008;Alteração salarial;Reajuste anual;2158.59;2282.56
+1383;2025-05-01;202505;1098;CC008;Alteração salarial;Reajuste anual;1899.35;2019.15
+1384;2025-05-01;202505;341;CC009;Alteração salarial;Reajuste anual;4031.83;4249.05
+1385;2025-05-01;202505;347;CC009;Alteração salarial;Reajuste anual;2134.70;2268.00
+1386;2025-05-01;202505;1191;CC009;Alteração salarial;Reajuste anual;2112.23;2259.00
+1387;2025-05-01;202505;1396;CC009;Alteração salarial;Reajuste anual;1853.03;1962.74
+1388;2025-05-01;202505;1428;CC009;Alteração salarial;Reajuste anual;2423.19;2532.66
+1389;2025-05-01;202505;403;CC010;Alteração salarial;Reajuste anual;3107.73;3260.09
+1390;2025-05-01;202505;405;CC010;Alteração salarial;Reajuste anual;3135.40;3310.79
+1391;2025-05-01;202505;409;CC010;Alteração salarial;Reajuste anual;6346.03;6625.04
+1392;2025-05-01;202505;411;CC010;Alteração salarial;Reajuste anual;3423.87;3657.88
+1393;2025-05-01;202505;412;CC010;Alteração salarial;Reajuste anual;3624.98;3859.20
+1394;2025-05-01;202505;416;CC010;Alteração salarial;Reajuste anual;3230.78;3447.09
+1395;2025-05-01;202505;1398;CC010;Alteração salarial;Reajuste anual;3609.37;3839.73
+1396;2025-05-01;202505;1490;CC010;Alteração salarial;Reajuste anual;3334.67;3502.43
+1397;2025-05-01;202505;423;CC011;Alteração salarial;Reajuste anual;1826.22;1906.00
+1398;2025-05-01;202505;426;CC011;Alteração salarial;Reajuste anual;1726.56;1844.44
+1399;2025-05-01;202505;428;CC011;Alteração salarial;Reajuste anual;5920.05;6259.61
+1400;2025-05-01;202505;436;CC011;Alteração salarial;Reajuste anual;1797.83;1873.77
+1401;2025-05-01;202505;437;CC011;Alteração salarial;Reajuste anual;2193.73;2336.74
+1402;2025-05-01;202505;1289;CC011;Alteração salarial;Reajuste anual;1826.39;1910.02
+1403;2025-05-01;202505;1346;CC011;Alteração salarial;Reajuste anual;2147.67;2256.53
+1404;2025-05-01;202505;469;CC011;Alteração salarial;Reajuste anual;2000.24;2136.83
+1405;2025-05-01;202505;1576;CC011;Alteração salarial;Reajuste anual;1952.52;2051.50
+1406;2025-05-01;202505;453;CC012;Alteração salarial;Reajuste anual;1815.23;1913.63
+1407;2025-05-01;202505;454;CC012;Alteração salarial;Reajuste anual;2472.04;2643.56
+1408;2025-05-01;202505;460;CC012;Alteração salarial;Reajuste anual;1733.98;1842.15
+1409;2025-05-01;202505;473;CC012;Alteração salarial;Reajuste anual;2101.34;2219.04
+1410;2025-05-01;202505;474;CC012;Alteração salarial;Reajuste anual;1860.43;1973.02
+1411;2025-05-01;202505;1372;CC012;Alteração salarial;Reajuste anual;2180.49;2301.05
+1412;2025-05-01;202505;1463;CC012;Alteração salarial;Reajuste anual;1883.51;1976.01
+1413;2025-05-01;202505;1652;CC012;Alteração salarial;Reajuste anual;2010.59;2140.70
+1414;2025-05-01;202505;486;CC013;Alteração salarial;Reajuste anual;3327.28;3510.07
+1415;2025-05-01;202505;489;CC013;Alteração salarial;Reajuste anual;3542.43;3741.63
+1416;2025-05-01;202505;503;CC013;Alteração salarial;Reajuste anual;3862.20;4119.96
+1417;2025-05-01;202505;508;CC013;Alteração salarial;Reajuste anual;3596.15;3760.65
+1418;2025-05-01;202505;509;CC013;Alteração salarial;Reajuste anual;3872.51;4060.24
+1419;2025-05-01;202505;1197;CC013;Alteração salarial;Reajuste anual;3556.29;3718.93
+1420;2025-05-01;202505;1628;CC013;Alteração salarial;Reajuste anual;3718.86;3929.58
+1421;2025-05-01;202505;520;CC014;Alteração salarial;Reajuste anual;1851.43;1928.01
+1422;2025-05-01;202505;1373;CC014;Alteração salarial;Reajuste anual;1950.44;2034.55
+1423;2025-05-01;202505;1403;CC014;Alteração salarial;Reajuste anual;3879.81;4043.64
+1424;2025-05-01;202505;1497;CC014;Alteração salarial;Reajuste anual;2221.93;2370.85
+1425;2025-05-01;202505;1581;CC014;Alteração salarial;Reajuste anual;3850.05;4004.50
+1426;2025-05-01;202505;553;CC015;Alteração salarial;Reajuste anual;5716.17;5955.02
+1427;2025-05-01;202505;559;CC015;Alteração salarial;Reajuste anual;3370.86;3531.39
+1428;2025-05-01;202505;561;CC015;Alteração salarial;Reajuste anual;3164.06;3348.11
+1429;2025-05-01;202505;572;CC015;Alteração salarial;Reajuste anual;3854.37;4091.17
+1430;2025-05-01;202505;576;CC015;Alteração salarial;Reajuste anual;3551.85;3716.33
+1431;2025-05-01;202505;577;CC015;Alteração salarial;Reajuste anual;4174.79;4453.44
+1432;2025-05-01;202505;1321;CC015;Alteração salarial;Reajuste anual;3649.92;3843.95
+1433;2025-05-01;202505;1404;CC015;Alteração salarial;Reajuste anual;3285.87;3446.59
+1434;2025-05-01;202505;1435;CC015;Alteração salarial;Reajuste anual;3608.89;3770.95
+1435;2025-05-01;202505;1466;CC015;Alteração salarial;Reajuste anual;3709.96;3946.50
+1436;2025-05-01;202505;1583;CC015;Alteração salarial;Reajuste anual;3273.87;3472.86
+1437;2025-05-01;202505;1655;CC015;Alteração salarial;Reajuste anual;3734.82;3929.26
+1438;2025-05-01;202505;588;CC016;Alteração salarial;Reajuste anual;2014.75;2107.84
+1439;2025-05-01;202505;592;CC016;Alteração salarial;Reajuste anual;1782.63;1895.00
+1440;2025-05-01;202505;612;CC016;Alteração salarial;Reajuste anual;2347.24;2505.76
+1441;2025-05-01;202505;1295;CC016;Alteração salarial;Reajuste anual;2427.63;2557.58
+1442;2025-05-01;202505;620;CC017;Alteração salarial;Reajuste anual;2076.13;2213.67
+1443;2025-05-01;202505;634;CC017;Alteração salarial;Reajuste anual;1934.42;2024.25
+1444;2025-05-01;202505;1502;CC017;Alteração salarial;Reajuste anual;1785.23;1882.35
+1445;2025-05-01;202505;653;CC018;Alteração salarial;Reajuste anual;4126.16;4414.31
+1446;2025-05-01;202505;665;CC018;Alteração salarial;Reajuste anual;1879.22;1965.41
+1447;2025-05-01;202505;677;CC019;Alteração salarial;Reajuste anual;2023.04;2105.52
+1448;2025-05-01;202505;700;CC019;Alteração salarial;Reajuste anual;3850.97;4034.02
+1449;2025-05-01;202505;703;CC019;Alteração salarial;Reajuste anual;2098.20;2201.16
+1450;2025-05-01;202505;1236;CC019;Alteração salarial;Reajuste anual;4139.23;4350.42
+1451;2025-05-01;202505;1376;CC019;Alteração salarial;Reajuste anual;1831.91;1934.81
+1452;2025-05-01;202505;1591;CC019;Alteração salarial;Reajuste anual;1738.04;1809.40
+1453;2025-05-01;202505;1634;CC019;Alteração salarial;Reajuste anual;1844.25;1962.04
+1454;2025-05-01;202505;717;CC020;Alteração salarial;Reajuste anual;2144.58;2263.16
+1455;2025-05-01;202505;725;CC020;Alteração salarial;Reajuste anual;1797.38;1882.76
+1456;2025-05-01;202505;730;CC020;Alteração salarial;Reajuste anual;1948.67;2077.63
+1457;2025-05-01;202505;1535;CC020;Alteração salarial;Reajuste anual;2087.19;2194.96
+1458;2025-05-01;202505;747;CC021;Alteração salarial;Reajuste anual;3499.87;3641.02
+1459;2025-05-01;202505;762;CC021;Alteração salarial;Reajuste anual;3327.16;3496.29
+1460;2025-05-01;202505;1410;CC021;Alteração salarial;Reajuste anual;3344.68;3539.84
+1461;2025-05-01;202505;778;CC022;Alteração salarial;Reajuste anual;1792.83;1887.97
+1462;2025-05-01;202505;791;CC022;Alteração salarial;Reajuste anual;4114.85;4318.05
+1463;2025-05-01;202505;1171;CC022;Alteração salarial;Reajuste anual;1711.60;1789.19
+1464;2025-05-01;202505;1207;CC022;Alteração salarial;Reajuste anual;1913.24;1999.77
+1465;2025-05-01;202505;1270;CC022;Alteração salarial;Reajuste anual;2334.71;2490.68
+1466;2025-05-01;202505;1637;CC022;Alteração salarial;Reajuste anual;2141.56;2273.98
+1467;2025-05-01;202505;805;CC023;Alteração salarial;Reajuste anual;2087.31;2218.11
+1468;2025-05-01;202505;818;CC023;Alteração salarial;Reajuste anual;1798.89;1904.59
+1469;2025-05-01;202505;835;CC023;Alteração salarial;Reajuste anual;1924.49;2036.39
+1470;2025-05-01;202505;1172;CC023;Alteração salarial;Reajuste anual;2482.67;2587.41
+1471;2025-05-01;202505;1356;CC023;Alteração salarial;Reajuste anual;2309.65;2454.13
+1472;2025-05-01;202505;1412;CC023;Alteração salarial;Reajuste anual;1943.32;2067.15
+1473;2025-05-01;202505;1599;CC023;Alteração salarial;Reajuste anual;1970.33;2099.12
+1474;2025-05-01;202505;1661;CC023;Alteração salarial;Reajuste anual;2076.39;2199.28
+1475;2025-05-01;202505;864;CC024;Alteração salarial;Reajuste anual;3142.88;3321.74
+1476;2025-05-01;202505;871;CC024;Alteração salarial;Reajuste anual;3832.96;3994.41
+1477;2025-05-01;202505;872;CC024;Alteração salarial;Reajuste anual;3267.49;3495.31
+1478;2025-05-01;202505;1272;CC024;Alteração salarial;Reajuste anual;3210.58;3400.53
+1479;2025-05-01;202505;1543;CC024;Alteração salarial;Reajuste anual;3268.61;3476.71
+1480;2025-05-01;202505;883;CC025;Alteração salarial;Reajuste anual;2237.60;2363.52
+1481;2025-05-01;202505;1212;CC025;Alteração salarial;Reajuste anual;1911.31;1998.59
+1482;2025-05-01;202505;1358;CC025;Alteração salarial;Reajuste anual;1917.48;2000.83
+1483;2025-05-01;202505;1544;CC025;Alteração salarial;Reajuste anual;2267.01;2398.59
+1484;2025-05-01;202505;1603;CC025;Alteração salarial;Reajuste anual;1851.02;1973.67
+1485;2025-05-01;202505;1604;CC025;Alteração salarial;Reajuste anual;1715.02;1832.43
+1486;2025-05-01;202505;1213;CC026;Alteração salarial;Reajuste anual;1786.04;1910.20
+1487;2025-05-01;202505;1274;CC026;Alteração salarial;Reajuste anual;1827.71;1906.88
+1488;2025-05-01;202505;1330;CC026;Alteração salarial;Reajuste anual;4632.79;4883.40
+1489;2025-05-01;202505;1414;CC026;Alteração salarial;Reajuste anual;1798.31;1923.72
+1490;2025-05-01;202505;1514;CC026;Alteração salarial;Reajuste anual;1873.04;1993.32
+1491;2025-05-01;202505;1545;CC026;Alteração salarial;Reajuste anual;1907.71;2035.03
+1492;2025-05-01;202505;940;CC027;Alteração salarial;Reajuste anual;1898.78;2028.93
+1493;2025-05-01;202505;942;CC027;Alteração salarial;Reajuste anual;2731.57;2850.25
+1494;2025-05-01;202505;1136;CC027;Alteração salarial;Reajuste anual;1979.04;2114.40
+1495;2025-05-01;202505;961;CC028;Alteração salarial;Reajuste anual;3859.15;4024.12
+1496;2025-05-01;202505;969;CC028;Alteração salarial;Reajuste anual;3328.19;3547.15
+1497;2025-05-01;202505;974;CC028;Alteração salarial;Reajuste anual;3420.80;3581.61
+1498;2025-05-01;202505;1216;CC028;Alteração salarial;Reajuste anual;3599.00;3769.62
+1499;2025-05-01;202505;1416;CC028;Alteração salarial;Reajuste anual;3135.17;3299.53
+1500;2025-05-01;202505;1445;CC028;Alteração salarial;Reajuste anual;3294.72;3469.43
+1501;2025-05-01;202505;1517;CC028;Alteração salarial;Reajuste anual;3432.85;3582.40
+1502;2025-05-01;202505;1665;CC028;Alteração salarial;Reajuste anual;3179.40;3393.07
+1503;2025-05-01;202505;989;CC029;Alteração salarial;Reajuste anual;2171.25;2291.01
+1504;2025-05-01;202505;997;CC029;Alteração salarial;Reajuste anual;2134.84;2243.23
+1505;2025-05-01;202505;998;CC029;Alteração salarial;Reajuste anual;1877.56;1984.09
+1506;2025-05-01;202505;1001;CC029;Alteração salarial;Reajuste anual;2172.36;2324.37
+1507;2025-05-01;202505;1012;CC030;Alteração salarial;Reajuste anual;3559.86;3741.87
+1508;2025-05-01;202505;1027;CC031;Alteração salarial;Reajuste anual;2837.26;2980.13
+1509;2025-05-01;202505;1037;CC032;Alteração salarial;Reajuste anual;13222.36;14136.44
+1510;2025-05-01;202505;1039;CC032;Alteração salarial;Reajuste anual;6117.17;6521.90
+1511;2025-05-01;202505;1053;CC033;Alteração salarial;Reajuste anual;4657.39;4887.95
+1512;2025-05-01;202505;1066;CC034;Alteração salarial;Reajuste anual;2927.84;3113.27
+1513;2025-05-01;202505;1074;CC034;Alteração salarial;Reajuste anual;4849.86;5097.51
+1514;2025-05-01;202505;1079;CC035;Alteração salarial;Reajuste anual;5346.38;5605.52
+1515;2025-05-01;202505;1082;CC035;Alteração salarial;Reajuste anual;2772.57;2890.32
+1516;2025-05-01;202505;1086;CC036;Alteração salarial;Reajuste anual;4710.25;4942.83
+1517;2025-05-01;202505;1087;CC036;Alteração salarial;Reajuste anual;2608.18;2764.03
+1518;2025-05-01;202505;1091;CC036;Alteração salarial;Reajuste anual;4578.93;4789.41
+1519;2025-05-02;202505;1160;CC014;Desligamento involuntário;Acordo / outros;2288.35;0.00
+1520;2025-05-03;202505;824;CC023;Desligamento involuntário;Acordo / outros;1872.71;0.00
+1521;2025-05-04;202505;69;CC002;Desligamento involuntário;Sem justa causa;1838.26;0.00
+1522;2025-05-04;202505;253;CC006;Desligamento involuntário;Justa causa;2108.99;0.00
+1523;2025-05-04;202505;1651;CC011;Admissão;Reposição de quadro;0.00;2236.84
+1524;2025-05-04;202505;1658;CC018;Admissão;Reposição de quadro;0.00;2149.09
+1525;2025-05-06;202505;1653;CC013;Admissão;Reposição de quadro;0.00;3283.19
+1526;2025-05-06;202505;1654;CC014;Admissão;Reposição de quadro;0.00;1851.79
+1527;2025-05-07;202505;463;CC012;Desligamento involuntário;Sem justa causa;2086.23;0.00
+1528;2025-05-07;202505;1665;CC028;Admissão;Reposição de quadro;0.00;3179.40
+1529;2025-05-08;202505;1281;CC005;Desligamento involuntário;Sem justa causa;1987.19;0.00
+1530;2025-05-08;202505;1659;CC019;Admissão;Reposição de quadro;0.00;1810.20
+1531;2025-05-09;202505;1643;CC002;Admissão;Reposição de quadro;0.00;2068.19
+1532;2025-05-09;202505;447;CC011;Desligamento involuntário;Sem justa causa;2117.08;0.00
+1533;2025-05-10;202505;1370;CC009;Desligamento voluntário;Pedido de demissão;2063.40;0.00
+1534;2025-05-10;202505;1649;CC009;Admissão;Reposição de quadro;0.00;1836.69
+1535;2025-05-10;202505;512;CC013;Desligamento voluntário;Pedido de demissão;3349.24;0.00
+1536;2025-05-11;202505;1660;CC021;Admissão;Reposição de quadro;0.00;4101.07
+1537;2025-05-13;202505;598;CC016;Desligamento involuntário;Sem justa causa;2272.01;0.00
+1538;2025-05-13;202505;1663;CC025;Admissão;Reposição de quadro;0.00;1713.95
+1539;2025-05-14;202505;582;CC015;Desligamento involuntário;Término de contrato;3188.15;0.00
+1540;2025-05-14;202505;1664;CC026;Admissão;Reposição de quadro;0.00;2236.46
+1541;2025-05-15;202505;1661;CC023;Admissão;Reposição de quadro;0.00;2076.39
+1542;2025-05-16;202505;1647;CC007;Admissão;Reposição de quadro;0.00;3420.35
+1543;2025-05-16;202505;1652;CC012;Admissão;Reposição de quadro;0.00;2010.59
+1544;2025-05-17;202505;1648;CC008;Admissão;Reposição de quadro;0.00;3873.51
+1545;2025-05-17;202505;1656;CC016;Admissão;Reposição de quadro;0.00;1784.07
+1546;2025-05-18;202505;1650;CC010;Admissão;Reposição de quadro;0.00;3335.85
+1547;2025-05-19;202505;1646;CC006;Admissão;Reposição de quadro;0.00;1796.72
+1548;2025-05-20;202505;1440;CC021;Desligamento involuntário;Sem justa causa;3851.83;0.00
+1549;2025-05-21;202505;1645;CC005;Admissão;Reposição de quadro;0.00;1739.91
+1550;2025-05-21;202505;647;CC018;Desligamento voluntário;Pedido de demissão;2261.81;0.00
+1551;2025-05-21;202505;925;CC026;Desligamento involuntário;Sem justa causa;1976.33;0.00
+1552;2025-05-22;202505;1655;CC015;Admissão;Reposição de quadro;0.00;3734.82
+1553;2025-05-22;202505;1657;CC017;Admissão;Reposição de quadro;0.00;2005.43
+1554;2025-05-22;202505;1662;CC024;Admissão;Reposição de quadro;0.00;3226.13
+1555;2025-05-23;202505;1230;CC010;Desligamento involuntário;Acordo / outros;3670.35;0.00
+1556;2025-05-23;202505;644;CC017;Desligamento voluntário;Motivo pessoal;2634.64;0.00
+1557;2025-05-24;202505;41;CC001;Desligamento involuntário;Justa causa;1786.83;0.00
+1558;2025-05-24;202505;1642;CC001;Admissão;Reposição de quadro;0.00;1864.01
+1559;2025-05-25;202505;1482;CC003;Desligamento involuntário;Sem justa causa;1869.18;0.00
+1560;2025-05-25;202505;1644;CC003;Admissão;Reposição de quadro;0.00;2174.89
+1561;2025-05-25;202505;1425;CC008;Desligamento involuntário;Término de contrato;1821.82;0.00
+1562;2025-05-26;202505;1455;CC007;Desligamento involuntário;Acordo / outros;3089.11;0.00
+1563;2025-05-26;202505;968;CC028;Desligamento involuntário;Acordo / outros;3234.27;0.00
+1564;2025-05-27;202505;687;CC019;Desligamento voluntário;Motivo pessoal;1875.36;0.00
+1565;2025-05-27;202505;859;CC024;Desligamento voluntário;Nova oportunidade;3564.54;0.00
+1566;2025-05-27;202505;897;CC025;Desligamento involuntário;Acordo / outros;1914.28;0.00
+1567;2025-06-02;202506;1550;CC001;Desligamento involuntário;Acordo / outros;1928.63;0.00
+1568;2025-06-02;202506;1670;CC005;Admissão;Reposição de quadro;0.00;2401.14
+1569;2025-06-02;202506;1674;CC009;Admissão;Reposição de quadro;0.00;2134.71
+1570;2025-06-02;202506;396;CC010;Desligamento involuntário;Término de contrato;4546.37;0.00
+1571;2025-06-02;202506;1688;CC026;Admissão;Reposição de quadro;0.00;1892.67
+1572;2025-06-03;202506;327;CC008;Desligamento involuntário;Acordo / outros;1847.20;0.00
+1573;2025-06-03;202506;1677;CC012;Admissão;Reposição de quadro;0.00;1794.86
+1574;2025-06-03;202506;1679;CC014;Admissão;Reposição de quadro;0.00;1804.58
+1575;2025-06-04;202506;1673;CC008;Admissão;Reposição de quadro;0.00;1842.45
+1576;2025-06-04;202506;1680;CC015;Admissão;Reposição de quadro;0.00;3698.01
+1577;2025-06-04;202506;1686;CC024;Admissão;Reposição de quadro;0.00;3498.84
+1578;2025-06-05;202506;432;CC011;Desligamento involuntário;Sem justa causa;1853.72;0.00
+1579;2025-06-06;202506;1675;CC010;Admissão;Reposição de quadro;0.00;3383.13
+1580;2025-06-06;202506;1689;CC028;Admissão;Reposição de quadro;0.00;3324.32
+1581;2025-06-07;202506;1685;CC023;Admissão;Reposição de quadro;0.00;2527.41
+1582;2025-06-08;202506;1678;CC013;Admissão;Reposição de quadro;0.00;3785.20
+1583;2025-06-08;202506;805;CC023;Desligamento involuntário;Término de contrato;2218.11;0.00
+1584;2025-06-11;202506;209;CC005;Desligamento involuntário;Sem justa causa;2449.34;0.00
+1585;2025-06-11;202506;1672;CC007;Admissão;Reposição de quadro;0.00;3659.47
+1586;2025-06-11;202506;842;CC024;Desligamento involuntário;Término de contrato;3282.69;0.00
+1587;2025-06-11;202506;906;CC026;Desligamento voluntário;Nova oportunidade;1806.40;0.00
+1588;2025-06-12;202506;1570;CC009;Desligamento involuntário;Término de contrato;1926.67;0.00
+1589;2025-06-13;202506;1687;CC025;Admissão;Reposição de quadro;0.00;1780.34
+1590;2025-06-14;202506;1666;CC001;Admissão;Reposição de quadro;0.00;1987.59
+1591;2025-06-14;202506;254;CC006;Desligamento voluntário;Motivo pessoal;1978.06;0.00
+1592;2025-06-14;202506;1584;CC015;Desligamento involuntário;Término de contrato;3513.02;0.00
+1593;2025-06-15;202506;1668;CC003;Admissão;Reposição de quadro;0.00;3876.08
+1594;2025-06-15;202506;1232;CC013;Desligamento involuntário;Sem justa causa;3123.63;0.00
+1595;2025-06-16;202506;1667;CC002;Admissão;Reposição de quadro;0.00;1841.05
+1596;2025-06-16;202506;1684;CC021;Admissão;Reposição de quadro;0.00;3702.40
+1597;2025-06-17;202506;1671;CC006;Admissão;Reposição de quadro;0.00;5530.77
+1598;2025-06-17;202506;297;CC007;Desligamento voluntário;Motivo pessoal;3387.61;0.00
+1599;2025-06-18;202506;1682;CC017;Admissão;Reposição de quadro;0.00;1880.22
+1600;2025-06-18;202506;1683;CC020;Admissão;Reposição de quadro;0.00;1847.68
+1601;2025-06-19;202506;1669;CC004;Admissão;Reposição de quadro;0.00;3231.42
+1602;2025-06-19;202506;716;CC020;Desligamento voluntário;Motivo pessoal;1896.46;0.00
+1603;2025-06-21;202506;1231;CC012;Desligamento involuntário;Justa causa;1934.69;0.00
+1604;2025-06-21;202506;540;CC014;Desligamento voluntário;Nova oportunidade;1982.36;0.00
+1605;2025-06-21;202506;898;CC025;Desligamento involuntário;Sem justa causa;2281.02;0.00
+1606;2025-06-23;202506;72;CC002;Desligamento voluntário;Pedido de demissão;2311.51;0.00
+1607;2025-06-23;202506;1676;CC011;Admissão;Reposição de quadro;0.00;2115.38
+1608;2025-06-24;202506;1681;CC016;Admissão;Reposição de quadro;0.00;2117.19
+1609;2025-06-24;202506;774;CC021;Desligamento involuntário;Sem justa causa;3454.48;0.00
+1610;2025-06-25;202506;595;CC016;Desligamento involuntário;Sem justa causa;2123.41;0.00
+1611;2025-06-25;202506;617;CC017;Desligamento voluntário;Pedido de demissão;1824.31;0.00
+1612;2025-06-26;202506;1618;CC004;Desligamento involuntário;Acordo / outros;3213.71;0.00
+1613;2025-06-28;202506;101;CC003;Desligamento involuntário;Sem justa causa;1843.74;0.00
+1614;2025-06-28;202506;1609;CC028;Desligamento voluntário;Pedido de demissão;3430.24;0.00
+1615;2025-07-01;202507;1699;CC010;Admissão;Reposição de quadro;0.00;3269.44
+1616;2025-07-02;202507;1700;CC011;Admissão;Reposição de quadro;0.00;1783.92
+1617;2025-07-04;202507;255;CC006;Desligamento involuntário;Término de contrato;1961.27;0.00
+1618;2025-07-04;202507;1380;CC023;Desligamento involuntário;Sem justa causa;1772.06;0.00
+1619;2025-07-04;202507;924;CC026;Desligamento involuntário;Sem justa causa;1876.11;0.00
+1620;2025-07-04;202507;1247;CC030;Desligamento voluntário;Nova oportunidade;3540.53;0.00
+1621;2025-07-04;202507;1713;CC030;Admissão;Reposição de quadro;0.00;3259.04
+1622;2025-07-05;202507;1709;CC023;Admissão;Reposição de quadro;0.00;1808.37
+1623;2025-07-06;202507;1711;CC026;Admissão;Reposição de quadro;0.00;5965.89
+1624;2025-07-07;202507;1695;CC006;Admissão;Reposição de quadro;0.00;2162.27
+1625;2025-07-08;202507;1343;CC009;Desligamento voluntário;Pedido de demissão;2246.79;0.00
+1626;2025-07-08;202507;755;CC021;Desligamento voluntário;Motivo pessoal;3282.30;0.00
+1627;2025-07-08;202507;1708;CC022;Admissão;Reposição de quadro;0.00;4049.00
+1628;2025-07-08;202507;1272;CC024;Desligamento voluntário;Pedido de demissão;3400.53;0.00
+1629;2025-07-09;202507;1690;CC001;Admissão;Reposição de quadro;0.00;1907.74
+1630;2025-07-09;202507;1693;CC004;Admissão;Reposição de quadro;0.00;4129.22
+1631;2025-07-09;202507;706;CC019;Desligamento voluntário;Pedido de demissão;1803.32;0.00
+1632;2025-07-09;202507;1710;CC024;Admissão;Reposição de quadro;0.00;3852.81
+1633;2025-07-10;202507;1691;CC002;Admissão;Reposição de quadro;0.00;2581.61
+1634;2025-07-10;202507;1705;CC019;Admissão;Reposição de quadro;0.00;2067.46
+1635;2025-07-11;202507;1000;CC029;Desligamento voluntário;Pedido de demissão;2246.15;0.00
+1636;2025-07-12;202507;36;CC001;Desligamento involuntário;Sem justa causa;2162.46;0.00
+1637;2025-07-12;202507;1696;CC007;Admissão;Reposição de quadro;0.00;3901.84
+1638;2025-07-13;202507;1703;CC015;Admissão;Reposição de quadro;0.00;3294.67
+1639;2025-07-13;202507;1295;CC016;Desligamento voluntário;Motivo pessoal;2557.58;0.00
+1640;2025-07-14;202507;1698;CC009;Admissão;Reposição de quadro;0.00;3880.59
+1641;2025-07-16;202507;1694;CC005;Admissão;Reposição de quadro;0.00;2121.63
+1642;2025-07-16;202507;1702;CC014;Admissão;Reposição de quadro;0.00;2238.24
+1643;2025-07-17;202507;1692;CC003;Admissão;Reposição de quadro;0.00;5988.48
+1644;2025-07-17;202507;436;CC011;Desligamento involuntário;Sem justa causa;1873.77;0.00
+1645;2025-07-17;202507;1701;CC013;Admissão;Reposição de quadro;0.00;3240.44
+1646;2025-07-17;202507;1706;CC020;Admissão;Reposição de quadro;0.00;1967.43
+1647;2025-07-18;202507;523;CC014;Desligamento voluntário;Nova oportunidade;2072.06;0.00
+1648;2025-07-18;202507;787;CC022;Desligamento involuntário;Sem justa causa;1718.72;0.00
+1649;2025-07-19;202507;1712;CC029;Admissão;Reposição de quadro;0.00;1865.74
+1650;2025-07-21;202507;1181;CC003;Desligamento involuntário;Sem justa causa;1822.68;0.00
+1651;2025-07-21;202507;1451;CC005;Desligamento voluntário;Nova oportunidade;1989.28;0.00
+1652;2025-07-21;202507;1697;CC008;Admissão;Reposição de quadro;0.00;2082.55
+1653;2025-07-21;202507;1574;CC010;Desligamento involuntário;Justa causa;3181.26;0.00
+1654;2025-07-21;202507;1707;CC021;Admissão;Reposição de quadro;0.00;3257.78
+1655;2025-07-22;202507;1704;CC016;Admissão;Reposição de quadro;0.00;1718.06
+1656;2025-07-23;202507;152;CC004;Desligamento voluntário;Pedido de demissão;3558.81;0.00
+1657;2025-07-23;202507;711;CC020;Desligamento voluntário;Motivo pessoal;2057.72;0.00
+1658;2025-07-24;202507;1197;CC013;Desligamento involuntário;Sem justa causa;3718.93;0.00
+1659;2025-07-25;202507;96;CC002;Desligamento involuntário;Sem justa causa;1903.30;0.00
+1660;2025-07-25;202507;1100;CC007;Desligamento involuntário;Justa causa;1899.36;0.00
+1661;2025-07-25;202507;1255;CC008;Desligamento involuntário;Sem justa causa;1945.83;0.00
+1662;2025-07-28;202507;1466;CC015;Desligamento voluntário;Nova oportunidade;3946.50;0.00
+1663;2025-08-02;202508;1714;CC001;Admissão;Reposição de quadro;0.00;2067.05
+1664;2025-08-02;202508;78;CC002;Desligamento voluntário;Motivo pessoal;1789.91;0.00
+1665;2025-08-02;202508;1724;CC011;Admissão;Reposição de quadro;0.00;1736.36
+1666;2025-08-02;202508;1730;CC019;Admissão;Reposição de quadro;0.00;2069.89
+1667;2025-08-02;202508;918;CC026;Desligamento involuntário;Sem justa causa;2236.11;0.00
+1668;2025-08-03;202508;1563;CC007;Desligamento voluntário;Nova oportunidade;3894.13;0.00
+1669;2025-08-03;202508;1571;CC009;Desligamento involuntário;Sem justa causa;2299.85;0.00
+1670;2025-08-04;202508;887;CC025;Desligamento involuntário;Sem justa causa;1839.78;0.00
+1671;2025-08-06;202508;464;CC012;Desligamento involuntário;Sem justa causa;1809.54;0.00
+1672;2025-08-07;202508;1102;CC006;Desligamento involuntário;Sem justa causa;2159.07;0.00
+1673;2025-08-07;202508;505;CC013;Desligamento voluntário;Pedido de demissão;3393.28;0.00
+1674;2025-08-07;202508;1607;CC027;Desligamento voluntário;Pedido de demissão;2202.06;0.00
+1675;2025-08-09;202508;782;CC022;Desligamento involuntário;Sem justa causa;2031.53;0.00
+1676;2025-08-12;202508;1715;CC002;Admissão;Reposição de quadro;0.00;2394.63
+1677;2025-08-12;202508;117;CC003;Desligamento involuntário;Término de contrato;2094.00;0.00
+1678;2025-08-12;202508;1720;CC007;Admissão;Reposição de quadro;0.00;3447.85
+1679;2025-08-12;202508;1738;CC029;Admissão;Reposição de quadro;0.00;2318.84
+1680;2025-08-13;202508;182;CC004;Desligamento voluntário;Motivo pessoal;3480.79;0.00
+1681;2025-08-13;202508;1732;CC023;Admissão;Reposição de quadro;0.00;1818.80
+1682;2025-08-13;202508;1735;CC026;Admissão;Reposição de quadro;0.00;1802.27
+1683;2025-08-14;202508;1723;CC010;Admissão;Reposição de quadro;0.00;4082.21
+1684;2025-08-14;202508;1729;CC016;Admissão;Reposição de quadro;0.00;1920.08
+1685;2025-08-15;202508;1219;CC008;Transferência;De Contrato Shopping Leste;2189.04;2189.04
+1686;2025-08-15;202508;1552;CC006;Transferência;De Contrato Hospital Central;3749.38;3749.38
+1687;2025-08-15;202508;306;CC001;Transferência;De Contrato Torre Paulista;1742.66;1742.66
+1688;2025-08-15;202508;147;CC008;Transferência;De Contrato Parque Logístico Sul;3580.41;3580.41
+1689;2025-08-15;202508;194;CC001;Transferência;De Contrato Campus Barra Funda;2286.52;2286.52
+1690;2025-08-15;202508;1562;CC002;Transferência;De Contrato Condomínio Pinheiros;1777.36;1777.36
+1691;2025-08-15;202508;281;CC001;Transferência;De Contrato Manutenção Industrial;3614.49;3614.49
+1692;2025-08-15;202508;227;CC004;Transferência;De Contrato Centro Empresarial Vila;1815.42;1815.42
+1693;2025-08-15;202508;1189;CC011;Transferência;De Contrato Limpeza Campinas;2125.35;2125.35
+1694;2025-08-15;202508;1193;CC012;Transferência;De Contrato Polo Tecnológico;3565.30;3565.30
+1695;2025-08-15;202508;428;CC010;Transferência;De Contrato Distrito Viracopos;6259.61;6259.61
+1696;2025-08-15;202508;470;CC011;Transferência;De Contrato Residencial Taquaral;1943.78;1943.78
+1697;2025-08-16;202508;1490;CC010;Desligamento voluntário;Motivo pessoal;3502.43;0.00
+1698;2025-08-16;202508;426;CC011;Desligamento involuntário;Término de contrato;1844.44;0.00
+1699;2025-08-17;202508;1716;CC003;Admissão;Reposição de quadro;0.00;1909.53
+1700;2025-08-17;202508;1726;CC013;Admissão;Reposição de quadro;0.00;3440.21
+1701;2025-08-18;202508;1718;CC005;Admissão;Reposição de quadro;0.00;1733.81
+1702;2025-08-19;202508;1721;CC008;Admissão;Reposição de quadro;0.00;1742.68
+1703;2025-08-19;202508;685;CC019;Desligamento voluntário;Motivo pessoal;1886.20;0.00
+1704;2025-08-20;202508;1717;CC004;Admissão;Reposição de quadro;0.00;3171.54
+1705;2025-08-20;202508;1648;CC008;Desligamento voluntário;Motivo pessoal;3873.51;0.00
+1706;2025-08-20;202508;1728;CC015;Admissão;Reposição de quadro;0.00;3387.06
+1707;2025-08-20;202508;1731;CC022;Admissão;Reposição de quadro;0.00;1969.52
+1708;2025-08-20;202508;1733;CC024;Admissão;Reposição de quadro;0.00;3384.67
+1709;2025-08-21;202508;1722;CC009;Admissão;Reposição de quadro;0.00;1719.68
+1710;2025-08-21;202508;1736;CC027;Admissão;Reposição de quadro;0.00;1830.74
+1711;2025-08-21;202508;1245;CC028;Desligamento voluntário;Pedido de demissão;3329.44;0.00
+1712;2025-08-22;202508;1392;CC005;Desligamento involuntário;Justa causa;2537.79;0.00
+1713;2025-08-22;202508;1686;CC024;Desligamento involuntário;Sem justa causa;3498.84;0.00
+1714;2025-08-23;202508;1719;CC006;Admissão;Reposição de quadro;0.00;1812.09
+1715;2025-08-23;202508;1725;CC012;Admissão;Reposição de quadro;0.00;1807.83
+1716;2025-08-23;202508;1734;CC025;Admissão;Reposição de quadro;0.00;2560.53
+1717;2025-08-24;202508;1727;CC014;Admissão;Reposição de quadro;0.00;1836.85
+1718;2025-08-24;202508;566;CC015;Desligamento involuntário;Acordo / outros;3464.39;0.00
+1719;2025-08-24;202508;599;CC016;Desligamento voluntário;Pedido de demissão;2186.06;0.00
+1720;2025-08-25;202508;1737;CC028;Admissão;Reposição de quadro;0.00;3866.31
+1721;2025-08-26;202508;33;CC001;Desligamento involuntário;Justa causa;1790.92;0.00
+1722;2025-08-26;202508;997;CC029;Desligamento voluntário;Nova oportunidade;2243.23;0.00
+1723;2025-08-27;202508;516;CC014;Desligamento voluntário;Motivo pessoal;1869.47;0.00
+1724;2025-08-28;202508;1599;CC023;Desligamento voluntário;Pedido de demissão;2099.12;0.00
+1725;2025-09-01;202509;1744;CC005;Admissão;Reposição de quadro;0.00;1839.17
+1726;2025-09-02;202509;1743;CC004;Admissão;Reposição de quadro;0.00;3498.80
+1727;2025-09-02;202509;1525;CC008;Desligamento voluntário;Pedido de demissão;1878.74;0.00
+1728;2025-09-02;202509;707;CC020;Desligamento voluntário;Nova oportunidade;2129.84;0.00
+1729;2025-09-03;202509;1740;CC002;Admissão;Reposição de quadro;0.00;1719.07
+1730;2025-09-03;202509;1759;CC023;Admissão;Reposição de quadro;0.00;2237.80
+1731;2025-09-03;202509;851;CC024;Desligamento voluntário;Pedido de demissão;3220.46;0.00
+1732;2025-09-04;202509;671;CC019;Desligamento voluntário;Nova oportunidade;2081.96;0.00
+1733;2025-09-04;202509;1760;CC024;Admissão;Reposição de quadro;0.00;3410.78
+1734;2025-09-04;202509;1024;CC030;Desligamento voluntário;Pedido de demissão;3264.74;0.00
+1735;2025-09-05;202509;1755;CC019;Admissão;Reposição de quadro;0.00;1884.07
+1736;2025-09-06;202509;5;CC001;Desligamento voluntário;Pedido de demissão;1841.55;0.00
+1737;2025-09-07;202509;1753;CC016;Admissão;Reposição de quadro;0.00;3927.70
+1738;2025-09-08;202509;1575;CC011;Desligamento voluntário;Motivo pessoal;2273.73;0.00
+1739;2025-09-08;202509;1752;CC015;Admissão;Reposição de quadro;0.00;3161.04
+1740;2025-09-10;202509;15;CC001;Promoção;Mérito operacional;1829.20;2048.70
+1741;2025-09-10;202509;257;CC002;Promoção;Mérito operacional;1825.14;2044.16
+1742;2025-09-10;202509;125;CC003;Promoção;Mérito operacional;1947.29;2180.96
+1743;2025-09-10;202509;1558;CC004;Promoção;Mérito operacional;3644.73;4082.10
+1744;2025-09-10;202509;213;CC005;Promoção;Mérito operacional;5765.10;6456.91
+1745;2025-09-10;202509;228;CC006;Promoção;Mérito operacional;1878.93;2104.40
+1746;2025-09-10;202509;268;CC007;Promoção;Mérito operacional;3281.92;3675.75
+1747;2025-09-10;202509;1567;CC008;Promoção;Mérito operacional;4085.74;4576.03
+1748;2025-09-10;202509;347;CC009;Promoção;Mérito operacional;2268.00;2540.16
+1749;2025-09-10;202509;416;CC010;Promoção;Mérito operacional;3447.09;3860.74
+1750;2025-09-10;202509;421;CC011;Promoção;Mérito operacional;1974.98;2211.98
+1751;2025-09-10;202509;1494;CC012;Promoção;Mérito operacional;3960.51;4435.77
+1752;2025-09-10;202509;1114;CC013;Promoção;Mérito operacional;4202.01;4706.25
+1753;2025-09-10;202509;1233;CC014;Promoção;Mérito operacional;1942.14;2175.20
+1754;2025-09-10;202509;581;CC015;Promoção;Mérito operacional;3639.07;4075.76
+1755;2025-09-10;202509;1586;CC016;Promoção;Mérito operacional;1891.20;2118.14
+1756;2025-09-10;202509;1682;CC017;Promoção;Mérito operacional;1880.22;2105.85
+1757;2025-09-10;202509;663;CC018;Promoção;Mérito operacional;1865.24;2089.07
+1758;2025-09-10;202509;703;CC019;Promoção;Mérito operacional;2201.16;2465.30
+1759;2025-09-10;202509;1535;CC020;Promoção;Mérito operacional;2194.96;2458.36
+1760;2025-09-10;202509;766;CC021;Promoção;Mérito operacional;3140.90;3517.81
+1761;2025-09-10;202509;1239;CC022;Promoção;Mérito operacional;1878.98;2104.46
+1762;2025-09-10;202509;1600;CC023;Promoção;Mérito operacional;2082.82;2332.76
+1763;2025-09-10;202509;845;CC024;Promoção;Mérito operacional;3643.40;4080.61
+1764;2025-09-10;202509;1273;CC025;Promoção;Mérito operacional;1806.31;2023.07
+1765;2025-09-10;202509;911;CC026;Promoção;Mérito operacional;1809.33;2026.45
+1766;2025-09-10;202509;1136;CC027;Promoção;Mérito operacional;2114.40;2368.13
+1767;2025-09-10;202509;1332;CC028;Promoção;Mérito operacional;3400.21;3808.24
+1768;2025-09-10;202509;1546;CC029;Promoção;Mérito operacional;1994.49;2233.83
+1769;2025-09-10;202509;1015;CC030;Promoção;Mérito operacional;3743.16;4192.34
+1770;2025-09-10;202509;1031;CC031;Promoção;Mérito operacional;2852.18;3194.44
+1771;2025-09-10;202509;1048;CC032;Promoção;Mérito operacional;4750.46;5320.52
+1772;2025-09-10;202509;1050;CC033;Promoção;Mérito operacional;5099.97;5711.97
+1773;2025-09-10;202509;1064;CC034;Promoção;Mérito operacional;5601.15;6273.29
+1774;2025-09-10;202509;1075;CC035;Promoção;Mérito operacional;12214.34;13680.06
+1775;2025-09-10;202509;1089;CC036;Promoção;Mérito operacional;4008.22;4489.21
+1776;2025-09-11;202509;1739;CC001;Admissão;Reposição de quadro;0.00;1846.45
+1777;2025-09-11;202509;1758;CC022;Admissão;Reposição de quadro;0.00;1861.51
+1778;2025-09-11;202509;826;CC023;Desligamento voluntário;Nova oportunidade;2291.96;0.00
+1779;2025-09-12;202509;1741;CC003;Admissão;Expansão de contrato;0.00;2212.16
+1780;2025-09-12;202509;1750;CC013;Admissão;Reposição de quadro;0.00;3595.50
+1781;2025-09-12;202509;1754;CC017;Admissão;Reposição de quadro;0.00;2257.16
+1782;2025-09-13;202509;1742;CC003;Admissão;Expansão de contrato;0.00;2182.00
+1783;2025-09-13;202509;272;CC007;Desligamento voluntário;Pedido de demissão;3527.39;0.00
+1784;2025-09-13;202509;622;CC017;Desligamento involuntário;Sem justa causa;1714.63;0.00
+1785;2025-09-14;202509;1746;CC008;Admissão;Reposição de quadro;0.00;1957.72
+1786;2025-09-15;202509;1364;CC004;Desligamento voluntário;Nova oportunidade;3387.53;0.00
+1787;2025-09-15;202509;1459;CC010;Desligamento involuntário;Sem justa causa;3097.88;0.00
+1788;2025-09-15;202509;1756;CC020;Admissão;Reposição de quadro;0.00;1899.99
+1789;2025-09-16;202509;1617;CC003;Desligamento voluntário;Motivo pessoal;4149.52;0.00
+1790;2025-09-16;202509;1762;CC026;Admissão;Reposição de quadro;0.00;2117.43
+1791;2025-09-18;202509;585;CC016;Desligamento voluntário;Nova oportunidade;1791.48;0.00
+1792;2025-09-18;202509;1757;CC021;Admissão;Reposição de quadro;0.00;3433.24
+1793;2025-09-19;202509;1745;CC007;Admissão;Reposição de quadro;0.00;3174.15
+1794;2025-09-19;202509;572;CC015;Desligamento involuntário;Término de contrato;4091.17;0.00
+1795;2025-09-19;202509;905;CC026;Desligamento involuntário;Sem justa causa;3863.53;0.00
+1796;2025-09-19;202509;1763;CC030;Admissão;Reposição de quadro;0.00;3286.36
+1797;2025-09-20;202509;1748;CC010;Admissão;Reposição de quadro;0.00;4038.80
+1798;2025-09-20;202509;496;CC013;Desligamento involuntário;Sem justa causa;3724.99;0.00
+1799;2025-09-20;202509;524;CC014;Desligamento voluntário;Pedido de demissão;1917.72;0.00
+1800;2025-09-20;202509;747;CC021;Desligamento involuntário;Término de contrato;3641.02;0.00
+1801;2025-09-20;202509;876;CC025;Desligamento voluntário;Nova oportunidade;2077.31;0.00
+1802;2025-09-21;202509;1749;CC011;Admissão;Reposição de quadro;0.00;2110.17
+1803;2025-09-21;202509;1637;CC022;Desligamento voluntário;Motivo pessoal;2273.98;0.00
+1804;2025-09-21;202509;1761;CC025;Admissão;Reposição de quadro;0.00;3869.34
+1805;2025-09-22;202509;1747;CC009;Admissão;Reposição de quadro;0.00;1918.98
+1806;2025-09-23;202509;1751;CC014;Admissão;Reposição de quadro;0.00;1798.58
+1807;2025-09-24;202509;1419;CC002;Desligamento involuntário;Acordo / outros;1971.20;0.00
+1808;2025-09-24;202509;356;CC009;Desligamento involuntário;Término de contrato;2530.95;0.00
+1809;2025-09-25;202509;1486;CC005;Desligamento voluntário;Pedido de demissão;1959.27;0.00
+1810;2025-10-02;202510;1669;CC004;Desligamento voluntário;Motivo pessoal;3231.42;0.00
+1811;2025-10-02;202510;192;CC005;Desligamento involuntário;Sem justa causa;1800.51;0.00
+1812;2025-10-03;202510;1780;CC019;Admissão;Reposição de quadro;0.00;1710.84
+1813;2025-10-04;202510;1680;CC015;Desligamento voluntário;Nova oportunidade;3698.01;0.00
+1814;2025-10-04;202510;1777;CC016;Admissão;Reposição de quadro;0.00;1780.64
+1815;2025-10-04;202510;883;CC025;Desligamento involuntário;Sem justa causa;2363.52;0.00
+1816;2025-10-05;202510;1527;CC010;Desligamento voluntário;Pedido de demissão;3555.06;0.00
+1817;2025-10-05;202510;1327;CC022;Desligamento involuntário;Término de contrato;2177.65;0.00
+1818;2025-10-05;202510;1789;CC030;Admissão;Reposição de quadro;0.00;3573.69
+1819;2025-10-06;202510;70;CC002;Desligamento voluntário;Nova oportunidade;2148.13;0.00
+1820;2025-10-06;202510;1405;CC016;Desligamento voluntário;Motivo pessoal;2194.68;0.00
+1821;2025-10-06;202510;920;CC026;Desligamento voluntário;Pedido de demissão;1844.68;0.00
+1822;2025-10-07;202510;1767;CC004;Admissão;Reposição de quadro;0.00;3329.31
+1823;2025-10-07;202510;1778;CC017;Admissão;Reposição de quadro;0.00;1795.75
+1824;2025-10-07;202510;1205;CC020;Desligamento involuntário;Término de contrato;1950.79;0.00
+1825;2025-10-07;202510;1786;CC025;Admissão;Reposição de quadro;0.00;2132.91
+1826;2025-10-08;202510;1774;CC013;Admissão;Reposição de quadro;0.00;3914.83
+1827;2025-10-08;202510;1779;CC018;Admissão;Reposição de quadro;0.00;2155.30
+1828;2025-10-09;202510;317;CC008;Desligamento voluntário;Pedido de demissão;1843.14;0.00
+1829;2025-10-09;202510;1782;CC021;Admissão;Reposição de quadro;0.00;3621.75
+1830;2025-10-09;202510;929;CC027;Desligamento involuntário;Término de contrato;2577.36;0.00
+1831;2025-10-10;202510;1771;CC009;Admissão;Reposição de quadro;0.00;1726.90
+1832;2025-10-10;202510;1020;CC030;Desligamento involuntário;Sem justa causa;3475.42;0.00
+1833;2025-10-11;202510;1776;CC015;Admissão;Reposição de quadro;0.00;3514.31
+1834;2025-10-12;202510;830;CC023;Desligamento voluntário;Nova oportunidade;1726.82;0.00
+1835;2025-10-12;202510;1785;CC024;Admissão;Reposição de quadro;0.00;4151.81
+1836;2025-10-13;202510;1768;CC005;Admissão;Reposição de quadro;0.00;1865.46
+1837;2025-10-13;202510;293;CC007;Desligamento voluntário;Motivo pessoal;3348.02;0.00
+1838;2025-10-14;202510;1556;CC003;Desligamento voluntário;Nova oportunidade;2189.59;0.00
+1839;2025-10-16;202510;7;CC001;Desligamento voluntário;Motivo pessoal;5775.20;0.00
+1840;2025-10-17;202510;661;CC018;Desligamento involuntário;Sem justa causa;1921.29;0.00
+1841;2025-10-18;202510;1765;CC002;Admissão;Reposição de quadro;0.00;1899.98
+1842;2025-10-18;202510;1788;CC027;Admissão;Reposição de quadro;0.00;1772.94
+1843;2025-10-19;202510;347;CC009;Desligamento involuntário;Sem justa causa;2540.16;0.00
+1844;2025-10-19;202510;1262;CC013;Desligamento involuntário;Sem justa causa;3198.01;0.00
+1845;2025-10-19;202510;1236;CC019;Desligamento voluntário;Pedido de demissão;4350.42;0.00
+1846;2025-10-20;202510;1784;CC023;Admissão;Reposição de quadro;0.00;1822.65
+1847;2025-10-21;202510;1766;CC003;Admissão;Reposição de quadro;0.00;2411.61
+1848;2025-10-21;202510;1530;CC014;Desligamento voluntário;Pedido de demissão;2174.19;0.00
+1849;2025-10-21;202510;1775;CC014;Admissão;Reposição de quadro;0.00;1747.42
+1850;2025-10-21;202510;1467;CC017;Desligamento involuntário;Sem justa causa;2578.43;0.00
+1851;2025-10-21;202510;1781;CC020;Admissão;Reposição de quadro;0.00;1883.31
+1852;2025-10-21;202510;740;CC021;Desligamento involuntário;Sem justa causa;3526.47;0.00
+1853;2025-10-21;202510;1787;CC026;Admissão;Reposição de quadro;0.00;1991.08
+1854;2025-10-22;202510;1764;CC001;Admissão;Reposição de quadro;0.00;1862.47
+1855;2025-10-22;202510;1770;CC008;Admissão;Reposição de quadro;0.00;5522.24
+1856;2025-10-22;202510;1772;CC010;Admissão;Reposição de quadro;0.00;3452.80
+1857;2025-10-22;202510;448;CC011;Desligamento involuntário;Sem justa causa;2056.75;0.00
+1858;2025-10-23;202510;1773;CC011;Admissão;Reposição de quadro;0.00;1993.78
+1859;2025-10-24;202510;1783;CC022;Admissão;Reposição de quadro;0.00;1908.81
+1860;2025-10-25;202510;1769;CC007;Admissão;Reposição de quadro;0.00;3134.20
+1861;2025-10-28;202510;1662;CC024;Desligamento voluntário;Pedido de demissão;3226.13;0.00
+1862;2025-11-01;202511;1802;CC013;Admissão;Reposição de quadro;0.00;3852.10
+1863;2025-11-01;202511;1814;CC030;Admissão;Reposição de quadro;0.00;3656.64
+1864;2025-11-02;202511;1811;CC025;Admissão;Reposição de quadro;0.00;2259.83
+1865;2025-11-03;202511;1248;CC001;Desligamento involuntário;Sem justa causa;1798.39;0.00
+1866;2025-11-03;202511;1805;CC016;Admissão;Reposição de quadro;0.00;3729.69
+1867;2025-11-04;202511;1790;CC001;Admissão;Reposição de quadro;0.00;1786.55
+1868;2025-11-04;202511;1808;CC019;Admissão;Reposição de quadro;0.00;1851.04
+1869;2025-11-04;202511;1383;CC026;Desligamento voluntário;Pedido de demissão;2382.32;0.00
+1870;2025-11-05;202511;1795;CC006;Admissão;Reposição de quadro;0.00;2226.24
+1871;2025-11-05;202511;1349;CC015;Desligamento involuntário;Justa causa;3198.84;0.00
+1872;2025-11-07;202511;151;CC004;Desligamento involuntário;Justa causa;3824.72;0.00
+1873;2025-11-07;202511;1799;CC010;Admissão;Reposição de quadro;0.00;3112.11
+1874;2025-11-07;202511;1653;CC013;Desligamento involuntário;Sem justa causa;3283.19;0.00
+1875;2025-11-08;202511;1300;CC022;Desligamento voluntário;Pedido de demissão;2037.69;0.00
+1876;2025-11-09;202511;1791;CC002;Admissão;Reposição de quadro;0.00;2146.17
+1877;2025-11-09;202511;1285;CC009;Desligamento voluntário;Pedido de demissão;1839.62;0.00
+1878;2025-11-09;202511;1803;CC014;Admissão;Reposição de quadro;0.00;1995.20
+1879;2025-11-10;202511;1801;CC012;Admissão;Reposição de quadro;0.00;2057.89
+1880;2025-11-11;202511;267;CC007;Desligamento voluntário;Motivo pessoal;3729.14;0.00
+1881;2025-11-11;202511;1810;CC023;Admissão;Reposição de quadro;0.00;2180.64
+1882;2025-11-12;202511;1650;CC010;Desligamento involuntário;Sem justa causa;3335.85;0.00
+1883;2025-11-13;202511;1792;CC003;Admissão;Reposição de quadro;0.00;2306.92
+1884;2025-11-13;202511;1809;CC022;Admissão;Reposição de quadro;0.00;2207.76
+1885;2025-11-14;202511;1485;CC005;Desligamento involuntário;Sem justa causa;1857.51;0.00
+1886;2025-11-14;202511;1800;CC011;Admissão;Reposição de quadro;0.00;1969.13
+1887;2025-11-14;202511;1813;CC029;Admissão;Reposição de quadro;0.00;1928.07
+1888;2025-11-15;202511;1221;CC003;Desligamento voluntário;Nova oportunidade;1824.90;0.00
+1889;2025-11-15;202511;1797;CC008;Admissão;Reposição de quadro;0.00;1899.89
+1890;2025-11-15;202511;1293;CC014;Desligamento involuntário;Sem justa causa;1922.86;0.00
+1891;2025-11-15;202511;1418;CC008;Transferência;De Contrato Shopping Leste;3878.11;3878.11
+1892;2025-11-15;202511;12;CC006;Transferência;De Contrato Hospital Central;2083.75;2083.75
+1893;2025-11-15;202511;1716;CC005;Transferência;De Contrato Torre Paulista;1909.53;1909.53
+1894;2025-11-15;202511;155;CC003;Transferência;De Contrato Parque Logístico Sul;3107.93;3107.93
+1895;2025-11-15;202511;1694;CC007;Transferência;De Contrato Campus Barra Funda;2121.63;2121.63
+1896;2025-11-15;202511;1621;CC005;Transferência;De Contrato Condomínio Pinheiros;2061.88;2061.88
+1897;2025-11-15;202511;1487;CC006;Transferência;De Contrato Manutenção Industrial;3077.81;3077.81
+1898;2025-11-15;202511;332;CC002;Transferência;De Contrato Centro Empresarial Vila;1834.16;1834.16
+1899;2025-11-15;202511;1698;CC013;Transferência;De Contrato Limpeza Campinas;3880.59;3880.59
+1900;2025-11-15;202511;389;CC011;Transferência;De Contrato Polo Tecnológico;3562.52;3562.52
+1901;2025-11-15;202511;442;CC013;Transferência;De Contrato Distrito Viracopos;1808.23;1808.23
+1902;2025-11-15;202511;465;CC009;Transferência;De Contrato Residencial Taquaral;1716.80;1716.80
+1903;2025-11-16;202511;246;CC006;Desligamento involuntário;Acordo / outros;2215.95;0.00
+1904;2025-11-17;202511;1798;CC009;Admissão;Reposição de quadro;0.00;1798.30
+1905;2025-11-17;202511;1807;CC018;Admissão;Reposição de quadro;0.00;2072.57
+1906;2025-11-18;202511;1289;CC011;Desligamento voluntário;Nova oportunidade;1910.02;0.00
+1907;2025-11-18;202511;654;CC018;Desligamento involuntário;Sem justa causa;2049.54;0.00
+1908;2025-11-18;202511;1685;CC023;Desligamento involuntário;Acordo / outros;2527.41;0.00
+1909;2025-11-18;202511;1812;CC026;Admissão;Reposição de quadro;0.00;2178.29
+1910;2025-11-18;202511;1546;CC029;Desligamento voluntário;Motivo pessoal;2233.83;0.00
+1911;2025-11-19;202511;1806;CC017;Admissão;Reposição de quadro;0.00;1736.58
+1912;2025-11-19;202511;1505;CC019;Desligamento involuntário;Sem justa causa;2148.66;0.00
+1913;2025-11-19;202511;1386;CC030;Desligamento involuntário;Sem justa causa;3871.84;0.00
+1914;2025-11-20;202511;1551;CC002;Desligamento involuntário;Término de contrato;2126.93;0.00
+1915;2025-11-20;202511;1511;CC025;Desligamento involuntário;Término de contrato;3820.10;0.00
+1916;2025-11-21;202511;1794;CC005;Admissão;Reposição de quadro;0.00;1938.83
+1917;2025-11-21;202511;1804;CC015;Admissão;Reposição de quadro;0.00;3156.21
+1918;2025-11-23;202511;456;CC012;Desligamento voluntário;Pedido de demissão;2046.16;0.00
+1919;2025-11-23;202511;1585;CC016;Desligamento voluntário;Pedido de demissão;1727.68;0.00
+1920;2025-11-24;202511;1793;CC004;Admissão;Reposição de quadro;0.00;3442.68
+1921;2025-11-25;202511;1796;CC007;Admissão;Reposição de quadro;0.00;3701.49
+1922;2025-11-25;202511;1152;CC008;Desligamento voluntário;Motivo pessoal;2136.11;0.00
+1923;2025-11-28;202511;1587;CC017;Desligamento voluntário;Pedido de demissão;2173.84;0.00
+1924;2025-12-01;202512;1834;CC021;Admissão;Reposição de quadro;0.00;3103.89
+1925;2025-12-03;202512;620;CC017;Desligamento voluntário;Pedido de demissão;2213.67;0.00
+1926;2025-12-04;202512;109;CC003;Desligamento voluntário;Pedido de demissão;1933.39;0.00
+1927;2025-12-04;202512;1820;CC005;Admissão;Reposição de quadro;0.00;1882.81
+1928;2025-12-04;202512;336;CC008;Desligamento involuntário;Acordo / outros;2257.99;0.00
+1929;2025-12-04;202512;1829;CC014;Admissão;Reposição de quadro;0.00;1953.65
+1930;2025-12-04;202512;1833;CC019;Admissão;Reposição de quadro;0.00;1950.46
+1931;2025-12-06;202512;1824;CC009;Admissão;Reposição de quadro;0.00;2153.77
+1932;2025-12-06;202512;405;CC010;Desligamento voluntário;Pedido de demissão;3310.79;0.00
+1933;2025-12-06;202512;804;CC023;Desligamento involuntário;Acordo / outros;2102.38;0.00
+1934;2025-12-07;202512;58;CC002;Desligamento involuntário;Acordo / outros;1994.19;0.00
+1935;2025-12-07;202512;1839;CC027;Admissão;Reposição de quadro;0.00;1812.32
+1936;2025-12-08;202512;1816;CC002;Admissão;Reposição de quadro;0.00;1909.47
+1937;2025-12-08;202512;1408;CC019;Desligamento voluntário;Motivo pessoal;1963.04;0.00
+1938;2025-12-08;202512;1840;CC029;Admissão;Reposição de quadro;0.00;1886.65
+1939;2025-12-09;202512;1514;CC026;Desligamento voluntário;Motivo pessoal;1993.32;0.00
+1940;2025-12-10;202512;1484;CC004;Desligamento involuntário;Sem justa causa;3255.23;0.00
+1941;2025-12-10;202512;1497;CC014;Desligamento involuntário;Término de contrato;2370.85;0.00
+1942;2025-12-10;202512;1832;CC017;Admissão;Reposição de quadro;0.00;1911.26
+1943;2025-12-10;202512;1841;CC030;Admissão;Reposição de quadro;0.00;3387.07
+1944;2025-12-11;202512;1819;CC004;Admissão;Expansão de contrato;0.00;3193.39
+1945;2025-12-12;202512;4;CC001;Desligamento involuntário;Sem justa causa;1814.49;0.00
+1946;2025-12-12;202512;1830;CC015;Admissão;Reposição de quadro;0.00;3406.86
+1947;2025-12-12;202512;1835;CC022;Admissão;Reposição de quadro;0.00;2054.59
+1948;2025-12-13;202512;1645;CC005;Desligamento involuntário;Término de contrato;1835.19;0.00
+1949;2025-12-13;202512;1253;CC006;Desligamento involuntário;Término de contrato;1888.55;0.00
+1950;2025-12-13;202512;1836;CC023;Admissão;Reposição de quadro;0.00;1864.00
+1951;2025-12-13;202512;874;CC025;Desligamento involuntário;Sem justa causa;1891.21;0.00
+1952;2025-12-15;202512;1822;CC007;Admissão;Reposição de quadro;0.00;3156.08
+1953;2025-12-15;202512;1826;CC010;Admissão;Expansão de contrato;0.00;3034.85
+1954;2025-12-16;202512;1532;CC015;Desligamento involuntário;Sem justa causa;4115.76;0.00
+1955;2025-12-16;202512;1712;CC029;Desligamento involuntário;Justa causa;1865.74;0.00
+1956;2025-12-17;202512;1018;CC030;Desligamento involuntário;Término de contrato;3490.61;0.00
+1957;2025-12-18;202512;1828;CC013;Admissão;Reposição de quadro;0.00;4110.09
+1958;2025-12-19;202512;1821;CC006;Admissão;Reposição de quadro;0.00;4056.20
+1959;2025-12-20;202512;1815;CC001;Admissão;Reposição de quadro;0.00;2188.29
+1960;2025-12-20;202512;1817;CC003;Admissão;Reposição de quadro;0.00;1774.95
+1961;2025-12-20;202512;941;CC027;Desligamento involuntário;Sem justa causa;1824.10;0.00
+1962;2025-12-22;202512;1823;CC008;Admissão;Reposição de quadro;0.00;1936.66
+1963;2025-12-22;202512;1831;CC016;Admissão;Reposição de quadro;0.00;1874.17
+1964;2025-12-23;202512;1818;CC004;Admissão;Expansão de contrato;0.00;3374.79
+1965;2025-12-23;202512;1191;CC009;Desligamento voluntário;Nova oportunidade;2259.00;0.00
+1966;2025-12-23;202512;600;CC016;Desligamento voluntário;Motivo pessoal;1993.87;0.00
+1967;2025-12-23;202512;784;CC022;Desligamento voluntário;Pedido de demissão;1826.33;0.00
+1968;2025-12-24;202512;358;CC012;Desligamento voluntário;Nova oportunidade;1914.86;0.00
+1969;2025-12-24;202512;1827;CC012;Admissão;Reposição de quadro;0.00;1922.77
+1970;2025-12-24;202512;1378;CC021;Desligamento involuntário;Término de contrato;3191.17;0.00
+1971;2025-12-24;202512;1838;CC026;Admissão;Reposição de quadro;0.00;1859.96
+1972;2025-12-25;202512;1825;CC010;Admissão;Expansão de contrato;0.00;3482.28
+1973;2025-12-25;202512;1837;CC025;Admissão;Reposição de quadro;0.00;2083.38
+1974;2025-12-28;202512;284;CC007;Desligamento involuntário;Justa causa;3510.21;0.00
+1975;2025-12-28;202512;499;CC013;Desligamento voluntário;Motivo pessoal;3329.72;0.00

@@ -1,0 +1,52 @@
+table dCentroCusto
+	lineageTag: f7bfb2bb-9369-53d2-ac45-76325467f63d
+
+	column 'ID Centro Custo'
+		dataType: string
+		isKey
+		lineageTag: 9a145530-88fd-50c2-9469-df5f854aa0d0
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Centro de Custo'
+		dataType: string
+		lineageTag: 4e8afe8a-cb95-5b29-adad-b0b2206f1ede
+		summarizeBy: none
+		sourceColumn: Centro de Custo
+
+	column 'Tipo de Centro'
+		dataType: string
+		lineageTag: 415907b7-8b27-5cb5-865f-9871a081437f
+		summarizeBy: none
+		sourceColumn: Tipo de Centro
+
+	column 'ID Filial'
+		dataType: string
+		isHidden
+		lineageTag: b32e652d-812c-5dc8-b6f8-3ac61dd453d7
+		summarizeBy: none
+		sourceColumn: ID Filial
+
+	column 'ID Empresa'
+		dataType: string
+		isHidden
+		lineageTag: 82404e10-9668-5920-9d06-1856ffea0e2b
+		summarizeBy: none
+		sourceColumn: ID Empresa
+
+	column Gestor
+		dataType: string
+		lineageTag: 6b87b4bd-7b04-527e-a17a-1c407825bcd7
+		summarizeBy: none
+		sourceColumn: Gestor
+
+	partition dCentroCusto = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dCentroCusto.csv"), [Delimiter = ";", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_centro_custo", type text}, {"centro_custo", type text}, {"tipo_centro", type text}, {"id_filial", type text}, {"id_empresa", type text}, {"gestor_nome", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_centro_custo", "ID Centro Custo"}, {"centro_custo", "Centro de Custo"}, {"tipo_centro", "Tipo de Centro"}, {"id_filial", "ID Filial"}, {"id_empresa", "ID Empresa"}, {"gestor_nome", "Gestor"}})
+					in
+						Renomeado

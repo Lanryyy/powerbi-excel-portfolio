@@ -1,0 +1,37 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["pPastaDados", "dEmpresa", "dFilial", "dCentroCusto", "dCargo", "dAcessoRLS", "dCompetencia", "dCalendario", "dColaboradores", "fQuadroMensal", "fMovimentos", "fJornadaMensal", "fAusencias", "fFolha", "fFerias", "fExames", "fSolicitacoes"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dEmpresa
+ref table dFilial
+ref table dCentroCusto
+ref table dCargo
+ref table dAcessoRLS
+ref table dCompetencia
+ref table dCalendario
+ref table dColaboradores
+ref table fQuadroMensal
+ref table fMovimentos
+ref table fJornadaMensal
+ref table fAusencias
+ref table fFolha
+ref table fFerias
+ref table fExames
+ref table fSolicitacoes
+ref table Medidas
+
+ref role 'Gestor por Centro de Custo'
+ref role 'RH Central'
+
+ref cultureInfo pt-BR

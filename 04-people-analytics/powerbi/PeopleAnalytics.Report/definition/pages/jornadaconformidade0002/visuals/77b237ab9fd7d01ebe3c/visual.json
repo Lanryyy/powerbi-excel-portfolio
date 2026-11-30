@@ -1,0 +1,265 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "77b237ab9fd7d01ebe3c",
+  "position": {
+    "x": 308,
+    "y": 730,
+    "z": 4100,
+    "height": 314,
+    "width": 610,
+    "tabOrder": 4100
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Férias Em Dia"
+                }
+              },
+              "queryRef": "Medidas.Férias Em Dia",
+              "nativeQueryRef": "Férias em dia",
+              "displayName": "Férias em dia"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Férias a Vencer"
+                }
+              },
+              "queryRef": "Medidas.Férias a Vencer",
+              "nativeQueryRef": "Férias a vencer 60d",
+              "displayName": "Férias a vencer 60d"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Férias Vencidas"
+                }
+              },
+              "queryRef": "Medidas.Férias Vencidas",
+              "nativeQueryRef": "Férias vencidas",
+              "displayName": "Férias vencidas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Exames Em Dia"
+                }
+              },
+              "queryRef": "Medidas.Exames Em Dia",
+              "nativeQueryRef": "Exames em dia",
+              "displayName": "Exames em dia"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Exames a Vencer"
+                }
+              },
+              "queryRef": "Medidas.Exames a Vencer",
+              "nativeQueryRef": "Exames a vencer 90d",
+              "displayName": "Exames a vencer 90d"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Exames Vencidos"
+                }
+              },
+              "queryRef": "Medidas.Exames Vencidos",
+              "nativeQueryRef": "Exames vencidos",
+              "displayName": "Exames vencidos"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            },
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"top\":8,\"left\":10,\"right\":48,\"bottom\":8},\"signals\":[{\"name\":\"k\",\"value\":1,\"on\":[{\"events\":{\"source\":\"timer\",\"type\":16,\"filter\":\"event.elapsed < 3000\"},\"update\":\"min(1, event.elapsed / 600)\"}]},{\"name\":\"tw\",\"value\":1,\"on\":[{\"events\":\"@bars_conf:mouseover\",\"update\":\"0\"},{\"events\":\"@bars_conf:mouseout\",\"update\":\"1\"},{\"events\":{\"source\":\"timer\",\"type\":16,\"between\":[{\"source\":\"scope\",\"type\":\"mouseover\",\"markname\":\"bars_conf\"},{\"source\":\"scope\",\"type\":\"mouseout\",\"markname\":\"bars_conf\"}]},\"update\":\"min(1, tw + 0.12)\"}]},{\"name\":\"foco\",\"value\":null,\"on\":[{\"events\":\"@bars_conf:mouseover\",\"update\":\"datum[''Sit'']\"},{\"events\":\"@bars_conf:mouseout\",\"update\":\"null\"}]}],\"data\":[{\"name\":\"dataset\"},{\"name\":\"dados\",\"source\":\"dataset\",\"transform\":[{\"type\":\"fold\",\"fields\":[\"Férias em dia\",\"Férias a vencer 60d\",\"Férias vencidas\",\"Exames em dia\",\"Exames a vencer 90d\",\"Exames vencidos\"],\"as\":[\"Sit\",\"Valor\"]}]}],\"scales\":[{\"name\":\"y\",\"type\":\"band\",\"domain\":[\"Férias em dia\",\"Férias a vencer 60d\",\"Férias vencidas\",\"Exames em dia\",\"Exames a vencer 90d\",\"Exames vencidos\"],\"range\":\"height\",\"padding\":0.28},{\"name\":\"x\",\"type\":\"linear\",\"domain\":{\"data\":\"dados\",\"field\":\"Valor\"},\"range\":\"width\",\"zero\":true,\"nice\":true}],\"axes\":[{\"orient\":\"left\",\"scale\":\"y\",\"domain\":false,\"ticks\":false,\"labelPadding\":8,\"labelFontSize\":12,\"labelColor\":\"#111A2E\",\"labelFont\":\"Segoe UI\",\"labelLimit\":165}],\"marks\":[{\"name\":\"bars_conf\",\"type\":\"rect\",\"from\":{\"data\":\"dados\"},\"encode\":{\"update\":{\"y\":{\"scale\":\"y\",\"field\":\"Sit\"},\"height\":{\"scale\":\"y\",\"band\":1},\"x\":{\"scale\":\"x\",\"value\":0},\"x2\":{\"signal\":\"scale(''x'', datum[''Valor''] * k)\"},\"fill\":{\"signal\":\"indexof([''Férias vencidas'',''Exames vencidos''], datum[''Sit'']) >= 0 ? ''#C8455A'' : (indexof([''Férias em dia'',''Exames em dia''], datum[''Sit'']) >= 0 ? ''#1E9468'' : ''#B87A14'')\"},\"cornerRadiusTopRight\":{\"value\":3},\"cornerRadiusBottomRight\":{\"value\":3},\"opacity\":{\"signal\":\"(foco == null || datum[''Sit''] == foco ? 1 : 1 - 0.65 * tw)\"},\"tooltip\":{\"signal\":\"{''Situação'': datum[''Sit''], ''Colaboradores'': join(split(format(datum[''Valor''], '',.0f''), '',''), ''.''), ''Mostra'': ''Posição de férias e exames em 31/12/2025''}\"}}}},{\"type\":\"text\",\"from\":{\"data\":\"dados\"},\"interactive\":false,\"encode\":{\"update\":{\"y\":{\"scale\":\"y\",\"field\":\"Sit\",\"band\":0.5},\"x\":{\"scale\":\"x\",\"field\":\"Valor\",\"offset\":6},\"baseline\":{\"value\":\"middle\"},\"text\":{\"signal\":\"join(split(format(datum[''Valor''], '',.0f''), '',''), ''.'')\"},\"fill\":{\"value\":\"#111A2E\"},\"fontSize\":{\"value\":13},\"fontWeight\":{\"value\":600},\"font\":{\"value\":\"Segoe UI\"}}}}]}'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.0.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

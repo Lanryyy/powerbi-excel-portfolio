@@ -1,0 +1,19 @@
+# Saídas pesadas (mp4, psd, png em alta): publicadas como Release do GitHub, não no Git
+dist/
+
+# Trabalho local: rascunhos, capturas, mapa de origem dos componentes
+_local/
+
+# Power BI Desktop
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python e Node
+__pycache__/
+*.pyc
+node_modules/
+
+# Sistema e Office
+Thumbs.db
+desktop.ini
+~$*

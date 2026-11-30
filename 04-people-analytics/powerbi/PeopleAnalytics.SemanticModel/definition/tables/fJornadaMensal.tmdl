@@ -1,0 +1,83 @@
+table fJornadaMensal
+	lineageTag: 63cccc6e-a54f-5ed7-a993-5948e062704f
+
+	column Competência
+		dataType: string
+		isHidden
+		lineageTag: d663e8ec-5e46-5387-89b9-b000e86e60f3
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: 873e6c8f-a075-519a-947d-ec8d4ccfc639
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: b33b2f87-e490-5adf-8cdf-4890bc9c7d1e
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Horas Previstas'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 816d47a5-be09-5b7c-aafe-a03b80f43445
+		summarizeBy: sum
+		sourceColumn: Horas Previstas
+
+	column 'Horas Trabalhadas'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 25a7e758-325f-59eb-a561-994003ec5ec6
+		summarizeBy: sum
+		sourceColumn: Horas Trabalhadas
+
+	column 'Horas Extras'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 2e68a772-ca79-5a9a-8f73-c1c12dabec03
+		summarizeBy: sum
+		sourceColumn: Horas Extras
+
+	column 'Horas Atraso'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 675427ec-ffc1-5aac-8000-181fafdab1ce
+		summarizeBy: sum
+		sourceColumn: Horas Atraso
+
+	column 'Horas Faltas'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: c5df3db2-94bb-5c71-8191-9d85cc174647
+		summarizeBy: sum
+		sourceColumn: Horas Faltas
+
+	column 'Horas Ausentes'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 38794666-1d4b-54fd-bf08-0f774522b429
+		summarizeBy: sum
+		sourceColumn: Horas Ausentes
+
+	column 'Saldo Banco Horas'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 72012018-d6d7-5a77-8f9a-52afd754dd6d
+		summarizeBy: sum
+		sourceColumn: Saldo Banco Horas
+
+	partition fJornadaMensal = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fJornadaMensal.csv"), [Delimiter = ";", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"competencia", type text}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"horas_previstas", type number}, {"horas_trabalhadas", type number}, {"horas_extras", type number}, {"horas_atraso", type number}, {"horas_faltas", type number}, {"horas_ausentes", type number}, {"saldo_banco_horas", type number}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"competencia", "Competência"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"horas_previstas", "Horas Previstas"}, {"horas_trabalhadas", "Horas Trabalhadas"}, {"horas_extras", "Horas Extras"}, {"horas_atraso", "Horas Atraso"}, {"horas_faltas", "Horas Faltas"}, {"horas_ausentes", "Horas Ausentes"}, {"saldo_banco_horas", "Saldo Banco Horas"}})
+					in
+						Renomeado

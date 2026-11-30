@@ -1,0 +1,167 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "1e1178280669b48b5b55",
+  "position": {
+    "x": 1266,
+    "y": 96,
+    "z": 2600,
+    "height": 164,
+    "width": 307,
+    "tabOrder": 2600
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Card SLA"
+                }
+              },
+              "queryRef": "Medidas.Card SLA",
+              "nativeQueryRef": "Card SLA"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "stylesheet": [
+        {
+          "properties": {
+            "stylesheet": {
+              "expr": {
+                "Literal": {
+                  "Value": "'*, *::before, *::after { box-sizing: border-box; }\nhtml, body {\n  margin: 0; padding: 0; width: 100%; height: 100%;\n  background: transparent; overflow: hidden;\n  font-family: ''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif; color: #111A2E;\n  -webkit-font-smoothing: antialiased;\n}\n@keyframes kpiEntrada {\n  from { opacity: 0; transform: translateY(8px); }\n  to   { opacity: 1; transform: translateY(0); }\n}\n@keyframes barraCrescer {\n  from { transform: scaleY(0); }\n  to   { transform: scaleY(1); }\n}\n.kpi {\n  position: relative; width: 100%; height: 100%;\n  background-color: #FFFFFF; border: 1px solid #E5E2EF; border-radius: 8px;\n  overflow: hidden; padding: 14px 16px 12px 16px;\n  display: flex; flex-direction: column; justify-content: space-between;\n  animation: kpiEntrada 550ms cubic-bezier(.2,.7,.2,1) 240ms both;\n  transition: box-shadow 220ms ease, border-color 220ms ease; user-select: none;\n}\n.kpi:hover { box-shadow: 0 8px 24px rgba(17, 26, 46, 0.08); border-color: #CFC9E4; }\n.kpi-regua { position: absolute; top: 0; left: 0; right: 0; height: 4px; background-color: #6B4FC8; }\n.kpi-alerta .kpi-regua { background-color: #C8455A; }\n.kpi-header { display: flex; align-items: center; justify-content: space-between; height: 24px; gap: 8px; }\n.kpi-header-left { display: flex; align-items: center; gap: 8px; min-width: 0; }\n.kpi-bolinha {\n  width: 24px; height: 24px; border-radius: 12px; background-color: #6B4FC8;\n  display: flex; align-items: center; justify-content: center; flex-shrink: 0;\n}\n.kpi-alerta .kpi-bolinha { background-color: #C8455A; }\n.kpi-num { font-family: ''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif; font-weight: 700; font-size: 12px; color: #FFFFFF; line-height: 1; }\n.kpi-titulo {\n  font-size: 12px; font-weight: 600; letter-spacing: 0.5px; color: #111A2E;\n  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;\n}\n.kpi-origem {\n  font-size: 9px; font-weight: 500; color: #8A97AB;\n  text-align: right; flex-shrink: 0; text-transform: uppercase; letter-spacing: 0.5px;\n}\n.kpi-body { display: flex; align-items: flex-end; justify-content: space-between; margin-top: 4px; gap: 12px; }\n.kpi-dados { display: flex; flex-direction: column; gap: 6px; min-width: 0; }\n.kpi-valor { font-family: ''Bahnschrift'', ''Segoe UI'', sans-serif; font-size: 30px; font-weight: 600; line-height: 1.1; color: #111A2E; white-space: nowrap; }\n.kpi-alerta .kpi-valor { color: #C8455A; }\n.kpi-linha-chip { display: flex; align-items: center; gap: 8px; white-space: nowrap; }\n.kpi-chip {\n  display: inline-flex; align-items: center; justify-content: center;\n  padding: 2px 8px; height: 22px; border-radius: 11px; font-size: 12px; font-weight: 700; line-height: 1;\n}\n.kpi-bom { background-color: rgba(30, 148, 104, 0.12); color: #1E9468; }\n.kpi-ruim { background-color: rgba(200, 69, 90, 0.12); color: #C8455A; }\n.kpi-warn { background-color: rgba(184, 122, 20, 0.12); color: #B87A14; }\n.kpi-neutro { background-color: #F6F5FA; color: #4B5A72; }\n.kpi-chip-lab { font-size: 12px; color: #4B5A72; }\n.kpi-mini { display: flex; align-items: flex-end; gap: 2px; width: 56px; height: 28px; flex-shrink: 0; padding-bottom: 2px; }\n.kpi-bar {\n  flex: 1; min-width: 2px; background-color: #6B4FC8; border-radius: 1px 1px 0 0;\n  transform-origin: bottom; animation: barraCrescer 600ms cubic-bezier(.2,.7,.2,1) both;\n}\n.kpi-alerta .kpi-bar { background-color: #C8455A; }\n.kpi-bar:nth-child(1)  { animation-delay: 0ms; }\n.kpi-bar:nth-child(2)  { animation-delay: 45ms; }\n.kpi-bar:nth-child(3)  { animation-delay: 90ms; }\n.kpi-bar:nth-child(4)  { animation-delay: 135ms; }\n.kpi-bar:nth-child(5)  { animation-delay: 180ms; }\n.kpi-bar:nth-child(6)  { animation-delay: 225ms; }\n.kpi-bar:nth-child(7)  { animation-delay: 270ms; }\n.kpi-bar:nth-child(8)  { animation-delay: 315ms; }\n.kpi-bar:nth-child(9)  { animation-delay: 360ms; }\n.kpi-bar:nth-child(10) { animation-delay: 405ms; }\n.kpi-bar:nth-child(11) { animation-delay: 450ms; }\n.kpi-bar:nth-child(12) { animation-delay: 495ms; }\n.kpi-divisor { height: 1px; background-color: #E5E2EF; margin: 6px 0 4px 0; }\n.kpi-contexto { font-size: 12px; color: #4B5A72; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2; }\n.kpi-alerta-texto { font-size: 11px; font-weight: 600; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n.kpi-aviso-warn { color: #B87A14; }\n.kpi-aviso-neg { color: #C8455A; }\n.kpi-aviso-good { color: #1E9468; }\n.kpi-aviso-neutro { color: #4B5A72; }\n.kpi-vazio { display: flex; align-items: center; justify-content: center; height: 90px; font-size: 13px; color: #8A97AB; font-style: italic; }\n\n.sidebar-container {\n  position: relative; width: 272px; height: 1080px;\n  background-color: #18213A; border-right: 1px solid #E5E2EF;\n  overflow: hidden; user-select: none;\n}\n.side-logo { position: absolute; left: 24px; top: 18px; display: flex; align-items: center; gap: 10px; }\n.side-logo-icon {\n  width: 36px; height: 36px; border-radius: 9px; background-color: #6B4FC8; color: #FFFFFF;\n  display: flex; align-items: center; justify-content: center;\n  font-family: ''Bahnschrift'', ''Segoe UI'', sans-serif; font-size: 17px; font-weight: 700; line-height: 1;\n}\n.side-logo-text { display: flex; flex-direction: column; }\n.side-logo-nome { font-size: 16px; font-weight: 700; color: #FFFFFF; line-height: 1.2; }\n.side-logo-sub { font-size: 10px; color: rgba(255, 255, 255, 0.8); line-height: 1.2; }\n.side-btn-recolher {\n  position: absolute; left: 224px; top: 18px; width: 32px; height: 32px; border-radius: 8px;\n  background-color: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center;\n}\n.side-btn-icon { position: relative; width: 18px; height: 14px; border: 1.5px solid #FFFFFF; border-radius: 3px; }\n.side-btn-div { position: absolute; left: 6px; top: 0; width: 1.5px; height: 100%; background-color: #FFFFFF; }\n.side-btn-arrow { position: absolute; left: 6px; top: -3px; font-size: 14px; font-weight: 600; color: #FFFFFF; line-height: 1; }\n.side-sec-paginas { position: absolute; left: 24px; top: 90px; font-size: 11px; font-weight: 600; letter-spacing: 2px; color: rgba(255, 255, 255, 0.70); }\n.side-item {\n  position: absolute; left: 16px; width: 240px; height: 40px; border-radius: 8px;\n  display: flex; align-items: center; gap: 12px; padding: 0 16px;\n  font-size: 13.5px; color: rgba(255, 255, 255, 0.8); background-color: transparent;\n}\n.side-item-ativo { background-color: rgba(255, 255, 255, 0.16); color: #FFFFFF; font-weight: 600; }\n.side-icon-grade { display: grid; grid-template-columns: 7px 7px; gap: 2px; width: 16px; height: 16px; align-content: center; }\n.side-icon-grade span { width: 7px; height: 7px; background-color: #FFFFFF; border-radius: 1.5px; }\n.side-icon-linhas { display: flex; flex-direction: column; gap: 3.5px; width: 18px; justify-content: center; }\n.side-icon-linhas span:nth-child(1), .side-icon-linhas span:nth-child(2) { width: 18px; height: 2.5px; background-color: #FFFFFF; border-radius: 1px; }\n.side-icon-linhas span:nth-child(3) { width: 12px; height: 2.5px; background-color: #FFFFFF; border-radius: 1px; }\n.side-item-label { white-space: nowrap; }\n.side-sec-filtros { position: absolute; left: 24px; top: 270px; font-size: 11px; font-weight: 600; letter-spacing: 2px; color: rgba(255, 255, 255, 0.70); }\n.side-label-filtro { position: absolute; left: 24px; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; color: rgba(255, 255, 255, 0.75); }\n.side-btn-limpar {\n  position: absolute; left: 24px; width: 224px; height: 40px; border-radius: 8px;\n  background-color: rgba(255, 255, 255, 0.14); display: flex; align-items: center;\n  padding-left: 14px; gap: 12px; font-size: 14px; color: #FFFFFF;\n}\n.side-icon-limpar { font-size: 17px; line-height: 1; }\n.side-rodape { position: absolute; left: 24px; top: 966px; display: flex; flex-direction: column; gap: 4px; }\n.side-rodape-data { font-size: 12px; font-weight: 500; color: rgba(255, 255, 255, 0.85); }\n.side-rodape-sub, .side-rodape-assina { font-size: 11px; color: rgba(255, 255, 255, 0.70); }\n\n.trilho-container {\n  position: relative; width: 64px; height: 1080px;\n  background-color: #18213A; border-right: 1px solid #E5E2EF;\n  overflow: hidden; user-select: none;\n}\n.trilho-btn-expandir {\n  position: absolute; left: 16px; top: 18px; width: 32px; height: 32px; border-radius: 8px;\n  background-color: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center;\n}\n.side-btn-div-dir { position: absolute; left: 10px; top: 0; width: 1.5px; height: 100%; background-color: #FFFFFF; }\n.side-btn-arrow-dir { position: absolute; left: 2px; top: -3px; font-size: 14px; font-weight: 600; color: #FFFFFF; line-height: 1; }\n.trilho-item {\n  position: absolute; left: 8px; width: 48px; height: 40px; border-radius: 8px;\n  display: flex; align-items: center; justify-content: center; background-color: transparent;\n}\n.trilho-item-ativo { background-color: rgba(255, 255, 255, 0.16); }\n.trilho-btn-limpar { background-color: rgba(255, 255, 255, 0.14); }\n.trilho-icon-limpar { font-size: 17px; color: #FFFFFF; line-height: 1; }\n.trilho-icon-funil { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 16px; }\n.trilho-icon-funil .funil-l1 { width: 16px; height: 2px; background-color: #FFFFFF; border-radius: 1px; }\n.trilho-icon-funil .funil-l2 { width: 11px; height: 2px; background-color: #FFFFFF; border-radius: 1px; }\n.trilho-icon-funil .funil-l3 { width: 6px;  height: 2px; background-color: #FFFFFF; border-radius: 1px; }\n.trilho-badge {\n  position: absolute; right: 6px; top: 4px; width: 16px; height: 16px; border-radius: 8px;\n  background-color: #6B4FC8; color: #FFFFFF; font-size: 10px; font-weight: 700;\n  display: flex; align-items: center; justify-content: center; line-height: 1;\n}\n\n.header-container {\n  width: 100%; height: 60px; background-color: #FFFFFF; border-bottom: 1px solid #E5E2EF;\n  display: flex; align-items: center; justify-content: space-between; padding: 0 20px; user-select: none;\n}\n.header-logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }\n.header-logo-icon {\n  width: 36px; height: 36px; border-radius: 9px; background-color: #6B4FC8; color: #FFFFFF;\n  display: flex; align-items: center; justify-content: center; font-family: ''Bahnschrift'', ''Segoe UI'', sans-serif; font-size: 17px; font-weight: 700;\n}\n.header-logo-text { display: flex; flex-direction: column; }\n.header-logo-nome { font-size: 16px; font-weight: 700; color: #111A2E; line-height: 1.2; }\n.header-logo-sub { font-size: 10px; color: #4B5A72; line-height: 1.2; }\n.header-espaco-vazio { flex: 1; min-width: 160px; }\n.header-chips { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }\n.header-chip {\n  display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 14px;\n  font-size: 12px; color: #4B5A72; background-color: #F6F5FA; white-space: nowrap;\n}\n.header-chip-ativo { background-color: rgba(107, 79, 200, 0.12); color: #6B4FC8; font-weight: 600; }\n.header-data { font-size: 12px; color: #8A97AB; margin-left: 8px; white-space: nowrap; }\n\n@media (prefers-reduced-motion: reduce) {\n  * { animation: none !important; transition: none !important; }\n}'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "keepLayerOrder": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

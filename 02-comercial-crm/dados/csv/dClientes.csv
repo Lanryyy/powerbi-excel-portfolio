@@ -1,0 +1,301 @@
+﻿id_cliente;cliente;regional;uf;segmento;canal_origem;data_primeira_compra
+1;Mercadinho Oásis Me;Sudeste;MG;Mercado;Indicação;2024-01-01
+2;Express Alimentos Campestre Epp;Sudeste;RJ;Padaria;Site;2024-01-03
+3;Cafeteria Planalto Epp;Sul;PR;Restaurante;Feiras;2024-01-02
+4;Churrascaria Tropical S.A.;Sul;SC;Atacarejo;Prospecção ativa;2024-01-02
+5;Casa de Pães Esperança Epp;Sul;PR;Conveniência;Indicação;2024-01-09
+6;Conveniência Boa Vista Epp;Sudeste;SP;Escola;Site;2024-01-02
+7;Mercearia Alvorada S.A.;Nordeste;CE;Mercado;Feiras;2024-01-06
+8;Hortifruti Três Irmãos Me;Nordeste;PI;Padaria;Prospecção ativa;2024-01-01
+9;Distribuidora Santa Fé Epp;Nordeste;MA;Restaurante;Indicação;2024-01-02
+10;Lanchonete Tropical Ltda;Norte;AC;Atacarejo;Site;2024-01-02
+11;Colégio Esperança Me;Norte;RR;Conveniência;Feiras;2024-01-05
+12;Cantina Boa Vista Epp;Norte;AM;Escola;Prospecção ativa;2024-01-03
+13;Pastelaria Aliança S.A.;Sudeste;ES;Mercado;Indicação;2024-01-12
+14;Armazém Bela Vista S.A.;Nordeste;RN;Padaria;Site;2024-01-02
+15;Armazém Terra Santa Epp;Nordeste;AL;Restaurante;Feiras;2024-01-06
+16;Bar e Lanches Cristal Me;Nordeste;PB;Atacarejo;Prospecção ativa;2024-01-06
+17;Hortifruti Primavera S.A.;Sudeste;ES;Conveniência;Indicação;2024-01-10
+18;Minimercado Esperança Me;Sudeste;RJ;Escola;Site;2024-01-04
+19;Restaurante Litoral Epp;Norte;PA;Mercado;Feiras;2024-01-08
+20;Empório Gourmet Luar Ltda;Norte;RO;Padaria;Prospecção ativa;2024-01-09
+21;Conveniência Novo Horizonte Ltda;Norte;RO;Restaurante;Indicação;2024-01-11
+22;Hortifruti Luar Ltda;Sul;RS;Atacarejo;Site;2024-01-06
+23;Cafeteria Oásis Ltda;Sudeste;SP;Conveniência;Feiras;2024-01-13
+24;Distribuidora Progresso Ltda;Sudeste;SP;Escola;Prospecção ativa;2024-01-02
+25;Casa de Pães Santa Fé Ltda;Sul;RS;Mercado;Indicação;2024-01-05
+26;Supermercado Estrela do Sul S.A.;Sudeste;SP;Padaria;Site;2024-01-12
+27;Mercadinho Oásis S.A.;Sudeste;RJ;Restaurante;Feiras;2024-01-03
+28;Empório Boa Vista Me;Sudeste;ES;Atacarejo;Prospecção ativa;2024-01-01
+29;Restaurante Serra Azul Ltda;Sul;RS;Conveniência;Indicação;2024-01-05
+30;Armazém Norte Sul Epp;Sudeste;MG;Escola;Site;2024-01-01
+31;Pastelaria Mar Azul Epp;Sudeste;ES;Mercado;Feiras;2024-01-11
+32;Mercearia Boa Vista Epp;Nordeste;AL;Padaria;Prospecção ativa;2024-01-12
+33;Hortifruti Planalto Epp;Sul;SC;Restaurante;Indicação;2024-01-17
+34;Hortifruti Oásis Me;Nordeste;PE;Atacarejo;Site;2024-01-02
+35;Cafeteria Progresso S.A.;Sul;SC;Conveniência;Feiras;2024-01-15
+36;Pastelaria Pérola Me;Sudeste;RJ;Escola;Prospecção ativa;2024-01-06
+37;Cantina Sol Nascente Me;Sudeste;ES;Mercado;Indicação;2024-01-11
+38;Hortifruti Serra Azul Epp;Nordeste;PE;Padaria;Site;2024-01-05
+39;Conveniência Alvorada Me;Sudeste;RJ;Restaurante;Feiras;2024-01-09
+40;Empório Gourmet Cruzeiro do Sul Epp;Sudeste;RJ;Atacarejo;Prospecção ativa;2024-01-04
+41;Cantina Estrela da Manhã S.A.;Sul;PR;Conveniência;Indicação;2024-01-08
+42;Express Alimentos Continental Epp;Sul;RS;Escola;Site;2024-01-08
+43;Doceria Aliança Epp;Nordeste;PE;Mercado;Feiras;2024-01-06
+44;Minimercado Real Epp;Sudeste;RJ;Padaria;Prospecção ativa;2024-01-30
+45;Colégio Alvorada Epp;Norte;PA;Restaurante;Indicação;2024-01-12
+46;Mercadinho Sol Nascente Me;Norte;AP;Atacarejo;Site;2024-01-29
+47;Cantina Soberano Epp;Sudeste;RJ;Conveniência;Feiras;2024-01-10
+48;Restaurante Serra Azul Epp;Nordeste;AL;Escola;Prospecção ativa;2024-01-09
+49;Pizzaria Primavera Me;Sudeste;ES;Mercado;Indicação;2024-01-15
+50;Empório Soberano S.A.;Sul;RS;Padaria;Site;2024-01-20
+51;Mercadinho Imperial S.A.;Sudeste;SP;Restaurante;Feiras;2024-01-17
+52;Restaurante Norte Sul Ltda;Sudeste;RJ;Atacarejo;Prospecção ativa;2024-01-03
+53;Mercadinho Litoral Ltda;Sul;SC;Conveniência;Indicação;2024-01-09
+54;Supermercado Ponto Certo Ltda;Sul;RS;Escola;Site;2024-01-01
+55;Pizzaria Norte Sul Me;Nordeste;PE;Mercado;Feiras;2024-01-11
+56;Grill Express Pioneiro Me;Norte;AP;Padaria;Prospecção ativa;2024-01-02
+57;Armazém Bela Vista Epp;Sudeste;RJ;Restaurante;Indicação;2024-01-01
+58;Lanchonete Campestre Epp;Sul;RS;Atacarejo;Site;2024-01-01
+59;Panificadora Vanguarda S.A.;Nordeste;BA;Conveniência;Feiras;2024-01-19
+60;Supermercado Primavera Me;Sudeste;ES;Escola;Prospecção ativa;2024-01-03
+61;Mercadinho Aliança Me;Sudeste;SP;Mercado;Indicação;2024-01-26
+62;Cafeteria Pioneiro Ltda;Nordeste;AL;Padaria;Site;2024-01-17
+63;Restaurante Aliança Epp;Sudeste;SP;Restaurante;Feiras;2024-01-22
+64;Empório Gourmet Boa Vista Epp;Sudeste;SP;Atacarejo;Prospecção ativa;2024-01-01
+65;Restaurante Terra Santa S.A.;Sul;RS;Conveniência;Indicação;2024-01-10
+66;Minimercado Campestre Epp;Norte;RO;Escola;Site;2024-01-02
+67;Distribuidora Serra Azul Epp;Sul;RS;Mercado;Feiras;2024-01-08
+68;Cantina Vanguarda S.A.;Norte;RO;Padaria;Prospecção ativa;2024-01-17
+69;Hortifruti Sol Nascente Ltda;Sudeste;ES;Restaurante;Indicação;2024-01-02
+70;Empório Gourmet Mar Azul Ltda;Sudeste;MG;Atacarejo;Site;2024-01-17
+71;Cantina Santa Fé Epp;Sul;PR;Conveniência;Feiras;2024-01-06
+72;Panificadora Real Epp;Nordeste;RN;Escola;Prospecção ativa;2024-01-03
+73;Panificadora Cristal Ltda;Nordeste;BA;Mercado;Indicação;2024-01-12
+74;Comercial Campestre Me;Sudeste;ES;Padaria;Site;2024-01-05
+75;Comercial Pérola Me;Sudeste;MG;Restaurante;Feiras;2024-01-10
+76;Doceria Santa Clara Me;Sudeste;MG;Atacarejo;Prospecção ativa;2024-01-19
+77;Panificadora Santa Fé Ltda;Nordeste;MA;Conveniência;Indicação;2024-01-18
+78;Armazém Sol Nascente S.A.;Sul;PR;Escola;Site;2024-01-12
+79;Colégio Mar Azul Epp;Sul;PR;Mercado;Feiras;2024-01-18
+80;Hortifruti Três Irmãos Ltda;Sudeste;SP;Padaria;Prospecção ativa;2024-01-08
+81;Empório Gourmet Planalto Epp;Sudeste;ES;Restaurante;Indicação;2024-01-06
+82;Armazém União Ltda;Sul;SC;Atacarejo;Site;2024-01-11
+83;Casa de Pães Estrela da Manhã Me;Norte;AP;Conveniência;Feiras;2024-01-04
+84;Churrascaria Flor de Minas Me;Nordeste;RN;Escola;Prospecção ativa;2024-01-01
+85;Pastelaria Terra Santa S.A.;Nordeste;AL;Mercado;Indicação;2024-01-01
+86;Empório Tropical Me;Sudeste;ES;Padaria;Site;2024-01-25
+87;Empório Monte Verde Epp;Sudeste;ES;Restaurante;Feiras;2024-01-01
+88;Colégio Litoral S.A.;Norte;TO;Atacarejo;Prospecção ativa;2024-01-02
+89;Padaria Pérola Epp;Sudeste;ES;Conveniência;Indicação;2024-01-10
+90;Colégio Terra Santa Me;Sul;RS;Escola;Site;2024-01-25
+91;Armazém Aliança S.A.;Nordeste;PE;Mercado;Feiras;2024-01-04
+92;Supermercado Bela Vista Me;Norte;AC;Padaria;Prospecção ativa;2024-01-24
+93;Mercearia Sol Nascente Ltda;Sul;RS;Restaurante;Indicação;2024-01-05
+94;Quitanda Primavera Epp;Sudeste;ES;Atacarejo;Site;2024-01-13
+95;Express Alimentos Planalto Me;Sudeste;RJ;Conveniência;Feiras;2024-01-02
+96;Comercial Flor de Minas Epp;Sul;RS;Escola;Prospecção ativa;2024-01-18
+97;Empório Gourmet Três Irmãos Me;Sudeste;SP;Mercado;Indicação;2024-01-02
+98;Minimercado Bela Vista Me;Sudeste;RJ;Padaria;Site;2024-01-17
+99;Colégio Bela Vista Me;Nordeste;CE;Restaurante;Feiras;2024-01-15
+100;Express Alimentos Boa Vista Me;Sudeste;SP;Atacarejo;Prospecção ativa;2024-01-08
+101;Restaurante Planalto Epp;Sul;RS;Conveniência;Indicação;2024-01-19
+102;Colégio Planalto S.A.;Nordeste;AL;Escola;Site;2024-01-09
+103;Lanchonete Flor de Minas Ltda;Sudeste;SP;Mercado;Feiras;2024-01-19
+104;Cafeteria Norte Sul S.A.;Sul;PR;Padaria;Prospecção ativa;2024-01-23
+105;Express Alimentos Pioneiro Epp;Sudeste;RJ;Restaurante;Indicação;2024-01-06
+106;Empório Central Epp;Sul;RS;Atacarejo;Site;2024-01-15
+107;Comercial Oásis Epp;Nordeste;RN;Conveniência;Feiras;2024-01-02
+108;Mercadinho Ponto Certo Epp;Norte;AC;Escola;Prospecção ativa;2024-01-24
+109;Distribuidora Serra Azul Me;Norte;PA;Mercado;Indicação;2024-01-25
+110;Comercial Central Epp;Sudeste;ES;Padaria;Site;2024-01-22
+111;Express Alimentos Serra Azul Me;Sudeste;SP;Restaurante;Feiras;2024-01-04
+112;Supermercado Luar Ltda;Sul;PR;Atacarejo;Prospecção ativa;2024-01-13
+113;Bar e Lanches Santa Clara Me;Nordeste;SE;Conveniência;Indicação;2024-01-25
+114;Panificadora Tropical S.A.;Sudeste;ES;Escola;Site;2024-01-16
+115;Atacado Mar Azul S.A.;Norte;TO;Mercado;Feiras;2024-01-27
+116;Cafeteria Mar Azul Epp;Sudeste;ES;Padaria;Prospecção ativa;2024-01-09
+117;Grill Express Ponto Certo Epp;Sudeste;SP;Restaurante;Indicação;2024-01-29
+118;Doceria Estrela do Sul Ltda;Sul;PR;Atacarejo;Site;2024-01-27
+119;Grill Express Luar S.A.;Sul;RS;Conveniência;Feiras;2024-01-08
+120;Center Pão Imperial Me;Nordeste;SE;Escola;Prospecção ativa;2024-01-20
+121;Armazém Litoral Ltda;Sudeste;SP;Mercado;Indicação;2024-01-15
+122;Buffet Cristal Ltda;Sudeste;ES;Padaria;Site;2024-01-24
+123;Conveniência Flor de Minas Ltda;Nordeste;AL;Restaurante;Feiras;2024-01-06
+124;Comercial Ponto Certo Ltda;Nordeste;PB;Atacarejo;Prospecção ativa;2024-01-20
+125;Pizzaria Cruzeiro do Sul Ltda;Sudeste;MG;Conveniência;Indicação;2024-01-02
+126;Armazém Serra Azul Epp;Sudeste;RJ;Escola;Site;2024-01-10
+127;Churrascaria Vale Encantado S.A.;Sul;SC;Mercado;Feiras;2024-01-29
+128;Comercial Ponto Certo Epp;Sudeste;RJ;Padaria;Prospecção ativa;2024-01-19
+129;Bar e Lanches Vila Rica S.A.;Sul;SC;Restaurante;Indicação;2024-01-10
+130;Cantina Imperial Ltda;Sul;PR;Atacarejo;Site;2024-01-25
+131;Conveniência Flor de Minas Me;Norte;AC;Conveniência;Feiras;2024-01-11
+132;Churrascaria Pioneiro Ltda;Sudeste;ES;Escola;Prospecção ativa;2024-01-23
+133;Colégio Imperial Epp;Sudeste;MG;Mercado;Indicação;2024-01-23
+134;Cantina Vale Encantado S.A.;Nordeste;BA;Padaria;Site;2024-01-24
+135;Bar e Lanches Primavera Epp;Norte;AP;Restaurante;Feiras;2024-01-23
+136;Cafeteria Monte Verde Me;Norte;AM;Atacarejo;Prospecção ativa;2024-01-25
+137;Cantina Luar S.A.;Nordeste;PI;Conveniência;Indicação;2024-01-16
+138;Comercial Santa Clara S.A.;Sudeste;RJ;Escola;Site;2024-01-31
+139;Restaurante Real Ltda;Sul;SC;Mercado;Feiras;2024-01-12
+140;Hortifruti Serra Azul Ltda;Nordeste;MA;Padaria;Prospecção ativa;2024-01-02
+141;Doceria Pérola Ltda;Sudeste;SP;Restaurante;Indicação;2024-01-18
+142;Casa de Pães Santa Clara Me;Sudeste;MG;Atacarejo;Site;2024-01-12
+143;Distribuidora Mar Azul Ltda;Sul;RS;Conveniência;Feiras;2024-01-27
+144;Supermercado Norte Sul Ltda;Sul;PR;Escola;Prospecção ativa;2024-01-01
+145;Empório Gourmet Bela Vista Me;Sudeste;ES;Mercado;Indicação;2024-01-27
+146;Armazém Terra Santa Me;Sudeste;SP;Padaria;Site;2024-01-19
+147;Armazém Santa Clara Me;Sul;RS;Restaurante;Feiras;2024-01-10
+148;Empório Gourmet Vila Rica S.A.;Nordeste;PE;Atacarejo;Prospecção ativa;2024-01-05
+149;Bar e Lanches Flor de Minas Ltda;Sudeste;MG;Conveniência;Indicação;2024-01-10
+150;Padaria Luar Ltda;Nordeste;BA;Escola;Site;2024-01-24
+151;Mercearia Estrela do Sul S.A.;Sudeste;SP;Mercado;Feiras;2024-01-05
+152;Quitanda Soberano Me;Norte;PA;Padaria;Prospecção ativa;2024-01-08
+153;Cafeteria Luar Me;Sudeste;RJ;Restaurante;Indicação;2024-01-26
+154;Pizzaria Santa Fé Ltda;Sul;SC;Atacarejo;Site;2024-01-18
+155;Panificadora Oásis Ltda;Nordeste;MA;Conveniência;Feiras;2024-01-01
+156;Churrascaria Flor de Minas S.A.;Sul;RS;Escola;Prospecção ativa;2024-01-17
+157;Padaria Santa Fé Epp;Sudeste;MG;Mercado;Indicação;2024-01-05
+158;Empório Gourmet Santa Fé Ltda;Norte;RR;Padaria;Site;2024-01-30
+159;Panificadora Estrela do Sul Ltda;Sudeste;RJ;Restaurante;Feiras;2024-01-02
+160;Minimercado Cristal S.A.;Norte;TO;Atacarejo;Prospecção ativa;2024-01-10
+161;Churrascaria Imperial Epp;Sul;SC;Conveniência;Indicação;2024-01-26
+162;Comercial Soberano S.A.;Sudeste;MG;Escola;Site;2024-01-19
+163;Pizzaria Aliança Epp;Sul;RS;Mercado;Feiras;2024-01-15
+164;Doceria Aliança Me;Sudeste;MG;Padaria;Prospecção ativa;2024-01-19
+165;Colégio Três Irmãos Ltda;Nordeste;AL;Restaurante;Indicação;2024-01-02
+166;Pizzaria Norte Sul S.A.;Sudeste;RJ;Atacarejo;Site;2024-01-02
+167;Supermercado Luar Epp;Sul;PR;Conveniência;Feiras;2024-01-19
+168;Distribuidora Monte Verde Ltda;Nordeste;CE;Escola;Prospecção ativa;2024-01-13
+169;Minimercado Cristal Epp;Nordeste;BA;Mercado;Indicação;2024-01-02
+170;Minimercado Oásis Ltda;Sudeste;SP;Padaria;Site;2024-01-08
+171;Center Pão Monte Verde Me;Sudeste;MG;Restaurante;Feiras;2024-01-03
+172;Bar e Lanches Vale Encantado Me;Norte;AP;Atacarejo;Prospecção ativa;2024-01-30
+173;Empório Progresso Me;Sul;PR;Conveniência;Indicação;2024-01-26
+174;Atacado Progresso Ltda;Sudeste;RJ;Escola;Site;2024-01-16
+175;Mercearia Monte Verde S.A.;Sul;SC;Mercado;Feiras;2024-01-03
+176;Colégio Bela Vista Epp;Sudeste;ES;Padaria;Prospecção ativa;2024-01-18
+177;Cantina Vanguarda Ltda;Sul;RS;Restaurante;Indicação;2024-01-31
+178;Comercial Planalto S.A.;Nordeste;SE;Atacarejo;Site;2024-01-20
+179;Lanchonete Planalto Ltda;Sudeste;MG;Conveniência;Feiras;2024-01-05
+180;Padaria Boa Vista Me;Norte;AM;Escola;Prospecção ativa;2024-01-04
+181;Padaria Litoral S.A.;Sudeste;ES;Mercado;Indicação;2024-01-31
+182;Grill Express Serra Azul Epp;Nordeste;BA;Padaria;Site;2024-01-09
+183;Bar e Lanches Norte Sul S.A.;Nordeste;AL;Restaurante;Feiras;2024-01-10
+184;Quitanda Novo Horizonte Ltda;Sudeste;RJ;Atacarejo;Prospecção ativa;2024-01-30
+185;Churrascaria Cristal S.A.;Sul;PR;Conveniência;Indicação;2024-01-25
+186;Minimercado Planalto Epp;Norte;RR;Escola;Site;2024-01-23
+187;Minimercado Boa Vista Ltda;Sudeste;ES;Mercado;Feiras;2024-01-10
+188;Distribuidora Boa Vista Ltda;Sudeste;ES;Padaria;Prospecção ativa;2024-01-19
+189;Hortifruti Soberano Me;Sul;PR;Restaurante;Indicação;2024-01-25
+190;Doceria Boa Vista Ltda;Sul;SC;Atacarejo;Site;2024-01-08
+191;Conveniência Monte Verde Ltda;Sudeste;SP;Conveniência;Feiras;2024-01-26
+192;Minimercado Flor de Minas S.A.;Norte;TO;Escola;Prospecção ativa;2024-01-25
+193;Atacado Monte Verde Epp;Nordeste;MA;Mercado;Indicação;2024-01-01
+194;Empório Esperança S.A.;Sudeste;ES;Padaria;Site;2024-01-17
+195;Bar e Lanches Cruzeiro do Sul S.A.;Sudeste;SP;Restaurante;Feiras;2024-01-30
+196;Mercearia Aliança Epp;Sul;SC;Atacarejo;Prospecção ativa;2024-01-11
+197;Cantina Continental Ltda;Nordeste;PI;Conveniência;Indicação;2024-01-05
+198;Grill Express Continental Me;Nordeste;PB;Escola;Site;2024-01-09
+199;Restaurante Sol Nascente S.A.;Sudeste;RJ;Mercado;Feiras;2024-01-13
+200;Pastelaria Real Ltda;Sul;SC;Padaria;Prospecção ativa;2024-01-24
+201;Minimercado Real Ltda;Norte;PA;Restaurante;Indicação;2024-01-10
+202;Doceria Terra Santa S.A.;Sudeste;ES;Atacarejo;Site;2024-01-15
+203;Empório Flor de Minas S.A.;Sul;SC;Conveniência;Feiras;2024-01-01
+204;Grill Express Planalto Ltda;Sudeste;RJ;Escola;Prospecção ativa;2024-01-05
+205;Atacado Central Ltda;Nordeste;PI;Mercado;Indicação;2024-01-17
+206;Comercial Serra Azul Me;Sudeste;SP;Padaria;Site;2024-01-02
+207;Lanchonete Norte Sul Ltda;Sudeste;SP;Restaurante;Feiras;2024-01-30
+208;Colégio Soberano Epp;Sul;PR;Atacarejo;Prospecção ativa;2024-01-03
+209;Mercadinho Boa Vista Ltda;Norte;AM;Conveniência;Indicação;2024-01-30
+210;Restaurante Estrela do Sul Me;Sudeste;MG;Escola;Site;2024-01-13
+211;Casa de Pães Campestre Epp;Nordeste;AL;Mercado;Feiras;2024-01-30
+212;Padaria Oásis Me;Norte;RR;Padaria;Prospecção ativa;2024-01-18
+213;Atacado Imperial Me;Nordeste;BA;Restaurante;Indicação;2024-01-30
+214;Pastelaria Flor de Minas Epp;Sul;PR;Atacarejo;Site;2024-01-03
+215;Doceria Pioneiro Ltda;Sudeste;RJ;Conveniência;Feiras;2024-01-17
+216;Doceria Flor de Minas Me;Sudeste;MG;Escola;Prospecção ativa;2024-01-19
+217;Minimercado Esperança Epp;Sul;RS;Mercado;Indicação;2024-01-22
+218;Empório Estrela da Manhã Epp;Sudeste;SP;Padaria;Site;2024-01-23
+219;Quitanda Ponto Certo S.A.;Sul;SC;Restaurante;Feiras;2024-01-26
+220;Casa de Pães Progresso Ltda;Nordeste;PB;Atacarejo;Prospecção ativa;2024-01-16
+221;Empório Gourmet Terra Santa Ltda;Sudeste;ES;Conveniência;Indicação;2024-01-12
+222;Buffet Planalto Ltda;Sudeste;ES;Escola;Site;2024-01-11
+223;Empório Campestre S.A.;Norte;AP;Mercado;Feiras;2024-01-29
+224;Center Pão Pioneiro S.A.;Sul;SC;Padaria;Prospecção ativa;2024-01-12
+225;Casa de Pães Real Ltda;Sudeste;MG;Restaurante;Indicação;2024-01-15
+226;Empório Terra Santa S.A.;Nordeste;RN;Atacarejo;Site;2024-01-09
+227;Empório Santa Clara Ltda;Sudeste;MG;Conveniência;Feiras;2024-01-19
+228;Pizzaria União Ltda;Sul;PR;Escola;Prospecção ativa;2024-01-05
+229;Grill Express Primavera Ltda;Nordeste;PI;Mercado;Indicação;2024-01-11
+230;Padaria Novo Horizonte Ltda;Sul;SC;Padaria;Site;2024-01-23
+231;Center Pão Estrela da Manhã Ltda;Sudeste;ES;Restaurante;Feiras;2024-01-31
+232;Quitanda Vale Encantado Ltda;Norte;RO;Atacarejo;Prospecção ativa;2024-01-29
+233;Comercial Norte Sul Epp;Norte;AC;Conveniência;Indicação;2024-01-09
+234;Armazém Pioneiro Ltda;Sudeste;SP;Escola;Site;2024-01-29
+235;Churrascaria Norte Sul S.A.;Sudeste;MG;Mercado;Feiras;2024-01-20
+236;Center Pão Central Ltda;Nordeste;PE;Padaria;Prospecção ativa;2024-01-30
+237;Doceria Bela Vista Me;Sul;PR;Restaurante;Indicação;2024-01-01
+238;Casa de Pães Litoral Ltda;Sudeste;ES;Atacarejo;Site;2024-01-20
+239;Empório Campestre Ltda;Sudeste;SP;Conveniência;Feiras;2024-01-24
+240;Casa de Pães Santa Fé Me;Sul;RS;Escola;Prospecção ativa;2024-01-10
+241;Empório Gourmet Cruzeiro do Sul Ltda;Nordeste;AL;Mercado;Indicação;2024-01-25
+242;Conveniência Progresso Ltda;Sul;RS;Padaria;Site;2024-01-13
+243;Padaria Pioneiro Ltda;Sudeste;MG;Restaurante;Feiras;2024-01-15
+244;Empório Gourmet Ponto Certo Ltda;Nordeste;PB;Atacarejo;Prospecção ativa;2024-01-03
+245;Empório Gourmet Aliança Me;Norte;RR;Conveniência;Indicação;2024-01-16
+246;Armazém União Me;Sudeste;MG;Escola;Site;2024-01-10
+247;Express Alimentos Bela Vista Epp;Nordeste;BA;Mercado;Feiras;2024-01-18
+248;Restaurante Sol Nascente Me;Sudeste;SP;Padaria;Prospecção ativa;2024-01-05
+249;Padaria Planalto Ltda;Sul;RS;Restaurante;Indicação;2024-01-09
+250;Hortifruti Serra Azul Me;Sudeste;SP;Atacarejo;Site;2024-01-05
+251;Padaria Santa Clara S.A.;Sudeste;SP;Conveniência;Feiras;2024-01-05
+252;Mercearia Progresso S.A.;Norte;RO;Escola;Prospecção ativa;2024-01-17
+253;Colégio Aliança Epp;Sul;RS;Mercado;Indicação;2024-01-19
+254;Pastelaria Vila Rica S.A.;Sul;PR;Padaria;Site;2024-01-01
+255;Cafeteria União S.A.;Sudeste;RJ;Restaurante;Feiras;2024-01-10
+256;Grill Express Flor de Minas S.A.;Norte;TO;Atacarejo;Prospecção ativa;2024-01-16
+257;Atacado Estrela da Manhã Me;Sudeste;ES;Conveniência;Indicação;2024-01-20
+258;Distribuidora Campestre Ltda;Nordeste;AL;Escola;Site;2024-01-31
+259;Doceria Soberano Me;Nordeste;PB;Mercado;Feiras;2024-01-09
+260;Grill Express Santa Fé S.A.;Sudeste;RJ;Padaria;Prospecção ativa;2024-01-30
+261;Padaria Estrela do Sul S.A.;Nordeste;PE;Restaurante;Indicação;2024-01-17
+262;Mercearia Primavera S.A.;Sul;PR;Atacarejo;Site;2024-01-03
+263;Atacado Boa Vista S.A.;Sudeste;MG;Conveniência;Feiras;2024-01-06
+264;Armazém Cruzeiro do Sul S.A.;Sudeste;RJ;Escola;Prospecção ativa;2024-01-09
+265;Center Pão Real Me;Sul;RS;Mercado;Indicação;2024-01-13
+266;Atacado Vanguarda S.A.;Sul;RS;Padaria;Site;2024-01-06
+267;Distribuidora Bela Vista Ltda;Norte;AP;Restaurante;Feiras;2024-01-02
+268;Buffet Alvorada Epp;Sudeste;MG;Atacarejo;Prospecção ativa;2024-01-13
+269;Casa de Pães Continental Epp;Sudeste;SP;Conveniência;Indicação;2024-01-26
+270;Lanchonete Santa Fé Epp;Norte;PA;Escola;Site;2024-01-03
+271;Lanchonete Estrela da Manhã S.A.;Nordeste;AL;Mercado;Feiras;2024-01-24
+272;Panificadora Norte Sul S.A.;Sul;RS;Padaria;Prospecção ativa;2024-01-26
+273;Empório Gourmet Estrela da Manhã Epp;Sudeste;SP;Restaurante;Indicação;2024-01-02
+274;Panificadora Real Ltda;Sudeste;ES;Atacarejo;Site;2024-01-23
+275;Doceria Campestre Epp;Nordeste;PB;Conveniência;Feiras;2024-01-11
+276;Padaria Oásis Epp;Sudeste;SP;Escola;Prospecção ativa;2024-01-16
+277;Buffet Aliança S.A.;Nordeste;MA;Mercado;Indicação;2024-01-06
+278;Pizzaria Pérola Me;Sul;RS;Padaria;Site;2024-01-22
+279;Empório Gourmet Planalto Ltda;Sul;PR;Restaurante;Feiras;2024-01-23
+280;Empório Cruzeiro do Sul Epp;Norte;RO;Atacarejo;Prospecção ativa;2024-01-16
+281;Lanchonete Tropical S.A.;Sudeste;SP;Conveniência;Indicação;2024-01-22
+282;Express Alimentos Estrela do Sul S.A.;Sudeste;MG;Escola;Site;2024-01-08
+283;Center Pão Litoral S.A.;Sul;PR;Mercado;Feiras;2024-01-30
+284;Hortifruti Flor de Minas Epp;Sudeste;ES;Padaria;Prospecção ativa;2024-01-08
+285;Panificadora Litoral Me;Sudeste;MG;Restaurante;Indicação;2024-01-23
+286;Quitanda Boa Vista Me;Nordeste;PI;Atacarejo;Site;2024-01-06
+287;Padaria Imperial Epp;Nordeste;CE;Conveniência;Feiras;2024-01-01
+288;Atacado Boa Vista Ltda;Sudeste;ES;Escola;Prospecção ativa;2024-01-05
+289;Comercial Primavera Ltda;Norte;PA;Mercado;Indicação;2024-01-17
+290;Armazém Cruzeiro do Sul Ltda;Sul;SC;Padaria;Site;2024-01-26
+291;Conveniência Tropical S.A.;Sul;PR;Restaurante;Feiras;2024-01-06
+292;Conveniência Mar Azul S.A.;Nordeste;SE;Atacarejo;Prospecção ativa;2024-01-23
+293;Pizzaria Continental Ltda;Norte;PA;Conveniência;Indicação;2024-01-16
+294;Quitanda Serra Azul Me;Sudeste;ES;Escola;Site;2024-01-25
+295;Doceria Pioneiro Me;Sudeste;MG;Mercado;Feiras;2024-01-17
+296;Buffet Central Me;Sul;SC;Padaria;Prospecção ativa;2024-01-30
+297;Supermercado Central Epp;Sudeste;MG;Restaurante;Indicação;2024-01-20
+298;Casa de Pães Serra Azul Epp;Sudeste;ES;Atacarejo;Site;2024-01-19
+299;Doceria Oásis Ltda;Sul;SC;Conveniência;Feiras;2024-01-09
+300;Casa de Pães Norte Sul Me;Sudeste;ES;Escola;Prospecção ativa;2024-01-23

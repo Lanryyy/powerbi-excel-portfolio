@@ -1,0 +1,1523 @@
+table Medidas
+	lineageTag: a622591e-c4de-503c-88b3-226bc72b53a9
+
+	/// Faturamento líquido total faturado das vendas
+	measure Faturamento = SUM(fVendas[Valor Líquido])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Vendas
+		lineageTag: 4e63975a-0ee0-4389-b1d7-7bf1e989d97b
+
+	/// Custo total das mercadorias vendidas
+	measure Custo = SUM(fVendas[Custo Total])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Vendas
+		lineageTag: f679d81c-3191-43b5-a03d-6d4d8dee4ffa
+
+	/// Margem de contribuição bruta em valor monetário
+	measure 'Margem R$' = [Faturamento] - [Custo]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Vendas
+		lineageTag: 4ad7f50e-3622-406b-b106-9998d506584b
+
+	/// Margem de contribuição bruta percentual sobre o faturamento
+	measure 'Margem %' = DIVIDE([Margem R$], [Faturamento])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Vendas
+		lineageTag: 091fbb98-7f02-48ef-8bb8-35318e7f1c62
+
+	/// Percentual médio ponderado de desconto sobre o preço de tabela
+	measure 'Desconto %' =
+			VAR ValorBruto = SUMX(fVendas, fVendas[Quantidade] * fVendas[Preço Unitário])
+			RETURN
+				IF(
+					ISBLANK(ValorBruto) || ValorBruto = 0,
+					BLANK(),
+					1 - DIVIDE([Faturamento], ValorBruto)
+				)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Vendas
+		lineageTag: ebcbb65e-bb62-483a-8278-5476a899d4bb
+
+	/// Quantidade total de pedidos únicos faturados
+	measure Pedidos = DISTINCTCOUNT(fVendas[ID Pedido])
+		formatString: #,0
+		displayFolder: 1 Vendas
+		lineageTag: cff5175c-bf79-47d5-8cea-fc3d2bc63b18
+
+	/// Faturamento médio por pedido realizado
+	measure 'Ticket Médio' = DIVIDE([Faturamento], [Pedidos])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Vendas
+		lineageTag: 826f2e11-fb5b-4503-9c45-b16488bc3275
+
+	/// Quantidade de clientes distintos com pelo menos uma compra faturada no período
+	measure 'Clientes Ativos' = DISTINCTCOUNT(fVendas[ID Cliente])
+		formatString: #,0
+		displayFolder: 1 Vendas
+		lineageTag: 9aa18a13-13ac-4013-bb23-ee3c672c414e
+
+	/// Meta de faturamento planejada para os vendedores no período
+	measure Meta = SUM(fMetas[Meta])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 2 Metas
+		lineageTag: 1a718b57-4f71-4dee-9a0c-5017688ace84
+
+	/// Percentual de atingimento do faturamento em relação à meta planejada
+	measure 'Atingimento %' = DIVIDE([Faturamento], [Meta])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Metas
+		lineageTag: 272b1d2d-1613-4cc5-ab22-6d9f3b76b4d0
+
+	/// Diferença absoluta entre o faturamento realizado e a meta planejada
+	measure 'Gap vs Meta' = [Faturamento] - [Meta]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 2 Metas
+		lineageTag: f4e69579-f171-41a6-a9dd-98ab2c7bf216
+
+	/// Faturamento realizado no mesmo período do ano anterior
+	measure 'Faturamento Ano Anterior' = CALCULATE([Faturamento], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Tempo
+		lineageTag: e0227d37-c5e6-4c4c-9933-9ff15df95bdc
+
+	/// Variação percentual do faturamento contra o mesmo período do ano anterior
+	measure 'Faturamento YoY %' =
+			VAR FatAtual = [Faturamento]
+			VAR FatAnt = [Faturamento Ano Anterior]
+			RETURN
+				DIVIDE(FatAtual - FatAnt, FatAnt)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Tempo
+		lineageTag: a8136b31-aa7a-454c-9d7b-8f27297b7975
+
+	/// Margem percentual realizada no mesmo período do ano anterior
+	measure 'Margem % Ano Anterior' = CALCULATE([Margem %], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Tempo
+		lineageTag: bea88fb5-9a71-4d1c-93db-1cfdf7d19429
+
+	/// Variação da margem percentual em pontos percentuais contra o ano anterior
+	measure 'Margem Var p.p.' = ([Margem %] - [Margem % Ano Anterior]) * 100
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 3 Tempo
+		lineageTag: 3aaf8818-10eb-4836-aaa7-c604ace9b9cc
+
+	/// Ticket médio no mesmo período do ano anterior
+	measure 'Ticket Médio Ano Anterior' = CALCULATE([Ticket Médio], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Tempo
+		lineageTag: 47bc5fe3-043a-4d55-910e-78213fecebbd
+
+	/// Variação percentual do ticket médio contra o mesmo período do ano anterior
+	measure 'Ticket Médio Var %' =
+			VAR Atual = [Ticket Médio]
+			VAR Ant = [Ticket Médio Ano Anterior]
+			RETURN
+				DIVIDE(Atual - Ant, Ant)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Tempo
+		lineageTag: e9e98a21-1500-419f-b9dc-29cf127392e7
+
+	/// Percentual de atingimento da meta no mesmo período do ano anterior
+	measure 'Atingimento % Ano Anterior' = CALCULATE([Atingimento %], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Tempo
+		lineageTag: 22863ed7-513f-45f0-ab3d-63d3dc4df2a7
+
+	/// Variação do atingimento da meta em pontos percentuais contra o ano anterior
+	measure 'Atingimento Var p.p.' = ([Atingimento %] - [Atingimento % Ano Anterior]) * 100
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 3 Tempo
+		lineageTag: 79867ac3-ad42-4e79-b747-2851bb2e3549
+
+	/// Faturamento acumulado do início do ano até a data máxima selecionada
+	measure 'Faturamento YTD' = TOTALYTD([Faturamento], dCalendario[Data])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Tempo
+		lineageTag: 1f8d0bb8-87b3-4895-a03f-970861118a83
+
+	/// Quantidade total de oportunidades registradas no funil comercial
+	measure Oportunidades = COUNTROWS(fPipeline)
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: 8eed3b0a-39ad-4b44-97fa-99443b696b18
+
+	/// Quantidade de oportunidades com qualificação concluída
+	measure 'Oportunidades Qualificadas' = CALCULATE(COUNTROWS(fPipeline), NOT ISBLANK(fPipeline[Data Qualificação]))
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: 5679d4bd-5340-43c4-b9c9-cd5d5af29256
+
+	/// Quantidade de oportunidades que avançaram para a fase de proposta comercial
+	measure 'Oportunidades em Proposta' = CALCULATE(COUNTROWS(fPipeline), NOT ISBLANK(fPipeline[Data Proposta]))
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: 5468c590-6522-4b72-8551-fd392d8bc103
+
+	/// Quantidade de oportunidades que avançaram para a fase de negociação
+	measure 'Oportunidades em Negociação' = CALCULATE(COUNTROWS(fPipeline), NOT ISBLANK(fPipeline[Data Negociação]))
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: b6b5f490-6e3c-4223-9bb3-7df816391d94
+
+	/// Quantidade de oportunidades encerradas com venda concretizada
+	measure 'Oportunidades Ganhas' = CALCULATE(COUNTROWS(fPipeline), fPipeline[Resultado] = "Ganho")
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: 94d99065-8bba-4316-b8f9-d20960a65226
+
+	/// Quantidade de oportunidades encerradas sem conversão em venda
+	measure 'Oportunidades Perdidas' = CALCULATE(COUNTROWS(fPipeline), fPipeline[Resultado] = "Perdido")
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: 3c0582c4-ca84-4107-a850-7a63424b6a60
+
+	/// Quantidade de oportunidades com negociação atualmente ativa
+	measure 'Oportunidades em Andamento' = CALCULATE(COUNTROWS(fPipeline), fPipeline[Resultado] = "Em andamento")
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: df26a959-e5ce-4729-af1e-28e4bc7cc890
+
+	/// Valor financeiro das oportunidades em andamento no funil
+	measure 'Pipeline Aberto' = CALCULATE(SUM(fPipeline[Valor]), fPipeline[Resultado] = "Em andamento")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 CRM
+		lineageTag: b4d52eb4-d18c-441e-87a8-b77669237e76
+
+	/// Valor financeiro total das oportunidades fechadas com ganho
+	measure 'Valor Ganho' = CALCULATE(SUM(fPipeline[Valor]), fPipeline[Resultado] = "Ganho")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 CRM
+		lineageTag: 92ecb51b-3b22-403d-9030-d1f21597019b
+
+	/// Taxa global de conversão de oportunidades em negócios ganhos
+	measure 'Taxa de Conversão' = DIVIDE([Oportunidades Ganhas], [Oportunidades])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 CRM
+		lineageTag: f0e9e08d-9130-46b7-95f0-1c0fb786edd0
+
+	/// Prazo médio em dias entre a criação da oportunidade e o seu fechamento ganho
+	measure 'Ciclo Médio de Venda' =
+			CALCULATE(
+				AVERAGEX(
+					FILTER(fPipeline, NOT ISBLANK(fPipeline[Data Fechamento])),
+					DATEDIFF(fPipeline[Data Criação], fPipeline[Data Fechamento], DAY)
+				),
+				fPipeline[Resultado] = "Ganho"
+			)
+		formatString: 0.0
+		displayFolder: 4 CRM
+		lineageTag: bb053af3-8d66-4b88-9918-297c06fe730c
+
+	/// Taxa de avanço de oportunidades da prospecção para a qualificação
+	measure 'Conversão Qualificação' = DIVIDE([Oportunidades Qualificadas], [Oportunidades])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 CRM
+		lineageTag: a4eaf580-9d79-45a0-bbd0-7edc9c5129e1
+
+	/// Taxa de avanço de oportunidades da qualificação para a proposta
+	measure 'Conversão Proposta' = DIVIDE([Oportunidades em Proposta], [Oportunidades Qualificadas])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 CRM
+		lineageTag: 24879fcc-636a-4c2a-a332-a47bc69bb678
+
+	/// Taxa de avanço de oportunidades da proposta para a negociação
+	measure 'Conversão Negociação' = DIVIDE([Oportunidades em Negociação], [Oportunidades em Proposta])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 CRM
+		lineageTag: 31f4a2da-5b1d-4d84-b617-50db4934b3a3
+
+	/// Taxa de conversão da negociação para o fechamento ganho
+	measure 'Conversão Fechamento' = DIVIDE([Oportunidades Ganhas], [Oportunidades em Negociação])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 CRM
+		lineageTag: c640ab38-3e1b-49fc-a7a9-3502b444d7a7
+
+	/// Contagem de oportunidades de acordo com a etapa do funil selecionada
+	measure 'Funil Oportunidades' =
+			SWITCH(
+				SELECTEDVALUE(dEtapa[Etapa]),
+				"Prospecção", [Oportunidades],
+				"Qualificação", [Oportunidades Qualificadas],
+				"Proposta", [Oportunidades em Proposta],
+				"Negociação", [Oportunidades em Negociação],
+				"Fechado ganho", [Oportunidades Ganhas],
+				BLANK()
+			)
+		formatString: #,0
+		displayFolder: 4 CRM
+		lineageTag: bdb91381-70a9-451e-9ecf-68d67c3664dd
+
+	/// Taxa de retenção de oportunidades em relação à etapa imediatamente anterior do funil
+	measure 'Funil % Etapa Anterior' =
+			SWITCH(
+				SELECTEDVALUE(dEtapa[Etapa]),
+				"Prospecção", IF(NOT ISBLANK([Oportunidades]), 1.0),
+				"Qualificação", [Conversão Qualificação],
+				"Proposta", [Conversão Proposta],
+				"Negociação", [Conversão Negociação],
+				"Fechado ganho", [Conversão Fechamento],
+				BLANK()
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 CRM
+		lineageTag: 3a070e04-61ff-4a67-9bc1-9164cc895a64
+
+	/// Investimento total em verba de marketing e canais de aquisição
+	measure Investimento = SUM(fMarketing[Investimento])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 Marketing
+		lineageTag: b5ec7c8a-2630-4144-841b-f7795b3bd3c1
+
+	/// Custo de aquisição de clientes por canal de origem
+	measure CAC =
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR Inv = [Investimento]
+			VAR Ganhas = [Oportunidades Ganhas]
+			RETURN
+				IF(
+					AnoSel = 2024 || ISBLANK(Inv) || Inv = 0,
+					BLANK(),
+					DIVIDE(Inv, Ganhas)
+				)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 Marketing
+		lineageTag: 2ca3c28b-14ee-468a-9544-acd71811ce9b
+
+	/// Lifetime Value médio dos clientes ativos calculado pela margem bruta acumulada de todo o histórico
+	measure 'LTV Médio' =
+			VAR MargemTotalHistorica =
+				CALCULATE(
+					[Margem R$],
+					ALL(dCalendario)
+				)
+			VAR ClientesHistoricos =
+				CALCULATE(
+					[Clientes Ativos],
+					ALL(dCalendario)
+				)
+			RETURN
+				DIVIDE(MargemTotalHistorica, ClientesHistoricos)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 Marketing
+		lineageTag: 453b39a4-e674-4b62-8427-5f4a199a7ff4
+
+	/// Lifetime Value médio dos clientes associados ao canal de origem via TREATAS
+	measure 'LTV por Canal' =
+			CALCULATE(
+				[LTV Médio],
+				TREATAS(VALUES(dCanal[Canal]), dClientes[Canal de Origem])
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 Marketing
+		lineageTag: b2640ab3-cd7e-4634-8106-f5cd4f0a58d1
+
+	/// Relação entre o Lifetime Value médio do canal e o seu respectivo custo de aquisição
+	measure LTV/CAC = DIVIDE([LTV por Canal], [CAC])
+		formatString: 0.0
+		displayFolder: 5 Marketing
+		lineageTag: f3ac03f3-7119-4949-a2f5-d558e4003418
+
+	/// Participação percentual do faturamento do produto no total de produtos do contexto
+	measure 'Participação Produto %' = DIVIDE([Faturamento], CALCULATE([Faturamento], ALLSELECTED(dProdutos[Produto])))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: 91acdce6-6659-4507-b5bb-b30efb4bb213
+
+	/// Percentual acumulado do faturamento dos produtos até o item atual inclusive
+	measure 'Acumulado Produto %' =
+			VAR FatAtual = [Faturamento]
+			VAR ProdAtual = SELECTEDVALUE(dProdutos[Produto])
+			VAR TabelaProdutos =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaProdutos, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR AccIncluso =
+				SUMX(
+					FILTER(
+						TabelaComVenda,
+						[Fat] > FatAtual || ([Fat] = FatAtual && dProdutos[Produto] <= ProdAtual)
+					),
+					[Fat]
+				)
+			RETURN
+				IF(
+					ISBLANK(FatAtual) || FatAtual <= 0 || ISBLANK(ProdAtual),
+					BLANK(),
+					DIVIDE(AccIncluso, TotalGeral)
+				)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: 36adbc3a-6fe0-46be-a4ba-02e320db6a53
+
+	/// Classificação Pareto do produto (A até 80%, B até 95%, C restante) baseada no faturamento acumulado anterior
+	measure 'Classe ABC Produto' =
+			VAR FatAtual = [Faturamento]
+			VAR ProdAtual = SELECTEDVALUE(dProdutos[Produto])
+			VAR TabelaProdutos =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaProdutos, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR AccAnt =
+				SUMX(
+					FILTER(
+						TabelaComVenda,
+						[Fat] > FatAtual || ([Fat] = FatAtual && dProdutos[Produto] < ProdAtual)
+					),
+					[Fat]
+				)
+			VAR PctAnt =
+				DIVIDE(AccAnt, TotalGeral)
+			RETURN
+				IF(
+					ISBLANK(FatAtual) || FatAtual <= 0 || ISBLANK(ProdAtual),
+					BLANK(),
+					IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+		displayFolder: 6 Curva ABC
+		lineageTag: a6cbeafc-a9a0-4a52-819d-96caae1776b2
+
+	/// Participação percentual do faturamento do cliente no total faturado do contexto
+	measure 'Participação Cliente %' = DIVIDE([Faturamento], CALCULATE([Faturamento], ALLSELECTED(dClientes[Cliente])))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: 2562a0d3-5b55-4aed-b7cb-6f160af38fac
+
+	/// Percentual acumulado do faturamento dos clientes até o item atual inclusive
+	measure 'Acumulado Cliente %' =
+			VAR FatAtual = [Faturamento]
+			VAR CliAtual = SELECTEDVALUE(dClientes[Cliente])
+			VAR TabelaClientes =
+				ADDCOLUMNS(
+					ALLSELECTED(dClientes[Cliente]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaClientes, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR AccIncluso =
+				SUMX(
+					FILTER(
+						TabelaComVenda,
+						[Fat] > FatAtual || ([Fat] = FatAtual && dClientes[Cliente] <= CliAtual)
+					),
+					[Fat]
+				)
+			RETURN
+				IF(
+					ISBLANK(FatAtual) || FatAtual <= 0 || ISBLANK(CliAtual),
+					BLANK(),
+					DIVIDE(AccIncluso, TotalGeral)
+				)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: 2b42ff27-1345-4c37-97e3-52e41c893fda
+
+	/// Classificação Pareto do cliente (A até 80%, B até 95%, C restante) baseada no faturamento acumulado anterior
+	measure 'Classe ABC Cliente' =
+			VAR FatAtual = [Faturamento]
+			VAR CliAtual = SELECTEDVALUE(dClientes[Cliente])
+			VAR TabelaClientes =
+				ADDCOLUMNS(
+					ALLSELECTED(dClientes[Cliente]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaClientes, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR AccAnt =
+				SUMX(
+					FILTER(
+						TabelaComVenda,
+						[Fat] > FatAtual || ([Fat] = FatAtual && dClientes[Cliente] < CliAtual)
+					),
+					[Fat]
+				)
+			VAR PctAnt =
+				DIVIDE(AccAnt, TotalGeral)
+			RETURN
+				IF(
+					ISBLANK(FatAtual) || FatAtual <= 0 || ISBLANK(CliAtual),
+					BLANK(),
+					IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+		displayFolder: 6 Curva ABC
+		lineageTag: 42b56d3e-977b-43da-8d78-c057f4815418
+
+	/// Quantidade de produtos classificados na faixa A de faturamento
+	measure 'Produtos Classe A' =
+			VAR TabelaProdutos =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaProdutos, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			RETURN
+				COUNTROWS(FILTER(TabelaClassificada, [ClasseABC] = "A"))
+		formatString: #,0
+		displayFolder: 6 Curva ABC
+		lineageTag: 21441300-d26c-453d-8e1c-f2c51b1bd50a
+
+	/// Quantidade de clientes classificados na faixa A de faturamento
+	measure 'Clientes Classe A' =
+			VAR TabelaClientes =
+				ADDCOLUMNS(
+					ALLSELECTED(dClientes[Cliente]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaClientes, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR C = dClientes[Cliente]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dClientes[Cliente] < C)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			RETURN
+				COUNTROWS(FILTER(TabelaClassificada, [ClasseABC] = "A"))
+		formatString: #,0
+		displayFolder: 6 Curva ABC
+		lineageTag: 1fb3cb4e-7c51-4b76-a9db-39ea0d666867
+
+	/// Concentração percentual do faturamento gerado pelos produtos da classe A
+	measure 'Participação Classe A Produtos %' =
+			VAR TabelaProdutos =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaProdutos, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			VAR FatA =
+				SUMX(FILTER(TabelaClassificada, [ClasseABC] = "A"), [Fat])
+			RETURN
+				DIVIDE(FatA, TotalGeral)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: 749d415d-5550-4e6a-8a70-62e6781b5476
+
+	/// Percentual do faturamento concentrado nos 5 maiores clientes
+	measure 'Participação Top 5 Clientes %' =
+			VAR TabelaClientes =
+				ADDCOLUMNS(
+					ALLSELECTED(dClientes[Cliente]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaClientes, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR Top5Fat =
+				SUMX(TOPN(5, TabelaComVenda, [Fat], DESC), [Fat])
+			RETURN
+				DIVIDE(Top5Fat, TotalGeral)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: 5b8be39c-0701-447c-b3f4-e877e8f18ff9
+
+	/// Quantidade de produtos pertencentes à classe da linha na matriz
+	measure 'Qtd Produtos Classe' =
+			VAR ClasseSel = SELECTEDVALUE(dClasse[Classe])
+			VAR TabelaProdutos =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaProdutos, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			RETURN
+				IF(
+					ISBLANK(ClasseSel),
+					BLANK(),
+					COUNTROWS(FILTER(TabelaClassificada, [ClasseABC] = ClasseSel))
+				)
+		formatString: #,0
+		displayFolder: 6 Curva ABC
+		lineageTag: 35556f6b-f3d1-4d4b-8dea-43e32fd5ee64
+
+	/// Participação percentual do faturamento da classe de produtos selecionada
+	measure 'Fat % Classe Produtos' =
+			VAR ClasseSel = SELECTEDVALUE(dClasse[Classe])
+			VAR TabelaProdutos =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaProdutos, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			VAR FatClasse =
+				SUMX(FILTER(TabelaClassificada, [ClasseABC] = ClasseSel), [Fat])
+			RETURN
+				IF(
+					ISBLANK(ClasseSel),
+					BLANK(),
+					DIVIDE(FatClasse, TotalGeral)
+				)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: bb5b0d7c-7d71-4e13-ae55-bd44df5e609d
+
+	/// Quantidade de clientes pertencentes à classe da linha na matriz
+	measure 'Qtd Clientes Classe' =
+			VAR ClasseSel = SELECTEDVALUE(dClasse[Classe])
+			VAR TabelaClientes =
+				ADDCOLUMNS(
+					ALLSELECTED(dClientes[Cliente]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaClientes, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR C = dClientes[Cliente]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dClientes[Cliente] < C)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			RETURN
+				IF(
+					ISBLANK(ClasseSel),
+					BLANK(),
+					COUNTROWS(FILTER(TabelaClassificada, [ClasseABC] = ClasseSel))
+				)
+		formatString: #,0
+		displayFolder: 6 Curva ABC
+		lineageTag: a0183ae3-bedc-4d63-be6c-959a3e024969
+
+	/// Participação percentual do faturamento da classe de clientes selecionada
+	measure 'Fat % Classe Clientes' =
+			VAR ClasseSel = SELECTEDVALUE(dClasse[Classe])
+			VAR TabelaClientes =
+				ADDCOLUMNS(
+					ALLSELECTED(dClientes[Cliente]),
+					"Fat", [Faturamento]
+				)
+			VAR TabelaComVenda =
+				FILTER(TabelaClientes, [Fat] > 0)
+			VAR TotalGeral =
+				SUMX(TabelaComVenda, [Fat])
+			VAR TabelaClassificada =
+				ADDCOLUMNS(
+					TabelaComVenda,
+					"ClasseABC",
+					VAR F = [Fat]
+					VAR C = dClientes[Cliente]
+					VAR AccAnt =
+						SUMX(
+							FILTER(TabelaComVenda, [Fat] > F || ([Fat] = F && dClientes[Cliente] < C)),
+							[Fat]
+						)
+					VAR PctAnt = DIVIDE(AccAnt, TotalGeral)
+					RETURN
+						IF(PctAnt < 0.80, "A", IF(PctAnt < 0.95, "B", "C"))
+				)
+			VAR FatClasse =
+				SUMX(FILTER(TabelaClassificada, [ClasseABC] = ClasseSel), [Fat])
+			RETURN
+				IF(
+					ISBLANK(ClasseSel),
+					BLANK(),
+					DIVIDE(FatClasse, TotalGeral)
+				)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Curva ABC
+		lineageTag: cfd0eb9d-9d44-433a-b3c1-aaf3ae235b8c
+
+	/// Média simples dos dias de cobertura de estoque para produtos com saldo positivo
+	measure 'Cobertura Média (dias)' =
+			CALCULATE(
+				AVERAGE(fEstoque[Cobertura (dias)]),
+				fEstoque[Saldo] > 0
+			)
+		formatString: 0.0
+		displayFolder: 7 Estoque
+		lineageTag: 4884d4ff-ba15-4b0d-a7e2-e7ae9787891b
+
+	/// Giro médio anual do estoque calculado sobre o mix de produtos
+	measure 'Giro Médio' = AVERAGE(fEstoque[Giro Anual])
+		formatString: 0.0
+		displayFolder: 7 Estoque
+		lineageTag: 01c31eb7-f9c2-462c-954c-38e04a46bf66
+
+	/// Quantidade de produtos classe A em situação crítica de ruptura com cobertura inferior a 7 dias
+	measure 'Itens em Ruptura' =
+			VAR Tab =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento],
+					"Cob", CALCULATE(SELECTEDVALUE(fEstoque[Cobertura (dias)])),
+					"PC", CALCULATE(SELECTEDVALUE(fEstoque[Pedido de Compra Aberto])),
+					"VMD", CALCULATE(SELECTEDVALUE(fEstoque[Venda Média Diária])),
+					"Preco", CALCULATE(SELECTEDVALUE(dProdutos[Preço de Tabela]))
+				)
+			VAR TabVenda = FILTER(Tab, [Fat] > 0)
+			VAR Total = SUMX(TabVenda, [Fat])
+			VAR TabClasse =
+				ADDCOLUMNS(
+					TabVenda,
+					"Classe",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR Acum = SUMX(FILTER(TabVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)), [Fat])
+					RETURN IF(DIVIDE(Acum, Total) < 0.80, "A", IF(DIVIDE(Acum, Total) < 0.95, "B", "C"))
+				)
+			RETURN
+				COUNTROWS(FILTER(TabClasse, [Classe] = "A" && NOT ISBLANK([Cob]) && [Cob] < 7))
+		formatString: #,0
+		displayFolder: 7 Estoque
+		lineageTag: 92fcc7a0-a438-484a-a395-11c256e3878e
+
+	/// Faturamento estimado em risco nos próximos 30 dias para os produtos classe A em ruptura
+	measure 'Venda 30d em Risco' =
+			VAR Tab =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento],
+					"Cob", CALCULATE(SELECTEDVALUE(fEstoque[Cobertura (dias)])),
+					"PC", CALCULATE(SELECTEDVALUE(fEstoque[Pedido de Compra Aberto])),
+					"VMD", CALCULATE(SELECTEDVALUE(fEstoque[Venda Média Diária])),
+					"Preco", CALCULATE(SELECTEDVALUE(dProdutos[Preço de Tabela]))
+				)
+			VAR TabVenda = FILTER(Tab, [Fat] > 0)
+			VAR Total = SUMX(TabVenda, [Fat])
+			VAR TabClasse =
+				ADDCOLUMNS(
+					TabVenda,
+					"Classe",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR Acum = SUMX(FILTER(TabVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)), [Fat])
+					RETURN IF(DIVIDE(Acum, Total) < 0.80, "A", IF(DIVIDE(Acum, Total) < 0.95, "B", "C"))
+				)
+			RETURN
+				SUMX(FILTER(TabClasse, [Classe] = "A" && NOT ISBLANK([Cob]) && [Cob] < 7), [VMD] * [Preco] * 30)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 7 Estoque
+		lineageTag: 43ed52eb-d682-4f51-b3ab-f4651d4e9a7a
+
+	/// Quantidade de produtos classe A em ruptura que não possuem pedido de compra aberto
+	measure 'Itens sem Pedido de Compra' =
+			VAR Tab =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento],
+					"Cob", CALCULATE(SELECTEDVALUE(fEstoque[Cobertura (dias)])),
+					"PC", CALCULATE(SELECTEDVALUE(fEstoque[Pedido de Compra Aberto])),
+					"VMD", CALCULATE(SELECTEDVALUE(fEstoque[Venda Média Diária])),
+					"Preco", CALCULATE(SELECTEDVALUE(dProdutos[Preço de Tabela]))
+				)
+			VAR TabVenda = FILTER(Tab, [Fat] > 0)
+			VAR Total = SUMX(TabVenda, [Fat])
+			VAR TabClasse =
+				ADDCOLUMNS(
+					TabVenda,
+					"Classe",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR Acum = SUMX(FILTER(TabVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)), [Fat])
+					RETURN IF(DIVIDE(Acum, Total) < 0.80, "A", IF(DIVIDE(Acum, Total) < 0.95, "B", "C"))
+				)
+			RETURN
+				COUNTROWS(FILTER(TabClasse, [Classe] = "A" && NOT ISBLANK([Cob]) && [Cob] < 7 && [PC] = "não"))
+		formatString: #,0
+		displayFolder: 7 Estoque
+		lineageTag: d88df958-573b-41b6-aded-955ab5e95494
+
+	/// Quantidade de produtos classe C com estoque excedente acima de 120 dias de cobertura
+	measure 'Itens em Excesso' =
+			VAR Tab =
+				ADDCOLUMNS(
+					ALLSELECTED(dProdutos[Produto]),
+					"Fat", [Faturamento],
+					"Cob", CALCULATE(SELECTEDVALUE(fEstoque[Cobertura (dias)])),
+					"PC", CALCULATE(SELECTEDVALUE(fEstoque[Pedido de Compra Aberto])),
+					"VMD", CALCULATE(SELECTEDVALUE(fEstoque[Venda Média Diária])),
+					"Preco", CALCULATE(SELECTEDVALUE(dProdutos[Preço de Tabela]))
+				)
+			VAR TabVenda = FILTER(Tab, [Fat] > 0)
+			VAR Total = SUMX(TabVenda, [Fat])
+			VAR TabClasse =
+				ADDCOLUMNS(
+					TabVenda,
+					"Classe",
+					VAR F = [Fat]
+					VAR P = dProdutos[Produto]
+					VAR Acum = SUMX(FILTER(TabVenda, [Fat] > F || ([Fat] = F && dProdutos[Produto] < P)), [Fat])
+					RETURN IF(DIVIDE(Acum, Total) < 0.80, "A", IF(DIVIDE(Acum, Total) < 0.95, "B", "C"))
+				)
+			RETURN
+				COUNTROWS(FILTER(TabClasse, [Classe] = "C" && NOT ISBLANK([Cob]) && [Cob] > 120))
+		formatString: #,0
+		displayFolder: 7 Estoque
+		lineageTag: a58904e7-1872-4fc2-880d-3f699585b2fc
+
+	/// Situação de alerta de estoque do produto (Ruptura para classe A < 7d ou Excesso para classe C > 120d)
+	measure 'Alerta Situação' =
+			VAR Classe = [Classe ABC Produto]
+			VAR Cob = CALCULATE(SELECTEDVALUE(fEstoque[Cobertura (dias)]))
+			RETURN
+				SWITCH(
+					TRUE(),
+					ISBLANK(Cob) || ISBLANK(Classe), BLANK(),
+					Classe = "A" && Cob < 7, "Ruptura",
+					Classe = "C" && Cob > 120, "Excesso",
+					BLANK()
+				)
+		displayFolder: 7 Estoque
+		lineageTag: 18e117a4-db7c-4790-b200-32ee33da32a1
+
+	/// Classe ABC do produto quando em situação de alerta
+	measure 'Alerta Classe' =
+			VAR Situacao = [Alerta Situação]
+			RETURN
+				IF(NOT ISBLANK(Situacao), [Classe ABC Produto])
+		displayFolder: 7 Estoque
+		lineageTag: bc2c5ef3-1d99-476a-97ee-b8a2d791676d
+
+	/// Saldo físico de estoque do produto quando em situação de alerta
+	measure 'Alerta Saldo' =
+			VAR Situacao = [Alerta Situação]
+			RETURN
+				IF(NOT ISBLANK(Situacao), CALCULATE(SUM(fEstoque[Saldo])))
+		formatString: #,0
+		displayFolder: 7 Estoque
+		lineageTag: aabfff11-1648-427c-b66d-979501b86d73
+
+	/// Dias de cobertura do produto quando em situação de alerta
+	measure 'Alerta Cobertura' =
+			VAR Situacao = [Alerta Situação]
+			RETURN
+				IF(NOT ISBLANK(Situacao), CALCULATE(SELECTEDVALUE(fEstoque[Cobertura (dias)])))
+		formatString: 0.0
+		displayFolder: 7 Estoque
+		lineageTag: d2e71f09-3936-4110-991c-e9ec76fd68ea
+
+	/// Título executivo dinâmico da página de visão comercial com indicadores-chave
+	measure 'Título Dashboard' =
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano], "2024–2025")
+			VAR FatMi = FORMAT(DIVIDE([Faturamento], 1000000), "#,0.0")
+			VAR AtingFmt = FORMAT([Atingimento %], "0.0%")
+			VAR ConvFmt = FORMAT([Taxa de Conversão], "0.0%")
+			RETURN
+				AnoSel & " — R$ " & FatMi & " mi faturados, " & AtingFmt & " da meta e " & ConvFmt & " de conversão"
+		displayFolder: 8 Textos
+		lineageTag: e475fe34-35e9-4914-9f0e-b0596956171a
+
+	/// Título dinâmico da página de Curva ABC e Estoque com o total de produtos classe A
+	measure 'Título ABC' =
+			VAR N = [Produtos Classe A]
+			VAR NFmt = IF(ISBLANK(N), "—", FORMAT(N, "#,0"))
+			RETURN
+				"Curva ABC e estoque — " & NFmt & " produtos concentram 80% do faturamento"
+		displayFolder: 8 Textos
+		lineageTag: 1eb4d134-5cfb-4b48-b37f-17ebe9ece51d
+
+	/// Data da última venda disponível na base de dados
+	measure 'Data Atualização' = "Dados até " & FORMAT(MAX(dCalendario[Data]), "dd/mm/yyyy")
+		displayFolder: 8 Textos
+		lineageTag: e8e35110-745a-4b84-a021-5972b7edbe71
+
+	/// Card HTML de KPI do Faturamento com valor em mi/mil, chip YoY, minigráfico e alertas
+	measure 'Card Faturamento' =
+			VAR BaseVal = [Faturamento]
+			VAR VAbs = ABS(BaseVal)
+			VAR ValorFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(BaseVal), "—",
+					VAbs >= 1000000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000000), "#,0.0") & " mi",
+					VAbs >= 1000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(BaseVal, "#,0")
+				)
+			VAR VarYoY = [Faturamento YoY %]
+			VAR ChipClasse = IF(VarYoY >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarYoY >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarYoY), "—", ChipSinal & FORMAT(ABS(VarYoY), "0.0%"))
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Faturamento],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR FatQ1 = CALCULATE([Faturamento], ALL(dCalendario[Trimestre], dCalendario[Mês], dCalendario[Mês Número], dCalendario[Data]), dCalendario[Trimestre] = 1)
+			VAR FatQ2 = CALCULATE([Faturamento], ALL(dCalendario[Trimestre], dCalendario[Mês], dCalendario[Mês Número], dCalendario[Data]), dCalendario[Trimestre] = 2)
+			VAR FatQ3 = CALCULATE([Faturamento], ALL(dCalendario[Trimestre], dCalendario[Mês], dCalendario[Mês Número], dCalendario[Data]), dCalendario[Trimestre] = 3)
+			VAR FatQ4 = CALCULATE([Faturamento], ALL(dCalendario[Trimestre], dCalendario[Mês], dCalendario[Mês Número], dCalendario[Data]), dCalendario[Trimestre] = 4)
+			VAR IsQ4Melhor = (FatQ4 > FatQ1 && FatQ4 > FatQ2 && FatQ4 > FatQ3)
+			VAR MargemVal = [Margem R$]
+			VAR MargemFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(MargemVal), "—",
+					ABS(MargemVal) >= 1000000, "R$ " & FORMAT(DIVIDE(MargemVal, 1000000), "#,0.0") & " mi",
+					ABS(MargemVal) >= 1000, "R$ " & FORMAT(DIVIDE(MargemVal, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(MargemVal, "#,0")
+				)
+			VAR ContextoTxt = IF(IsQ4Melhor, "Q4 é o melhor trimestre da série", "margem " & MargemFmt)
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(VarYoY), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem base comparativa</div>",
+					VarYoY >= 0, "<div class='kpi-alerta-texto kpi-aviso-good'>▲ faturamento em alta vs ano anterior</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-warn'>▼ faturamento em queda vs ano anterior</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>FATURAMENTO</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>FATURAMENTO</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 4dfb6ddd-2095-4e2b-87e7-fd83de3500fb
+
+	/// Card HTML de KPI da Margem com percentual, chip em p.p., minigráfico e alerta de desconto elevado
+	measure 'Card Margem' =
+			VAR BaseVal = [Margem %]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "0.0%"))
+			VAR VarPP = [Margem Var p.p.]
+			VAR ChipClasse = IF(VarPP >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarPP >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarPP), "—", ChipSinal & FORMAT(ABS(VarPP), "0.0") & " p.p.")
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Margem %],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR MargemVal = [Margem R$]
+			VAR MargemFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(MargemVal), "—",
+					ABS(MargemVal) >= 1000000, "R$ " & FORMAT(DIVIDE(MargemVal, 1000000), "#,0.0") & " mi",
+					ABS(MargemVal) >= 1000, "R$ " & FORMAT(DIVIDE(MargemVal, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(MargemVal, "#,0")
+				)
+			VAR ContextoTxt = "margem bruta " & MargemFmt
+			VAR Desc = [Desconto %]
+			VAR AlertaHtml =
+				IF(
+					Desc > 0.08,
+					"<div class='kpi-alerta-texto kpi-aviso-neg'>! desconto elevado em " & FORMAT(Desc, "0.0%") & "</div>",
+					IF(
+						ISBLANK(VarPP),
+						"<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem base comparativa</div>",
+						IF(
+							VarPP >= 0,
+							"<div class='kpi-alerta-texto kpi-aviso-good'>■ margem sob controle</div>",
+							"<div class='kpi-alerta-texto kpi-aviso-warn'>▼ margem em queda vs ano anterior</div>"
+						)
+					)
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>MARGEM BRUTA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>MARGEM BRUTA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 425d0737-6a43-40e9-8d84-3c64d62f5cf0
+
+	/// Card HTML de KPI do Ticket Médio com valor inteiro, chip de variação %, total de pedidos e minigráfico
+	measure 'Card Ticket Médio' =
+			VAR BaseVal = [Ticket Médio]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", "R$ " & FORMAT(BaseVal, "#,0"))
+			VAR VarPct = [Ticket Médio Var %]
+			VAR ChipClasse = IF(VarPct >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarPct >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarPct), "—", ChipSinal & FORMAT(ABS(VarPct), "0.0%"))
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Ticket Médio],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR QtdPeds = [Pedidos]
+			VAR ContextoTxt = FORMAT(QtdPeds, "#,0") & " pedidos no período"
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(VarPct), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem base comparativa</div>",
+					VarPct >= 0, "<div class='kpi-alerta-texto kpi-aviso-good'>▲ ticket médio em expansão</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-warn'>▼ ticket médio abaixo do ano anterior</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>TICKET MÉDIO</span></div><span class='kpi-origem'>Vendas</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>TICKET MÉDIO</span></div><span class='kpi-origem'>Vendas</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 841c1fc3-0072-4f8c-85cc-1f86b516c127
+
+	/// Card HTML de KPI do Atingimento da Meta com valor %, chip em p.p., meta monetária e alerta da regional mais fraca
+	measure 'Card Atingimento' =
+			VAR BaseVal = [Atingimento %]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "0.0%"))
+			VAR VarPP = [Atingimento Var p.p.]
+			VAR ChipClasse = IF(VarPP >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarPP >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarPP), "—", ChipSinal & FORMAT(ABS(VarPP), "0.0") & " p.p.")
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Atingimento %],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR MetaVal = [Meta]
+			VAR MetaFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(MetaVal), "—",
+					ABS(MetaVal) >= 1000000, "R$ " & FORMAT(DIVIDE(MetaVal, 1000000), "#,0.0") & " mi",
+					ABS(MetaVal) >= 1000, "R$ " & FORMAT(DIVIDE(MetaVal, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(MetaVal, "#,0")
+				)
+			VAR ContextoTxt = "meta de " & MetaFmt
+			VAR TabelaRegionais =
+				ADDCOLUMNS(
+					ALLSELECTED(dVendedores[Regional]),
+					"AtingReg", [Atingimento %]
+				)
+			VAR MenorAting = MINX(FILTER(TabelaRegionais, NOT ISBLANK([AtingReg])), [AtingReg])
+			VAR PiorRegional =
+				SELECTCOLUMNS(
+					TOPN(1, FILTER(TabelaRegionais, NOT ISBLANK([AtingReg])), [AtingReg], ASC),
+					"Reg", dVendedores[Regional]
+				)
+			VAR NomeRegional = MINX(PiorRegional, [Reg])
+			VAR AlertaHtml =
+				IF(
+					NOT ISBLANK(NomeRegional) && MenorAting < 0.90,
+					"<div class='kpi-alerta-texto kpi-aviso-neg'>! " & NomeRegional & " em " & FORMAT(MenorAting, "0.0%") & " da meta</div>",
+					IF(
+						BaseVal >= 1.0,
+						"<div class='kpi-alerta-texto kpi-aviso-good'>■ meta superada no período</div>",
+						"<div class='kpi-alerta-texto kpi-aviso-warn'>■ atingimento próximo da meta</div>"
+					)
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>ATINGIMENTO META</span></div><span class='kpi-origem'>Metas</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>ATINGIMENTO META</span></div><span class='kpi-origem'>Metas</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: a8454704-4e98-4e9a-9e81-d10bd149d5e1
+
+	/// Card HTML de KPI da Taxa de Conversão do Funil com leads convertidos e alerta do gargalo entre etapas
+	measure 'Card Conversão' =
+			VAR BaseVal = [Taxa de Conversão]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "0.0%"))
+			VAR ConvAnt = CALCULATE([Taxa de Conversão], SAMEPERIODLASTYEAR(dCalendario[Data]))
+			VAR VarPP = IF(NOT ISBLANK(ConvAnt), ([Taxa de Conversão] - ConvAnt) * 100)
+			VAR ChipClasse = IF(VarPP >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarPP >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarPP), "—", ChipSinal & FORMAT(ABS(VarPP), "0.0") & " p.p.")
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Taxa de Conversão],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR Ganhas = [Oportunidades Ganhas]
+			VAR Leads = [Oportunidades]
+			VAR ContextoTxt = FORMAT(Ganhas, "#,0") & " ganhas de " & FORMAT(Leads, "#,0") & " leads"
+			VAR C_Qual = [Conversão Qualificação]
+			VAR C_Prop = [Conversão Proposta]
+			VAR C_Neg  = [Conversão Negociação]
+			VAR C_Fech = [Conversão Fechamento]
+			VAR MenorTaxa = MIN(MIN(C_Qual, C_Prop), MIN(C_Neg, C_Fech))
+			VAR EtapaGargalo =
+				SWITCH(
+					MenorTaxa,
+					C_Neg, "Proposta → Negociação",
+					C_Prop, "Qualificação → Proposta",
+					C_Qual, "Prospecção → Qualificação",
+					C_Fech, "Negociação → Fechamento",
+					"Proposta → Negociação"
+				)
+			VAR AlertaHtml =
+				IF(
+					EtapaGargalo = "Proposta → Negociação",
+					"<div class='kpi-alerta-texto kpi-aviso-neg'>! gargalo entre Proposta e Negociação</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-warn'>! menor conversão: " & EtapaGargalo & "</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>CONVERSÃO FUNIL</span></div><span class='kpi-origem'>CRM</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>CONVERSÃO FUNIL</span></div><span class='kpi-origem'>CRM</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 449f5302-6da9-4ad4-bb61-a524240436a9
+
+	/// Card HTML de KPI dos Produtos Classe A com contagem de itens, % do catálogo e receita gerada
+	measure 'Card Produtos A' =
+			VAR BaseVal = [Produtos Classe A]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "#,0") & " itens")
+			VAR TotalCatalogo = CALCULATE(DISTINCTCOUNT(dProdutos[ID Produto]), ALLSELECTED(dProdutos))
+			VAR PctCatalogo = DIVIDE(BaseVal, TotalCatalogo)
+			VAR ChipClasse = "kpi-chip kpi-bom"
+			VAR ChipTexto = IF(ISBLANK(PctCatalogo), "—", FORMAT(PctCatalogo, "0.0%"))
+			VAR ChipLab = "do catálogo"
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Faturamento],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR PctFatA = [Participação Classe A Produtos %]
+			VAR ContextoTxt = "geram " & FORMAT(PctFatA, "0.0%") & " do faturamento"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-good'>■ alta concentração no mix de produtos</div>"
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>PRODUTOS CLASSE A</span></div><span class='kpi-origem'>Curva ABC</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>PRODUTOS CLASSE A</span></div><span class='kpi-origem'>Curva ABC</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 73b1708e-c567-47df-b6a8-eebd4721c5a7
+
+	/// Card HTML de KPI dos Clientes Classe A com contagem de parceiros, % da carteira e concentração top 5
+	measure 'Card Clientes A' =
+			VAR BaseVal = [Clientes Classe A]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "#,0") & " clientes")
+			VAR TotalCarteira = CALCULATE(DISTINCTCOUNT(dClientes[ID Cliente]), ALLSELECTED(dClientes))
+			VAR PctCarteira = DIVIDE(BaseVal, TotalCarteira)
+			VAR ChipClasse = "kpi-chip kpi-bom"
+			VAR ChipTexto = IF(ISBLANK(PctCarteira), "—", FORMAT(PctCarteira, "0.0%"))
+			VAR ChipLab = "da carteira"
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Faturamento],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR Top5 = [Participação Top 5 Clientes %]
+			VAR ContextoTxt = "top 5 = " & FORMAT(Top5, "0.0%") & " das vendas"
+			VAR AlertaHtml = "<div class='kpi-alerta-texto kpi-aviso-warn'>! concentração relevante nos maiores clientes</div>"
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>CLIENTES CLASSE A</span></div><span class='kpi-origem'>Curva ABC</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>CLIENTES CLASSE A</span></div><span class='kpi-origem'>Curva ABC</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: d7809df6-4380-4d97-be6a-1bff1547e47d
+
+	/// Card HTML de KPI da Cobertura de Estoque com dias médios, giro anual e faixa de meta recomendada
+	measure 'Card Cobertura' =
+			VAR BaseVal = [Cobertura Média (dias)]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "0.0") & " dias")
+			VAR Giro = [Giro Médio]
+			VAR ChipClasse = "kpi-chip kpi-bom"
+			VAR ChipTexto = IF(ISBLANK(Giro), "—", FORMAT(Giro, "0.0") & "×")
+			VAR ChipLab = "giro ao ano"
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Faturamento],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR ContextoTxt = "giro de " & FORMAT(Giro, "0.0") & "× ao ano"
+			VAR AlertaHtml =
+				IF(
+					BaseVal >= 30 && BaseVal <= 60,
+					"<div class='kpi-alerta-texto kpi-aviso-good'>■ dentro da meta (30 a 60 dias)</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-warn'>! fora da faixa recomendada (30–60 dias)</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>COBERTURA MÉDIA</span></div><span class='kpi-origem'>Estoque</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>COBERTURA MÉDIA</span></div><span class='kpi-origem'>Estoque</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 5d4208c0-7475-4b10-9708-2ca8dba89786
+
+	/// Card HTML de KPI do Risco de Ruptura em alerta vermelho com venda em risco e itens sem pedido aberto
+	measure 'Card Ruptura' =
+			VAR BaseVal = [Itens em Ruptura]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "#,0") & " itens")
+			VAR ChipClasse = "kpi-chip kpi-ruim"
+			VAR ChipTexto = "Classe A"
+			VAR ChipLab = "cobertura < 7d"
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Faturamento],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR VendaRisco = [Venda 30d em Risco]
+			VAR VendaRiscoFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(VendaRisco), "—",
+					ABS(VendaRisco) >= 1000000, "R$ " & FORMAT(DIVIDE(VendaRisco, 1000000), "#,0.0") & " mi",
+					ABS(VendaRisco) >= 1000, "R$ " & FORMAT(DIVIDE(VendaRisco, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(VendaRisco, "#,0")
+				)
+			VAR ContextoTxt = VendaRiscoFmt & " de venda em risco (30d)"
+			VAR SemPedido = [Itens sem Pedido de Compra]
+			VAR AlertaHtml =
+				IF(
+					SemPedido > 0,
+					"<div class='kpi-alerta-texto kpi-aviso-neg'>! " & SemPedido & " itens sem pedido de compra aberto</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-good'>■ todos os itens com pedido aberto</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>RISCO DE RUPTURA</span></div><span class='kpi-origem'>Estoque</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>RISCO DE RUPTURA</span></div><span class='kpi-origem'>Estoque</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 9 HTML
+		lineageTag: 9ac378ba-d8f8-43cc-87a9-1070e14c5d73
+
+	/// Barra lateral completa em HTML Content (272x1080 px) com logo, navegação de páginas (página 1 ativa), seções e rodapé
+	measure 'Barra Lateral HTML' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+				"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>V</div><div class='side-logo-text'><span class='side-logo-nome'>Vértice</span><span class='side-logo-sub'>Distribuidora fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item side-item-ativo' style='top:116px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão comercial</span></div><div class='side-item' style='top:164px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Curva ABC e Estoque</span></div><div class='side-sec-filtros'>FILTROS</div><div class='side-label-filtro' style='top:258px;'>ANO</div><div class='side-label-filtro' style='top:332px;'>MÊS</div><div class='side-label-filtro' style='top:406px;'>REGIONAL</div><div class='side-label-filtro' style='top:480px;'>VENDEDOR</div><div class='side-btn-limpar' style='top:562px;'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Empresa fictícia · dados sintéticos</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 9 HTML
+		lineageTag: 20b59d7b-c1cb-4381-816e-479e424d1200
+
+	/// Barra lateral completa em HTML Content (272x1080 px) com página 2 ativa (Curva ABC e Estoque)
+	measure 'Barra Lateral HTML Pág2' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+				"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>V</div><div class='side-logo-text'><span class='side-logo-nome'>Vértice</span><span class='side-logo-sub'>Distribuidora fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item' style='top:116px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão comercial</span></div><div class='side-item side-item-ativo' style='top:164px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>Curva ABC e Estoque</span></div><div class='side-sec-filtros'>FILTROS</div><div class='side-label-filtro' style='top:258px;'>ANO</div><div class='side-label-filtro' style='top:332px;'>MÊS</div><div class='side-label-filtro' style='top:406px;'>REGIONAL</div><div class='side-label-filtro' style='top:480px;'>VENDEDOR</div><div class='side-btn-limpar' style='top:562px;'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Empresa fictícia · dados sintéticos</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 9 HTML
+		lineageTag: b7ed0a09-f405-4236-971b-47c593fdfe88
+
+	/// Trilho estreito retrátil em HTML Content (64x1080 px) com botão expandir, ícones de páginas e contador de filtros ativos
+	measure 'Trilho HTML' =
+			VAR F_Ano = IF(ISFILTERED(dCalendario[Ano]), 1, 0)
+			VAR F_Mes = IF(ISFILTERED(dCalendario[Mês]) || ISFILTERED(dCalendario[Mês Número]), 1, 0)
+			VAR F_Reg = IF(ISFILTERED(dVendedores[Regional]), 1, 0)
+			VAR F_Vend = IF(ISFILTERED(dVendedores[Vendedor]), 1, 0)
+			VAR QtdFiltros = F_Ano + F_Mes + F_Reg + F_Vend
+			VAR BadgeHtml = IF(QtdFiltros > 0, "<span class='trilho-badge'>" & QtdFiltros & "</span>", "")
+			RETURN
+				"<div class='trilho-container'><div class='trilho-btn-expandir'><div class='side-btn-icon'><div class='side-btn-div-dir'></div><span class='side-btn-arrow-dir'>›</span></div></div><div class='trilho-item trilho-item-ativo' style='top:116px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:164px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:228px;'><div class='trilho-icon-funil'><span class='funil-l1'></span><span class='funil-l2'></span><span class='funil-l3'></span></div>" & BadgeHtml & "</div><div class='trilho-item trilho-btn-limpar' style='top:280px;'><span class='trilho-icon-limpar'>⟲</span></div></div>"
+		displayFolder: 9 HTML
+		lineageTag: 7558a2fc-9acc-41e2-a713-a9a4e68a1e01
+
+	/// Cabeçalho superior fino em HTML Content (1856x60 px) para estado recolhido, com logo e chips dinâmicos de filtros
+	measure 'Cabeçalho HTML' =
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR AnoAtivo = NOT ISBLANK(AnoSel)
+			VAR AnoTxt = IF(AnoAtivo, "Ano: " & AnoSel, "Ano: todos")
+			VAR AnoClasse = IF(AnoAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR MesSel = SELECTEDVALUE(dCalendario[Mês])
+			VAR MesAtivo = NOT ISBLANK(MesSel)
+			VAR MesTxt = IF(MesAtivo, "Mês: " & MesSel, "Mês: todos")
+			VAR MesClasse = IF(MesAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR RegSel = SELECTEDVALUE(dVendedores[Regional])
+			VAR RegAtivo = NOT ISBLANK(RegSel)
+			VAR RegTxt = IF(RegAtivo, "Regional: " & RegSel, "Regional: todas")
+			VAR RegClasse = IF(RegAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR VendSel = SELECTEDVALUE(dVendedores[Vendedor])
+			VAR VendAtivo = NOT ISBLANK(VendSel)
+			VAR VendTxt = IF(VendAtivo, "Vendedor: " & VendSel, "Vendedor: todos")
+			VAR VendClasse = IF(VendAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR DataTexto = [Data Atualização]
+			RETURN
+				"<div class='header-container'><div class='header-logo'><div class='header-logo-icon'>V</div><div class='header-logo-text'><span class='header-logo-nome'>Vértice</span><span class='header-logo-sub'>Distribuidora fictícia</span></div></div><div class='header-espaco-vazio'></div><div class='header-chips'><span class='" & AnoClasse & "'>" & AnoTxt & "</span><span class='" & MesClasse & "'>" & MesTxt & "</span><span class='" & RegClasse & "'>" & RegTxt & "</span><span class='" & VendClasse & "'>" & VendTxt & "</span><span class='header-data'>" & DataTexto & "</span></div></div>"
+		displayFolder: 9 HTML
+		lineageTag: b542d432-71e0-4f3e-a219-871e2fe17754
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+					Fonte = Table.RemoveColumns(#table(type table [Coluna = text], {}), {"Coluna"})
+				in
+					Fonte
+
+	annotation PBI_ResultType = Table
+

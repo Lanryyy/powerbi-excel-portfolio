@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "dreorcadorealizado2",
+  "displayName": "DRE e Orçado × Realizado",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0D1524'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "77886c3d7a2ab8630e8e",
+      "target": "93a62404836841d7e154",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77886c3d7a2ab8630e8e",
+      "target": "9cf376eff80c9c216ec7",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77886c3d7a2ab8630e8e",
+      "target": "f68edf45e2260b6a421e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77886c3d7a2ab8630e8e",
+      "target": "0308def61997e3c855fd",
+      "type": "DataFilter"
+    },
+    {
+      "source": "77886c3d7a2ab8630e8e",
+      "target": "e721f57016b16b1e592c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "0308def61997e3c855fd",
+      "target": "93a62404836841d7e154",
+      "type": "DataFilter"
+    },
+    {
+      "source": "0308def61997e3c855fd",
+      "target": "9cf376eff80c9c216ec7",
+      "type": "DataFilter"
+    },
+    {
+      "source": "0308def61997e3c855fd",
+      "target": "f68edf45e2260b6a421e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "0308def61997e3c855fd",
+      "target": "77886c3d7a2ab8630e8e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "0308def61997e3c855fd",
+      "target": "e721f57016b16b1e592c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e721f57016b16b1e592c",
+      "target": "93a62404836841d7e154",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e721f57016b16b1e592c",
+      "target": "9cf376eff80c9c216ec7",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e721f57016b16b1e592c",
+      "target": "f68edf45e2260b6a421e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e721f57016b16b1e592c",
+      "target": "77886c3d7a2ab8630e8e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e721f57016b16b1e592c",
+      "target": "0308def61997e3c855fd",
+      "type": "DataFilter"
+    }
+  ]
+}

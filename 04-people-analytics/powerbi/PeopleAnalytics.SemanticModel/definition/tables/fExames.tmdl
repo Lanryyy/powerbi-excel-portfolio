@@ -1,0 +1,60 @@
+table fExames
+	lineageTag: 10222c2c-9f53-5fcd-a21b-9861cfa58058
+
+	column 'ID Exame'
+		dataType: int64
+		isHidden
+		lineageTag: e69eb21f-3b63-5bb9-966d-5d1e4aa0977d
+		summarizeBy: none
+		sourceColumn: ID Exame
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: b8e9f2a4-02a8-5209-b1f8-7edc4cb90f28
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: 8c460635-f635-508a-9322-c24096d2889f
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column 'Tipo Exame'
+		dataType: string
+		lineageTag: 54cdf92b-a41a-5c08-97ad-727f032f56a7
+		summarizeBy: none
+		sourceColumn: Tipo Exame
+
+	column 'Data Exame'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: f109a23a-4f09-579c-a95e-306c1f4e27f8
+		summarizeBy: none
+		sourceColumn: Data Exame
+
+	column 'Data Validade'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 370fe5a9-1a0d-5d44-906b-7ec07b37927b
+		summarizeBy: none
+		sourceColumn: Data Validade
+
+	column Situação
+		dataType: string
+		lineageTag: 42072341-dac2-52fd-8e95-84fe7cdbd7f2
+		summarizeBy: none
+		sourceColumn: Situação
+
+	partition fExames = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fExames.csv"), [Delimiter = ";", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_exame", Int64.Type}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"tipo_exame", type text}, {"data_exame", type date}, {"data_validade", type date}, {"situacao", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_exame", "ID Exame"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"tipo_exame", "Tipo Exame"}, {"data_exame", "Data Exame"}, {"data_validade", "Data Validade"}, {"situacao", "Situação"}})
+					in
+						Renomeado

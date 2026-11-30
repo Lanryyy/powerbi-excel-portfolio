@@ -1,0 +1,37 @@
+﻿id_centro_custo;centro_custo;tipo_centro;id_filial;id_empresa;gestor_nome
+CC001;Contrato Shopping Leste;Contrato;FIL01;EMP01;Marcos Tavares
+CC002;Contrato Hospital Central;Contrato;FIL01;EMP01;Marcos Tavares
+CC003;Contrato Torre Paulista;Contrato;FIL01;EMP01;Renato Queiroz
+CC004;Contrato Parque Logístico Sul;Contrato;FIL01;EMP02;Renato Queiroz
+CC005;Contrato Campus Barra Funda;Contrato;FIL01;EMP01;Cláudia Borges
+CC006;Contrato Condomínio Pinheiros;Contrato;FIL01;EMP01;Cláudia Borges
+CC007;Contrato Manutenção Industrial;Contrato;FIL01;EMP02;Eduardo Nóbrega
+CC008;Contrato Centro Empresarial Vila;Contrato;FIL01;EMP01;Eduardo Nóbrega
+CC009;Contrato Limpeza Campinas;Contrato;FIL02;EMP01;Sérgio Fonseca
+CC010;Contrato Polo Tecnológico;Contrato;FIL02;EMP02;Sérgio Fonseca
+CC011;Contrato Distrito Viracopos;Contrato;FIL02;EMP01;Bianca Ribeiro
+CC012;Contrato Residencial Taquaral;Contrato;FIL02;EMP01;Bianca Ribeiro
+CC013;Contrato Atacado Anhanguera;Contrato;FIL02;EMP02;Sérgio Fonseca
+CC014;Contrato Centro Cívico;Contrato;FIL03;EMP01;Andréia Macedo
+CC015;Contrato Parque Industrial CIC;Contrato;FIL03;EMP02;Andréia Macedo
+CC016;Contrato Terminal Batel;Contrato;FIL03;EMP01;Henrique Leal
+CC017;Contrato Hospital Araucária;Contrato;FIL03;EMP01;Henrique Leal
+CC018;Contrato Condomínio Ecoville;Contrato;FIL03;EMP01;Andréia Macedo
+CC019;Contrato Savassi Mall;Contrato;FIL04;EMP01;Fabiana Prado
+CC020;Contrato Complexo Pampulha;Contrato;FIL04;EMP01;Fabiana Prado
+CC021;Contrato Manutenção Contagem;Contrato;FIL04;EMP02;Gustavo Salles
+CC022;Contrato Clínica Lourdes;Contrato;FIL04;EMP01;Gustavo Salles
+CC023;Contrato Shopping Boa Viagem;Contrato;FIL05;EMP01;Tiago Bezerra
+CC024;Contrato Porto Suape Logística;Contrato;FIL05;EMP02;Tiago Bezerra
+CC025;Contrato Hospital Recife Norte;Contrato;FIL05;EMP01;Lívia Cavalcanti
+CC026;Contrato Empresarial Derby;Contrato;FIL05;EMP01;Lívia Cavalcanti
+CC027;Contrato Complexo Moinhos;Contrato;FIL06;EMP01;Rodrigo Farias
+CC028;Contrato Distrito Guaíba;Contrato;FIL06;EMP02;Rodrigo Farias
+CC029;Contrato Shopping Zona Norte;Contrato;FIL06;EMP01;Camila Peixoto
+CC030;Contrato Manutenção Canoas;Contrato;FIL06;EMP02;Camila Peixoto
+CC031;Recursos Humanos;Apoio;FIL01;EMP01;Daniela Pacheco
+CC032;Departamento Pessoal;Apoio;FIL01;EMP01;Daniela Pacheco
+CC033;Financeiro;Apoio;FIL01;EMP01;Roberto Aguiar
+CC034;Comercial;Apoio;FIL01;EMP01;Helena Viana
+CC035;Diretoria;Apoio;FIL01;EMP01;Diretoria Executiva
+CC036;SESMT;Apoio;FIL02;EMP02;Paulo Rezende

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="760" height="290" rx="8" fill="#FFFFFF" stroke="#E2E7EF" stroke-width="1"/>
+<text x="20.0" y="26.0" font-size="13" font-weight="700" fill="#111A2E" text-anchor="start">Curva ABC de clientes e concentração nos 5 maiores compradores (2025)</text>
+<line x1="336" y1="46" x2="336" y2="272" stroke="#E2E7EF" stroke-width="1"/>
+<text x="20.0" y="52.0" font-size="11" font-weight="600" fill="#4B5A72" text-anchor="start">Distribuição ABC (300 clientes ativos)</text>
+<text x="354.0" y="52.0" font-size="11" font-weight="600" fill="#4B5A72" text-anchor="start">Top 5 clientes concentram 31,0% do faturamento</text>
+<text x="20.0" y="88.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Classe A (40 clientes · 13,3% da base)</text>
+<text x="316.0" y="88.0" font-size="10" font-weight="600" fill="#4B5A72" text-anchor="end">80,18% · R$ 25,98 mi</text>
+<rect x="20" y="96" width="296" height="16" rx="4" fill="#F4F6FA"/>
+<rect x="20" y="96" width="237.3" height="16" rx="4" fill="#4453D3"/>
+<text x="20.0" y="150.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Classe B (77 clientes · 25,7% da base)</text>
+<text x="316.0" y="150.0" font-size="10" font-weight="600" fill="#4B5A72" text-anchor="end">14,83% · R$ 4,80 mi</text>
+<rect x="20" y="158" width="296" height="16" rx="4" fill="#F4F6FA"/>
+<rect x="20" y="158" width="43.9" height="16" rx="4" fill="#A8B1F0"/>
+<text x="20.0" y="212.0" font-size="10.5" font-weight="700" fill="#111A2E" text-anchor="start">Classe C (183 clientes · 61,0% da base)</text>
+<text x="316.0" y="212.0" font-size="10" font-weight="600" fill="#4B5A72" text-anchor="end">5,00% · R$ 1,62 mi</text>
+<rect x="20" y="220" width="296" height="16" rx="4" fill="#F4F6FA"/>
+<rect x="20" y="220" width="14.8" height="16" rx="4" fill="#8A97AB"/>
+<text x="354.0" y="87.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="start">1. Mercadinho Oásis Me</text>
+<text x="354.0" y="100.0" font-size="9" font-weight="400" fill="#8A97AB" text-anchor="start">Sudeste · Mercado</text>
+<rect x="545" y="80" width="140" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="545" y="80" width="114.0" height="14" rx="3" fill="#4453D3"/>
+<text x="665.0" y="91.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="start">8,1%</text>
+<text x="354.0" y="125.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="start">2. Express Alimentos Campest…</text>
+<text x="354.0" y="138.0" font-size="9" font-weight="400" fill="#8A97AB" text-anchor="start">Sudeste · Padaria</text>
+<rect x="545" y="118" width="140" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="545" y="118" width="98.4" height="14" rx="3" fill="#4453D3"/>
+<text x="649.4" y="129.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="start">7,0%</text>
+<text x="354.0" y="163.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="start">3. Cafeteria Planalto Epp</text>
+<text x="354.0" y="176.0" font-size="9" font-weight="400" fill="#8A97AB" text-anchor="start">Sul · Restaurante</text>
+<rect x="545" y="156" width="140" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="545" y="156" width="85.0" height="14" rx="3" fill="#4453D3"/>
+<text x="636.0" y="167.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="start">6,1%</text>
+<text x="354.0" y="201.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="start">4. Churrascaria Tropical S.A.</text>
+<text x="354.0" y="214.0" font-size="9" font-weight="400" fill="#8A97AB" text-anchor="start">Sul · Atacarejo</text>
+<rect x="545" y="194" width="140" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="545" y="194" width="73.4" height="14" rx="3" fill="#4453D3"/>
+<text x="624.4" y="205.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="start">5,2%</text>
+<text x="354.0" y="239.0" font-size="10" font-weight="700" fill="#111A2E" text-anchor="start">5. Casa de Pães Esperança Epp</text>
+<text x="354.0" y="252.0" font-size="9" font-weight="400" fill="#8A97AB" text-anchor="start">Sul · Conveniência</text>
+<rect x="545" y="232" width="140" height="14" rx="3" fill="#F4F6FA"/>
+<rect x="545" y="232" width="63.3" height="14" rx="3" fill="#4453D3"/>
+<text x="614.3" y="243.0" font-size="10" font-weight="700" fill="#4453D3" text-anchor="start">4,5%</text>
+</svg>

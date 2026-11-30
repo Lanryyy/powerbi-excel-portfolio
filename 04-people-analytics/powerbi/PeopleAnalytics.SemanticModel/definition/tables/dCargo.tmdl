@@ -1,0 +1,46 @@
+table dCargo
+	lineageTag: b73a480d-4108-5ef1-aeda-a520364df66a
+
+	column 'ID Cargo'
+		dataType: string
+		isKey
+		isHidden
+		lineageTag: cd192f68-16e1-5c67-9556-860eba749eee
+		summarizeBy: none
+		sourceColumn: ID Cargo
+
+	column Cargo
+		dataType: string
+		lineageTag: 0f08c12a-c399-5558-b567-e414c4e2a2a8
+		summarizeBy: none
+		sourceColumn: Cargo
+
+	column Família
+		dataType: string
+		lineageTag: 9e0b6d7f-60d5-5f7f-b950-9ebeaea91fdb
+		summarizeBy: none
+		sourceColumn: Família
+
+	column 'Salário Referência'
+		dataType: double
+		formatString: "R$"\ #,0.00
+		lineageTag: 9c798c0f-4fec-5d77-a679-f86ad2a658b2
+		summarizeBy: none
+		sourceColumn: Salário Referência
+
+	column Insalubre
+		dataType: string
+		lineageTag: 0878514c-7f8c-540a-afe3-9ccaae6628de
+		summarizeBy: none
+		sourceColumn: Insalubre
+
+	partition dCargo = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\dCargo.csv"), [Delimiter = ";", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_cargo", type text}, {"cargo", type text}, {"familia", type text}, {"salario_referencia", type number}, {"insalubre", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_cargo", "ID Cargo"}, {"cargo", "Cargo"}, {"familia", "Família"}, {"salario_referencia", "Salário Referência"}, {"insalubre", "Insalubre"}})
+					in
+						Renomeado

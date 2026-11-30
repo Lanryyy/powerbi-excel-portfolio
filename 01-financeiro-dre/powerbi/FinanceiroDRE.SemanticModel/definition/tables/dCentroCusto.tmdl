@@ -1,0 +1,27 @@
+table dCentroCusto
+	lineageTag: c0b2e49b-a380-591e-885a-de595fbda7e6
+
+	column 'ID CC'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5ba1d1bb-7fff-5794-90d9-372ab2468b50
+		summarizeBy: none
+		sourceColumn: ID CC
+
+	column 'Centro de Custo'
+		dataType: string
+		lineageTag: d2f71122-bd58-55ec-9790-b9a183cf1ba3
+		summarizeBy: none
+		sourceColumn: Centro de Custo
+
+	partition dCentroCusto = m
+		mode: import
+		source =
+			let
+					Origem = Csv.Document(File.Contents(pPastaDados & "\dCentroCusto.csv"), [Delimiter = ";", Columns = 2, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+					Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_cc", Int64.Type}, {"centro_custo", type text}}, "en-US"),
+					Renomeado = Table.RenameColumns(Tipos, {{"id_cc", "ID CC"}, {"centro_custo", "Centro de Custo"}})
+				in
+					Renomeado

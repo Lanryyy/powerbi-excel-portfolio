@@ -1,0 +1,63 @@
+table fEstoque
+	lineageTag: 3d591491-5460-51e0-a2ed-2800fb199618
+
+	column 'ID Produto'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1c6e7e77-1c4f-59b4-9959-970e8be10326
+		summarizeBy: none
+		sourceColumn: ID Produto
+
+	column Saldo
+		dataType: int64
+		formatString: #,0
+		lineageTag: 3609c6d2-6e85-5f3e-8f8c-e64c3b15f7a4
+		summarizeBy: none
+		sourceColumn: Saldo
+
+	column 'Custo Unitário'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 47c9c5c2-e784-5385-a03e-7a0f74e52f24
+		summarizeBy: none
+		sourceColumn: Custo Unitário
+
+	column 'Venda Média Diária'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 0c6961d3-dd78-55a5-99c4-d1bb8e9e13ad
+		summarizeBy: none
+		sourceColumn: Venda Média Diária
+
+	column 'Cobertura (dias)'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 444c1320-abf7-56bd-85a5-6b5d6a9ae9a6
+		summarizeBy: none
+		sourceColumn: Cobertura (dias)
+
+	column 'Giro Anual'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 5dcf8496-410d-51e3-8b4e-73b7328de3a9
+		summarizeBy: none
+		sourceColumn: Giro Anual
+
+	column 'Pedido de Compra Aberto'
+		dataType: string
+		lineageTag: 5451246b-6aba-54c5-bf4a-6f33afba928e
+		summarizeBy: none
+		sourceColumn: Pedido de Compra Aberto
+
+	partition fEstoque = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fEstoque.csv"), [Delimiter = ";", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_produto", Int64.Type}, {"saldo", Int64.Type}, {"custo_unitario", type number}, {"venda_media_diaria", type number}, {"cobertura_dias", type number}, {"giro_anual", type number}, {"pedido_compra_aberto", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_produto", "ID Produto"}, {"saldo", "Saldo"}, {"custo_unitario", "Custo Unitário"}, {"venda_media_diaria", "Venda Média Diária"}, {"cobertura_dias", "Cobertura (dias)"}, {"giro_anual", "Giro Anual"}, {"pedido_compra_aberto", "Pedido de Compra Aberto"}})
+					in
+						Renomeado
+

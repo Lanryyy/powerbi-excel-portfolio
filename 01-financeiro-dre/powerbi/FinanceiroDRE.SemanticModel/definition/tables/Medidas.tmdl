@@ -1,0 +1,830 @@
+table Medidas
+	lineageTag: 2ef13400-8284-527e-8289-a7f11e2fe233
+
+	/// Faturamento bruto operacional das vendas
+	measure 'Receita Bruta' =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "Receita Bruta")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Deduções sobre a receita bruta (impostos sobre vendas e devoluções)
+	measure 'Deduções' =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "(−) Deduções")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Receita líquida de vendas (Receita Bruta + Deduções)
+	measure 'Receita Líquida' =
+			[Receita Bruta] + [Deduções]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Custo das mercadorias vendidas (matéria-prima, embalagem, mão de obra e custos fabris)
+	measure CMV =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "(−) CMV")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Lucro bruto operacional (Receita Líquida + CMV)
+	measure 'Lucro Bruto' =
+			[Receita Líquida] + [CMV]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Despesas variáveis de venda (fretes, comissões e verbas comerciais)
+	measure 'Despesas de Venda' =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "(−) Despesas de Venda")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Margem de contribuição (Lucro Bruto + Despesas de Venda)
+	measure 'Margem de Contribuição' =
+			[Lucro Bruto] + [Despesas de Venda]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Despesas fixas e operacionais por centro de custo
+	measure 'Despesas Fixas' =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "(−) Despesas Fixas")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Lucro antes de juros, impostos, depreciação e amortização
+	measure EBITDA =
+			[Lucro Bruto] + [Despesas de Venda] + [Despesas Fixas]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Resultado financeiro líquido e quota de depreciação
+	measure 'Depreciação e Financeiro' =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "(−) Depreciação e Financeiro")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Provisão de tributos sobre o lucro (IRPJ e CSLL)
+	measure 'IR/CSLL' =
+			CALCULATE(SUM(fLancamentos[Valor]), dPlanoContas[Linha DRE] = "(−) IR/CSLL")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Lucro líquido do exercício (EBITDA + Depreciação e Financeiro + IR/CSLL)
+	measure 'Lucro Líquido' =
+			[EBITDA] + [Depreciação e Financeiro] + [IR/CSLL]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Total de custos e despesas do período em valor positivo
+	measure 'Despesa Total' =
+			-([CMV] + [Despesas de Venda] + [Despesas Fixas] + [Depreciação e Financeiro] + [IR/CSLL])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Total de despesas comerciais e fixas em valor positivo
+	measure 'Despesas Operacionais' =
+			-([Despesas de Venda] + [Despesas Fixas])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 1 Resultado
+
+	/// Margem bruta percentual sobre a Receita Líquida
+	measure 'Margem Bruta %' =
+			DIVIDE([Lucro Bruto], [Receita Líquida])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Margens
+
+	/// Margem EBITDA percentual sobre a Receita Líquida
+	measure 'EBITDA %' =
+			DIVIDE([EBITDA], [Receita Líquida])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Margens
+
+	/// Margem líquida percentual sobre a Receita Líquida
+	measure 'Margem Líquida %' =
+			DIVIDE([Lucro Líquido], [Receita Líquida])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Margens
+
+	/// Faturamento bruto orçado
+	measure 'Receita Bruta Orçada' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "Receita Bruta")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Deduções sobre vendas orçadas (impostos e devoluções)
+	measure 'Deduções Orçadas' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "(−) Deduções")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Receita líquida orçada (Receita Bruta Orçada + Deduções Orçadas)
+	measure 'Receita Líquida Orçada' =
+			[Receita Bruta Orçada] + [Deduções Orçadas]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Custo das mercadorias vendidas orçado
+	measure 'CMV Orçado' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "(−) CMV")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Lucro bruto orçado (Receita Líquida Orçada + CMV Orçado)
+	measure 'Lucro Bruto Orçado' =
+			[Receita Líquida Orçada] + [CMV Orçado]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Despesas variáveis de venda orçadas
+	measure 'Despesas de Venda Orçadas' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "(−) Despesas de Venda")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Despesas fixas e operacionais orçadas
+	measure 'Despesas Fixas Orçadas' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "(−) Despesas Fixas")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// EBITDA orçado (Lucro Bruto + Despesas Venda + Despesas Fixas orçados)
+	measure 'EBITDA Orçado' =
+			[Lucro Bruto Orçado] + [Despesas de Venda Orçadas] + [Despesas Fixas Orçadas]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Resultado financeiro líquido e depreciação orçados
+	measure 'Depreciação e Financeiro Orçados' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "(−) Depreciação e Financeiro")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Provisão de IRPJ e CSLL orçada
+	measure 'IR/CSLL Orçado' =
+			CALCULATE(SUM(fOrcamento[Valor Orçado]), dPlanoContas[Linha DRE] = "(−) IR/CSLL")
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Lucro líquido orçado final do período
+	measure 'Lucro Líquido Orçado' =
+			[EBITDA Orçado] + [Depreciação e Financeiro Orçados] + [IR/CSLL Orçado]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Orçado
+
+	/// Desvio percentual da Receita Líquida em relação à meta orçada
+	measure 'Receita Líquida vs Orçado %' =
+			DIVIDE([Receita Líquida] - [Receita Líquida Orçada], ABS([Receita Líquida Orçada]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Orçado
+
+	/// Receita líquida realizada no mesmo período do ano anterior
+	measure 'Receita Líquida Ano Anterior' =
+			CALCULATE([Receita Líquida], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 Tempo
+
+	/// Variação percentual anual (YoY) da Receita Líquida
+	measure 'Receita Líquida YoY %' =
+			DIVIDE([Receita Líquida] - [Receita Líquida Ano Anterior], ABS([Receita Líquida Ano Anterior]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Tempo
+
+	/// Receita líquida realizada no mês imediatamente anterior
+	measure 'Receita Líquida Mês Anterior' =
+			CALCULATE([Receita Líquida], DATEADD(dCalendario[Data], -1, MONTH))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 Tempo
+
+	/// Variação percentual mensal (MoM) da Receita Líquida
+	measure 'Receita Líquida MoM %' =
+			DIVIDE([Receita Líquida] - [Receita Líquida Mês Anterior], ABS([Receita Líquida Mês Anterior]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Tempo
+
+	/// Receita líquida acumulada no ano até a data (YTD)
+	measure 'Receita Líquida YTD' =
+			TOTALYTD([Receita Líquida], dCalendario[Data])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 Tempo
+
+	/// EBITDA realizado no mesmo período do ano anterior
+	measure 'EBITDA Ano Anterior' =
+			CALCULATE([EBITDA], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 Tempo
+
+	/// Variação percentual anual (YoY) do EBITDA
+	measure 'EBITDA YoY %' =
+			DIVIDE([EBITDA] - [EBITDA Ano Anterior], ABS([EBITDA Ano Anterior]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Tempo
+
+	/// Lucro líquido realizado no mesmo período do ano anterior
+	measure 'Lucro Líquido Ano Anterior' =
+			CALCULATE([Lucro Líquido], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 Tempo
+
+	/// Variação percentual anual (YoY) do Lucro Líquido
+	measure 'Lucro Líquido YoY %' =
+			DIVIDE([Lucro Líquido] - [Lucro Líquido Ano Anterior], ABS([Lucro Líquido Ano Anterior]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Tempo
+
+	/// Margem bruta percentual no mesmo período do ano anterior
+	measure 'Margem Bruta Ano Anterior' =
+			DIVIDE(CALCULATE([Lucro Bruto], SAMEPERIODLASTYEAR(dCalendario[Data])), [Receita Líquida Ano Anterior])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Tempo
+
+	/// Variação da margem bruta em pontos percentuais contra o ano anterior
+	measure 'Margem Bruta Var p.p.' =
+			([Margem Bruta %] - [Margem Bruta Ano Anterior]) * 100
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 4 Tempo
+
+	/// Valor realizado dinâmico conforme a linha da estrutura DRE selecionada
+	measure 'Valor DRE' =
+			VAR Linha = SELECTEDVALUE(dDRE[Linha DRE])
+			RETURN
+				SWITCH(
+					Linha,
+					"Receita Bruta", [Receita Bruta],
+					"(−) Deduções", [Deduções],
+					"Receita Líquida", [Receita Líquida],
+					"(−) CMV", [CMV],
+					"Lucro Bruto", [Lucro Bruto],
+					"(−) Despesas de Venda", [Despesas de Venda],
+					"(−) Despesas Fixas", [Despesas Fixas],
+					"EBITDA", [EBITDA],
+					"(−) Depreciação e Financeiro", [Depreciação e Financeiro],
+					"(−) IR/CSLL", [IR/CSLL],
+					"Lucro Líquido", [Lucro Líquido],
+					[Receita Líquida]
+				)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 DRE
+
+	/// Valor orçado dinâmico conforme a linha da estrutura DRE selecionada
+	measure 'Valor DRE Orçado' =
+			VAR Linha = SELECTEDVALUE(dDRE[Linha DRE])
+			RETURN
+				SWITCH(
+					Linha,
+					"Receita Bruta", [Receita Bruta Orçada],
+					"(−) Deduções", [Deduções Orçadas],
+					"Receita Líquida", [Receita Líquida Orçada],
+					"(−) CMV", [CMV Orçado],
+					"Lucro Bruto", [Lucro Bruto Orçado],
+					"(−) Despesas de Venda", [Despesas de Venda Orçadas],
+					"(−) Despesas Fixas", [Despesas Fixas Orçadas],
+					"EBITDA", [EBITDA Orçado],
+					"(−) Depreciação e Financeiro", [Depreciação e Financeiro Orçados],
+					"(−) IR/CSLL", [IR/CSLL Orçado],
+					"Lucro Líquido", [Lucro Líquido Orçado],
+					[Receita Líquida Orçada]
+				)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 DRE
+
+	/// Valor dinâmico da DRE no mesmo período do ano anterior
+	measure 'Valor DRE Ano Anterior' =
+			CALCULATE([Valor DRE], SAMEPERIODLASTYEAR(dCalendario[Data]))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 DRE
+
+	/// Análise vertical (percentual sobre a Receita Líquida)
+	measure '% AV' =
+			DIVIDE(ABS([Valor DRE]), [Receita Líquida])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 DRE
+
+	/// Desvio em valor absoluto entre o realizado e o orçado
+	measure 'Desvio R$' =
+			[Valor DRE] - [Valor DRE Orçado]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 5 DRE
+
+	/// Desvio percentual sobre o orçado (positivo indica resultado favorável)
+	measure 'Desvio %' =
+			DIVIDE([Desvio R$], ABS([Valor DRE Orçado]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 DRE
+
+	/// Análise horizontal (variação percentual contra o mesmo período do ano anterior)
+	measure '% AH' =
+			DIVIDE([Valor DRE] - [Valor DRE Ano Anterior], ABS([Valor DRE Ano Anterior]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 DRE
+
+	/// Data limite de apuração conforme o contexto do calendário
+	measure 'Data de Referência' =
+			MAX(dCalendario[Data])
+		formatString: dd/mm/yyyy
+		displayFolder: 6 Recebíveis
+
+	/// Saldo total da carteira de títulos a receber em aberto na data de referência
+	measure 'Carteira a Receber' =
+			VAR DataRef = [Data de Referência]
+			RETURN
+				CALCULATE(
+					SUM(fTitulos[Valor]),
+					FILTER(
+						fTitulos,
+						fTitulos[Tipo] = "Receber" &&
+						fTitulos[Emissão] <= DataRef &&
+						(ISBLANK(fTitulos[Pagamento]) || fTitulos[Pagamento] > DataRef)
+					)
+				)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 6 Recebíveis
+
+	/// Saldo de títulos a receber vencidos há mais de 30 dias na data de referência
+	measure 'Recebíveis Vencidos +30d' =
+			VAR DataRef = [Data de Referência]
+			RETURN
+				CALCULATE(
+					SUM(fTitulos[Valor]),
+					FILTER(
+						fTitulos,
+						fTitulos[Tipo] = "Receber" &&
+						fTitulos[Emissão] <= DataRef &&
+						(ISBLANK(fTitulos[Pagamento]) || fTitulos[Pagamento] > DataRef) &&
+						fTitulos[Vencimento] < DataRef - 30
+					)
+				)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 6 Recebíveis
+
+	/// Taxa de inadimplência da carteira (títulos vencidos há +30 dias ÷ carteira)
+	measure 'Inadimplência %' =
+			DIVIDE([Recebíveis Vencidos +30d], [Carteira a Receber])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Recebíveis
+
+	/// Taxa de inadimplência apurada na data de referência 12 meses antes
+	measure 'Inadimplência % Ano Anterior' =
+			VAR DataRef = EDATE([Data de Referência], -12)
+			VAR CarteiraAA =
+				CALCULATE(
+					SUM(fTitulos[Valor]),
+					FILTER(
+						fTitulos,
+						fTitulos[Tipo] = "Receber" &&
+						fTitulos[Emissão] <= DataRef &&
+						(ISBLANK(fTitulos[Pagamento]) || fTitulos[Pagamento] > DataRef)
+					)
+				)
+			VAR VencidosAA =
+				CALCULATE(
+					SUM(fTitulos[Valor]),
+					FILTER(
+						fTitulos,
+						fTitulos[Tipo] = "Receber" &&
+						fTitulos[Emissão] <= DataRef &&
+						(ISBLANK(fTitulos[Pagamento]) || fTitulos[Pagamento] > DataRef) &&
+						fTitulos[Vencimento] < DataRef - 30
+					)
+				)
+			RETURN
+				DIVIDE(VencidosAA, CarteiraAA)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Recebíveis
+
+	/// Variação da taxa de inadimplência em pontos percentuais (atual − ano anterior)
+	measure 'Inadimplência Var p.p.' =
+			([Inadimplência %] - [Inadimplência % Ano Anterior]) * 100
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 6 Recebíveis
+
+	/// Saldo de títulos a receber filtrados pela faixa de vencimento selecionada
+	measure 'Recebíveis por Faixa' =
+			VAR DataRef = [Data de Referência]
+			VAR MinDias = SELECTEDVALUE(dAging[Dias Mín], -99999)
+			VAR MaxDias = SELECTEDVALUE(dAging[Dias Máx], 99999)
+			RETURN
+				CALCULATE(
+					SUM(fTitulos[Valor]),
+					FILTER(
+						fTitulos,
+						fTitulos[Tipo] = "Receber" &&
+						fTitulos[Emissão] <= DataRef &&
+						(ISBLANK(fTitulos[Pagamento]) || fTitulos[Pagamento] > DataRef) &&
+						(DataRef - fTitulos[Vencimento]) >= MinDias &&
+						(DataRef - fTitulos[Vencimento]) <= MaxDias
+					)
+				)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 6 Recebíveis
+
+	/// Título executivo resumindo ano, receita líquida, EBITDA e margem EBITDA
+	measure 'Título Dashboard' =
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano], "2024–2025")
+			VAR RLMi = FORMAT(DIVIDE([Receita Líquida], 1000000), "0.0")
+			VAR EBITDAMi = FORMAT(DIVIDE([EBITDA], 1000000), "0.0")
+			VAR MargemEBITDA = FORMAT([EBITDA %], "0.0%")
+			RETURN
+				AnoSel & " — receita líquida de R$ " & RLMi & " mi e EBITDA de R$ " & EBITDAMi & " mi (" & MargemEBITDA & ")"
+		displayFolder: 7 Textos
+
+	/// Texto informando a data máxima da base de dados no contexto atual
+	measure 'Data Atualização' =
+			"Dados até " & FORMAT([Data de Referência], "dd/mm/yyyy")
+		displayFolder: 7 Textos
+
+	/// Card HTML de KPI da Receita Líquida com valor, chip de variação, minigráfico e alertas
+	measure 'Card Receita Líquida' =
+			VAR BaseVal = [Receita Líquida]
+			VAR VAbs = ABS(BaseVal)
+			VAR ValorFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(BaseVal), "—",
+					VAbs >= 1000000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000000), "#,0.0") & " mi",
+					VAbs >= 1000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000), "#,0.0") & " mil",
+					IF(BaseVal < 0, "−R$ " & FORMAT(VAbs, "#,0"), "R$ " & FORMAT(BaseVal, "#,0"))
+				)
+			VAR VarYoY = [Receita Líquida YoY %]
+			VAR ChipClasse = IF(VarYoY >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarYoY >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarYoY), "—", ChipSinal & FORMAT(ABS(VarYoY), "0.0%"))
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Receita Líquida],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR RLOrc = [Receita Líquida Orçada]
+			VAR RLOrcAbs = ABS(RLOrc)
+			VAR RLOrcFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(RLOrc), "—",
+					RLOrcAbs >= 1000000, "R$ " & FORMAT(DIVIDE(RLOrc, 1000000), "#,0.0") & " mi",
+					RLOrcAbs >= 1000, "R$ " & FORMAT(DIVIDE(RLOrc, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(RLOrc, "#,0")
+				)
+			VAR DesvioOrc = [Receita Líquida vs Orçado %]
+			VAR DesvioOrcTxt =
+				IF(
+					ISBLANK(DesvioOrc),
+					"",
+					IF(DesvioOrc >= 0, "+" & FORMAT(DesvioOrc, "0.0%"), "−" & FORMAT(ABS(DesvioOrc), "0.0%"))
+				)
+			VAR ContextoTxt = "orçado " & RLOrcFmt & " · " & DesvioOrcTxt
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(DesvioOrc), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem meta no filtro</div>",
+					DesvioOrc < 0, "<div class='kpi-alerta-texto kpi-aviso-warn'>! " & FORMAT(ABS(DesvioOrc), "0.0%") & " abaixo do orçado no ano</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-good'>■ no orçado ou acima</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>RECEITA LÍQUIDA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>1</span></div><span class='kpi-titulo'>RECEITA LÍQUIDA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 8 HTML
+
+	/// Card HTML de KPI da Margem Bruta com valor percentual, chip em p.p., minigráfico e alertas
+	measure 'Card Margem Bruta' =
+			VAR BaseVal = [Margem Bruta %]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "0.0%"))
+			VAR VarPP = [Margem Bruta Var p.p.]
+			VAR ChipClasse = IF(VarPP >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarPP >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarPP), "—", ChipSinal & FORMAT(ABS(VarPP), "0.0") & " p.p.")
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Margem Bruta %],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR LB = [Lucro Bruto]
+			VAR LBAbs = ABS(LB)
+			VAR LBFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(LB), "—",
+					LBAbs >= 1000000, "R$ " & FORMAT(DIVIDE(LB, 1000000), "#,0.0") & " mi",
+					LBAbs >= 1000, "R$ " & FORMAT(DIVIDE(LB, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(LB, "#,0")
+				)
+			VAR ContextoTxt = "lucro bruto " & LBFmt
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(VarPP), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem base comparativa</div>",
+					VarPP >= 0, "<div class='kpi-alerta-texto kpi-aviso-good'>■ margem em alta vs ano anterior</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-warn'>■ margem em queda vs ano anterior</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>MARGEM BRUTA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>2</span></div><span class='kpi-titulo'>MARGEM BRUTA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 8 HTML
+
+	/// Card HTML de KPI do EBITDA com valor, chip de variação, minigráfico e alertas
+	measure 'Card EBITDA' =
+			VAR BaseVal = [EBITDA]
+			VAR VAbs = ABS(BaseVal)
+			VAR ValorFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(BaseVal), "—",
+					VAbs >= 1000000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000000), "#,0.0") & " mi",
+					VAbs >= 1000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000), "#,0.0") & " mil",
+					IF(BaseVal < 0, "−R$ " & FORMAT(VAbs, "#,0"), "R$ " & FORMAT(BaseVal, "#,0"))
+				)
+			VAR VarYoY = [EBITDA YoY %]
+			VAR ChipClasse = IF(VarYoY >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarYoY >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarYoY), "—", ChipSinal & FORMAT(ABS(VarYoY), "0.0%"))
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[EBITDA],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR MargemEBITDA = [EBITDA %]
+			VAR ContextoTxt = "margem EBITDA " & FORMAT(MargemEBITDA, "0.0%")
+			VAR EBITDAOrc = [EBITDA Orçado]
+			VAR DesvioEBITDA = DIVIDE([EBITDA] - EBITDAOrc, ABS(EBITDAOrc))
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(EBITDAOrc), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem meta no filtro</div>",
+					[EBITDA] < EBITDAOrc, "<div class='kpi-alerta-texto kpi-aviso-neg'>▼ " & FORMAT(ABS(DesvioEBITDA), "0.0%") & " abaixo do orçado</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-good'>■ no orçado ou acima</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>EBITDA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>3</span></div><span class='kpi-titulo'>EBITDA</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 8 HTML
+
+	/// Card HTML de KPI do Lucro Líquido com valor, chip de variação, minigráfico e alertas
+	measure 'Card Lucro Líquido' =
+			VAR BaseVal = [Lucro Líquido]
+			VAR VAbs = ABS(BaseVal)
+			VAR ValorFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(BaseVal), "—",
+					VAbs >= 1000000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000000), "#,0.0") & " mi",
+					VAbs >= 1000, "R$ " & FORMAT(DIVIDE(BaseVal, 1000), "#,0.0") & " mil",
+					IF(BaseVal < 0, "−R$ " & FORMAT(VAbs, "#,0"), "R$ " & FORMAT(BaseVal, "#,0"))
+				)
+			VAR VarYoY = [Lucro Líquido YoY %]
+			VAR ChipClasse = IF(VarYoY >= 0, "kpi-chip kpi-bom", "kpi-chip kpi-ruim")
+			VAR ChipSinal = IF(VarYoY >= 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarYoY), "—", ChipSinal & FORMAT(ABS(VarYoY), "0.0%"))
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Lucro Líquido],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR MargemLiq = [Margem Líquida %]
+			VAR ContextoTxt = "margem líquida " & FORMAT(MargemLiq, "0.0%")
+			VAR LLOrc = [Lucro Líquido Orçado]
+			VAR DesvioLL = DIVIDE([Lucro Líquido] - LLOrc, ABS(LLOrc))
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(LLOrc), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem meta no filtro</div>",
+					[Lucro Líquido] < LLOrc, "<div class='kpi-alerta-texto kpi-aviso-neg'>▼ " & FORMAT(ABS(DesvioLL), "0.0%") & " abaixo do orçado</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-good'>■ no orçado ou acima</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>LUCRO LÍQUIDO</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>4</span></div><span class='kpi-titulo'>LUCRO LÍQUIDO</span></div><span class='kpi-origem'>ERP</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 8 HTML
+
+	/// Card HTML de KPI da Inadimplência com taxa, chip em p.p., régua em alerta, minigráfico e alertas
+	measure 'Card Inadimplência' =
+			VAR BaseVal = [Inadimplência %]
+			VAR ValorFmt = IF(ISBLANK(BaseVal), "—", FORMAT(BaseVal, "0.0%"))
+			VAR VarPP = [Inadimplência Var p.p.]
+			VAR ChipClasse = IF(VarPP > 0, "kpi-chip kpi-ruim", "kpi-chip kpi-bom")
+			VAR ChipSinal = IF(VarPP > 0, "▲ ", "▼ ")
+			VAR ChipTexto = IF(ISBLANK(VarPP), "—", ChipSinal & FORMAT(ABS(VarPP), "0.0") & " p.p.")
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR ChipLab = IF(ISBLANK(AnoSel), "vs ano anterior", "vs " & (AnoSel - 1))
+			VAR Meses = SELECTCOLUMNS({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}, "M", [Value])
+			VAR TabelaValores =
+				ADDCOLUMNS(
+					Meses,
+					"Val",
+					VAR MesNum = [M]
+					RETURN
+						CALCULATE(
+							[Inadimplência %],
+							ALL(dCalendario[Mês], dCalendario[Mês Número], dCalendario[Ano-Mês], dCalendario[Trimestre], dCalendario[Data]),
+							dCalendario[Mês Número] = MesNum
+						)
+				)
+			VAR MaxVal = MAXX(TabelaValores, [Val])
+			VAR MaxValSeguro = IF(ISBLANK(MaxVal) || MaxVal <= 0, 1, MaxVal)
+			VAR MiniHtml =
+				CONCATENATEX(
+					TabelaValores,
+					VAR V = [Val]
+					VAR H = IF(ISBLANK(V) || V <= 0, 2, MAX(2, ROUND(28 * V / MaxValSeguro, 0)))
+					RETURN "<span class='kpi-bar' style='height:" & H & "px'></span>",
+					"",
+					[M],
+					ASC
+				)
+			VAR Venc = [Recebíveis Vencidos +30d]
+			VAR VencAbs = ABS(Venc)
+			VAR VencFmt =
+				SWITCH(
+					TRUE(),
+					ISBLANK(Venc), "R$ 0,00",
+					VencAbs >= 1000000, "R$ " & FORMAT(DIVIDE(Venc, 1000000), "#,0.00") & " mi",
+					VencAbs >= 1000, "R$ " & FORMAT(DIVIDE(Venc, 1000), "#,0.0") & " mil",
+					"R$ " & FORMAT(Venc, "#,0")
+				)
+			VAR ContextoTxt = VencFmt & " vencidos há +30 dias"
+			VAR AlertaHtml =
+				SWITCH(
+					TRUE(),
+					ISBLANK(VarPP), "<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem base comparativa</div>",
+					VarPP > 0, "<div class='kpi-alerta-texto kpi-aviso-neg'>! acima do ano anterior</div>",
+					"<div class='kpi-alerta-texto kpi-aviso-good'>■ estável ou em queda vs ano anterior</div>"
+				)
+			RETURN
+				IF(
+					ISBLANK(BaseVal),
+					"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>INADIMPLÊNCIA</span></div><span class='kpi-origem'>Títulos</span></div><div class='kpi-vazio'>Sem registros no filtro atual</div></div>",
+					"<div class='kpi kpi-alerta'><div class='kpi-regua'></div><div class='kpi-header'><div class='kpi-header-left'><div class='kpi-bolinha'><span class='kpi-num'>5</span></div><span class='kpi-titulo'>INADIMPLÊNCIA</span></div><span class='kpi-origem'>Títulos</span></div><div class='kpi-body'><div class='kpi-dados'><div class='kpi-valor'>" & ValorFmt & "</div><div class='kpi-linha-chip'><span class='" & ChipClasse & "'>" & ChipTexto & "</span><span class='kpi-chip-lab'>" & ChipLab & "</span></div></div><div class='kpi-mini'>" & MiniHtml & "</div></div><div class='kpi-divisor'></div><div class='kpi-contexto'>" & ContextoTxt & "</div>" & AlertaHtml & "</div>"
+				)
+		displayFolder: 8 HTML
+
+	/// Barra lateral completa em HTML Content (272x1080 px) com logo, navegação de páginas (página 1 ativa), seções e rodapé
+	measure 'Barra Lateral HTML' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+				"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>N</div><div class='side-logo-text'><span class='side-logo-nome'>Norte Embalagens</span><span class='side-logo-sub'>Empresa fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item side-item-ativo' style='top:116px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão executiva</span></div><div class='side-item' style='top:164px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>DRE e Orçado × Realizado</span></div><div class='side-sec-filtros'>FILTROS</div><div class='side-label-filtro' style='top:258px;'>ANO</div><div class='side-label-filtro' style='top:332px;'>MÊS</div><div class='side-label-filtro' style='top:406px;'>CENTRO DE CUSTO</div><div class='side-btn-limpar'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Empresa fictícia · dados sintéticos</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 8 HTML
+
+	/// Barra lateral completa em HTML Content (272x1080 px) com página 2 ativa (DRE e Orçado x Realizado)
+	measure 'Barra Lateral HTML Pág2' =
+			VAR DataTexto = [Data Atualização]
+			RETURN
+				"<div class='sidebar-container'><div class='side-logo'><div class='side-logo-icon'>N</div><div class='side-logo-text'><span class='side-logo-nome'>Norte Embalagens</span><span class='side-logo-sub'>Empresa fictícia</span></div></div><div class='side-btn-recolher'><div class='side-btn-icon'><div class='side-btn-div'></div><span class='side-btn-arrow'>‹</span></div></div><div class='side-sec-paginas'>PÁGINAS</div><div class='side-item' style='top:116px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div><span class='side-item-label'>Visão executiva</span></div><div class='side-item side-item-ativo' style='top:164px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div><span class='side-item-label'>DRE e Orçado × Realizado</span></div><div class='side-sec-filtros'>FILTROS</div><div class='side-label-filtro' style='top:258px;'>ANO</div><div class='side-label-filtro' style='top:332px;'>MÊS</div><div class='side-label-filtro' style='top:406px;'>CENTRO DE CUSTO</div><div class='side-btn-limpar'><span class='side-icon-limpar'>⟲</span><span class='side-label-limpar'>Limpar filtros</span></div><div class='side-rodape'><div class='side-rodape-data'>" & DataTexto & "</div><div class='side-rodape-sub'>Empresa fictícia · dados sintéticos</div><div class='side-rodape-assina'>Henry Santos | Power BI & Data Design</div></div></div>"
+		displayFolder: 8 HTML
+
+	/// Trilho estreito retrátil em HTML Content (64x1080 px) com botão expandir, ícones de páginas e contador de filtros ativos
+	measure 'Trilho HTML' =
+			VAR F_Ano = IF(ISFILTERED(dCalendario[Ano]), 1, 0)
+			VAR F_Mes = IF(ISFILTERED(dCalendario[Mês]) || ISFILTERED(dCalendario[Mês Número]), 1, 0)
+			VAR F_CC = IF(ISFILTERED(dCentroCusto[Centro de Custo]), 1, 0)
+			VAR QtdFiltros = F_Ano + F_Mes + F_CC
+			VAR BadgeHtml = IF(QtdFiltros > 0, "<span class='trilho-badge'>" & QtdFiltros & "</span>", "")
+			RETURN
+				"<div class='trilho-container'><div class='trilho-btn-expandir'><div class='side-btn-icon'><div class='side-btn-div-dir'></div><span class='side-btn-arrow-dir'>›</span></div></div><div class='trilho-item trilho-item-ativo' style='top:116px;'><div class='side-icon-grade'><span></span><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:164px;'><div class='side-icon-linhas'><span></span><span></span><span></span></div></div><div class='trilho-item' style='top:228px;'><div class='trilho-icon-funil'><span class='funil-l1'></span><span class='funil-l2'></span><span class='funil-l3'></span></div>" & BadgeHtml & "</div><div class='trilho-item trilho-btn-limpar' style='top:280px;'><span class='trilho-icon-limpar'>⟲</span></div></div>"
+		displayFolder: 8 HTML
+
+	/// Cabeçalho superior fino em HTML Content (1856x60 px) para estado recolhido, com logo e chips dinâmicos de filtros
+	measure 'Cabeçalho HTML' =
+			VAR AnoSel = SELECTEDVALUE(dCalendario[Ano])
+			VAR AnoAtivo = NOT ISBLANK(AnoSel)
+			VAR AnoTxt = IF(AnoAtivo, "Ano: " & AnoSel, "Ano: todos")
+			VAR AnoClasse = IF(AnoAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR MesSel = SELECTEDVALUE(dCalendario[Mês])
+			VAR MesAtivo = NOT ISBLANK(MesSel)
+			VAR MesTxt = IF(MesAtivo, "Mês: " & MesSel, "Mês: todos")
+			VAR MesClasse = IF(MesAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR CCSel = SELECTEDVALUE(dCentroCusto[Centro de Custo])
+			VAR CCAtivo = NOT ISBLANK(CCSel)
+			VAR CCTxt = IF(CCAtivo, "Centro de custo: " & CCSel, "Centro de custo: todos")
+			VAR CCClasse = IF(CCAtivo, "header-chip header-chip-ativo", "header-chip")
+			VAR DataTexto = [Data Atualização]
+			RETURN
+				"<div class='header-container'><div class='header-logo'><div class='header-logo-icon'>N</div><div class='header-logo-text'><span class='header-logo-nome'>Norte Embalagens</span><span class='header-logo-sub'>Empresa fictícia</span></div></div><div class='header-espaco-vazio'></div><div class='header-chips'><span class='" & AnoClasse & "'>" & AnoTxt & "</span><span class='" & MesClasse & "'>" & MesTxt & "</span><span class='" & CCClasse & "'>" & CCTxt & "</span><span class='header-data'>" & DataTexto & "</span></div></div>"
+		displayFolder: 8 HTML
+
+	/// Total realizado por conta contábil
+	measure 'Real Conta' =
+			SUM(fLancamentos[Valor])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 9 Apoio
+
+	/// Total orçado por conta contábil
+	measure 'Orçado Conta' =
+			SUM(fOrcamento[Valor Orçado])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 9 Apoio
+
+	/// Desvio entre o realizado e o orçado por conta contábil (favorável = positivo)
+	measure 'Desvio Conta' =
+			[Real Conta] - [Orçado Conta]
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 9 Apoio
+
+	/// Título da página DRE com o ano selecionado
+	measure 'Título DRE' =
+			"DRE gerencial " & SELECTEDVALUE(dCalendario[Ano], "2024–2025") & " — realizado, orçado e ano anterior"
+		displayFolder: 7 Textos
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+					Fonte = Table.RemoveColumns(#table(type table [Coluna = text], {}), {"Coluna"})
+				in
+					Fonte
+
+	annotation PBI_ResultType = Table

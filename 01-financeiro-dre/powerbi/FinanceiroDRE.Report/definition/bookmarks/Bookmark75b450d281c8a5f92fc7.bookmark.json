@@ -1,0 +1,719 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Barra recolhida",
+  "name": "Bookmark75b450d281c8a5f92fc7",
+  "options": {
+    "targetVisualNames": [
+      "74b7b23932af13b0c433",
+      "ba9d15baa9c1feb96071",
+      "6312079255d3b8b61c65",
+      "86c19efc69f6c4a81af8",
+      "b795aa417a3d0162540b",
+      "d97b136fc0e4c9c85b57",
+      "5c299e564acf1d5fe960",
+      "e4762171e5cf2d66bd54",
+      "9d61e4a49dd618b44e0b",
+      "963996fc221367c1be77",
+      "7d4dc0d3b041f67cfb5a",
+      "47b75b80c42c10984f3d",
+      "0ec2c204ef776460c83f",
+      "cea8bc65174810cf0743",
+      "733ec93a01d943cdaeb1",
+      "bbe3739e23c4e395a7d3",
+      "ad22eab64425221601bb",
+      "6b6a1679f37ea154939d",
+      "fb514bbf4e61404e9ac5",
+      "2b9860934034899307b3",
+      "580c3158f3a178356123",
+      "383a7f1ad304115c1405",
+      "a401a4234d17170b857d",
+      "25bbcac8deaacfcdc94b",
+      "ab7fba5d275e9311f96e",
+      "8a6337a6cf85b9c3a914",
+      "d814b3524a51ceef7174",
+      "54883b39c28a67bc93fc",
+      "855aa1d356762bddcf83",
+      "ca33a2c1a7c48441f997",
+      "2460cf35a9d06f06dc4d",
+      "fecfe20b392de864b889",
+      "85c4a5a734879836bf72",
+      "d82568e5088bbbe31cf6",
+      "c635c7014789cfa40cf9",
+      "47231ad80adcf678646e",
+      "01180437d1c0c0980639",
+      "4939def56baf04318314",
+      "71431803de9cf7840c50",
+      "4c1fb9998ef36e2fe6ed",
+      "78af903fe36791dfcffc",
+      "d2ade3afd0a00b2063ea",
+      "f3774a513ab524edc305",
+      "43f1a9470c5a21412121",
+      "026cd17ca265754bdeb5",
+      "5de9f0897a83f11679c8",
+      "4856fb5c65bdb2965a00",
+      "5ac95fed6c9ea51cae11",
+      "93784a7eff91a3528298",
+      "1e9b785ed1e1206c916f",
+      "77674010c70721d8bd19",
+      "433060341da94d67e284",
+      "11d56677baa69c74124c",
+      "beed0eb4c5ae2c4e81dd",
+      "753d8190ba3a156ea520",
+      "4f10406e759b33c9822f",
+      "f2b2738002b0867f607a",
+      "bb31e0b98fe4222ef49f",
+      "33c39a6568ebea4bbe89",
+      "20a5575b270cf86ff37b",
+      "8d95494d37237ca95530",
+      "007f02290092d79786c3",
+      "ae966369b80a06510d5f",
+      "c3c0d10fab288a1a22fe",
+      "f9bc5d352e20dcc0c593",
+      "10e7770b70648f054b5b"
+    ],
+    "suppressData": true,
+    "suppressActiveSection": true
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "visaoexecutiva0001",
+    "sections": {
+      "visaoexecutiva0001": {
+        "visualContainers": {
+          "74b7b23932af13b0c433": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "ba9d15baa9c1feb96071": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "d4a8c78cd0240946f2d3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCalendario"
+                        }
+                      },
+                      "Property": "Ano"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCalendario"
+                        }
+                      },
+                      "Property": "Ano"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "6312079255d3b8b61c65": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "48f71c483b9b20daeb4f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCalendario"
+                        }
+                      },
+                      "Property": "Mês"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCalendario"
+                        }
+                      },
+                      "Property": "Mês"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "86c19efc69f6c4a81af8": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8aa390a00de443497373",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCentroCusto"
+                        }
+                      },
+                      "Property": "Centro de Custo"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dCentroCusto"
+                        }
+                      },
+                      "Property": "Centro de Custo"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "b795aa417a3d0162540b": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "d97b136fc0e4c9c85b57": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "5c299e564acf1d5fe960": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "e4762171e5cf2d66bd54": {
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "9d61e4a49dd618b44e0b": {
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "963996fc221367c1be77": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "7d4dc0d3b041f67cfb5a": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "47b75b80c42c10984f3d": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "0ec2c204ef776460c83f": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "cea8bc65174810cf0743": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "733ec93a01d943cdaeb1": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "bbe3739e23c4e395a7d3": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "ad22eab64425221601bb": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "6b6a1679f37ea154939d": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "fb514bbf4e61404e9ac5": {
+            "singleVisual": {
+              "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "2b9860934034899307b3": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "580c3158f3a178356123": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "383a7f1ad304115c1405": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "a401a4234d17170b857d": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "25bbcac8deaacfcdc94b": {
+            "singleVisual": {
+              "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "ab7fba5d275e9311f96e": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "8a6337a6cf85b9c3a914": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "d814b3524a51ceef7174": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "54883b39c28a67bc93fc": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "855aa1d356762bddcf83": {
+            "singleVisual": {
+              "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "ca33a2c1a7c48441f997": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "2460cf35a9d06f06dc4d": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "fecfe20b392de864b889": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "85c4a5a734879836bf72": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "d82568e5088bbbe31cf6": {
+            "singleVisual": {
+              "visualType": "pivotTable",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "c635c7014789cfa40cf9": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "47231ad80adcf678646e": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "01180437d1c0c0980639": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "4939def56baf04318314": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "71431803de9cf7840c50": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "4c1fb9998ef36e2fe6ed": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "78af903fe36791dfcffc": {
+            "singleVisual": {
+              "visualType": "cardVisual",
+              "objects": {}
+            }
+          },
+          "d2ade3afd0a00b2063ea": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "f3774a513ab524edc305": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "43f1a9470c5a21412121": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "026cd17ca265754bdeb5": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "5de9f0897a83f11679c8": {
+            "singleVisual": {
+              "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+              "objects": {}
+            }
+          },
+          "4856fb5c65bdb2965a00": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "5ac95fed6c9ea51cae11": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "93784a7eff91a3528298": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "1e9b785ed1e1206c916f": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "77674010c70721d8bd19": {
+            "singleVisual": {
+              "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+              "objects": {}
+            }
+          },
+          "433060341da94d67e284": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "11d56677baa69c74124c": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "beed0eb4c5ae2c4e81dd": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "753d8190ba3a156ea520": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "4f10406e759b33c9822f": {
+            "singleVisual": {
+              "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+              "objects": {}
+            }
+          },
+          "f2b2738002b0867f607a": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "bb31e0b98fe4222ef49f": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "33c39a6568ebea4bbe89": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "20a5575b270cf86ff37b": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "8d95494d37237ca95530": {
+            "singleVisual": {
+              "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+              "objects": {}
+            }
+          },
+          "007f02290092d79786c3": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "ae966369b80a06510d5f": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "c3c0d10fab288a1a22fe": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "f9bc5d352e20dcc0c593": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "10e7770b70648f054b5b": {
+            "singleVisual": {
+              "visualType": "pivotTable",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "d03d6570deef11f0d6b7": {
+            "isHidden": true
+          },
+          "d892942205cf7b8aefe5": {
+            "isHidden": false
+          }
+        }
+      }
+    }
+  }
+}

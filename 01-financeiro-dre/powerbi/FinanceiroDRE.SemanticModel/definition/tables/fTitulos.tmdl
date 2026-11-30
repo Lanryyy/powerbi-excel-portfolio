@@ -1,0 +1,66 @@
+table fTitulos
+	lineageTag: 036113ce-2c7c-5d22-bcb3-823791bcf633
+
+	column 'ID Título'
+		dataType: int64
+		formatString: 0
+		lineageTag: 483b982a-9678-520a-a073-a89645075add
+		summarizeBy: none
+		sourceColumn: ID Título
+
+	column Tipo
+		dataType: string
+		lineageTag: 689cb2f8-6de8-59e5-9b7a-d670f1c110d3
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column Parceiro
+		dataType: string
+		lineageTag: f5e1893e-64c3-59c9-8a48-87b1f8524f9a
+		summarizeBy: none
+		sourceColumn: Parceiro
+
+	column Emissão
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 1af533c0-3bd7-5a59-9168-4a208fec52ee
+		summarizeBy: none
+		sourceColumn: Emissão
+
+	column Vencimento
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: b154dfa8-d2dd-5369-bb6a-472389fcaa03
+		summarizeBy: none
+		sourceColumn: Vencimento
+
+	column Pagamento
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: e8073bcb-a165-5d2f-b7d9-962cb750fc4e
+		summarizeBy: none
+		sourceColumn: Pagamento
+
+	column Valor
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: cc6c8e10-a790-5229-bf15-c4db49d8e137
+		summarizeBy: none
+		sourceColumn: Valor
+
+	column Status
+		dataType: string
+		lineageTag: 37290192-f273-573c-a634-6d686f76bccd
+		summarizeBy: none
+		sourceColumn: Status
+
+	partition fTitulos = m
+		mode: import
+		source =
+			let
+					Origem = Csv.Document(File.Contents(pPastaDados & "\fTitulos.csv"), [Delimiter = ";", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+					Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_titulo", Int64.Type}, {"tipo", type text}, {"parceiro", type text}, {"emissao", type date}, {"vencimento", type date}, {"pagamento", type date}, {"valor", type number}, {"status", type text}}, "en-US"),
+					Renomeado = Table.RenameColumns(Tipos, {{"id_titulo", "ID Título"}, {"tipo", "Tipo"}, {"parceiro", "Parceiro"}, {"emissao", "Emissão"}, {"vencimento", "Vencimento"}, {"pagamento", "Pagamento"}, {"valor", "Valor"}, {"status", "Status"}})
+				in
+					Renomeado

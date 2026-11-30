@@ -1,0 +1,171 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "curvaabcestoque0002",
+  "displayName": "Curva ABC e Estoque",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F4F6FA'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "e39ee6eb848a0fcf0e54",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "961f68a841f0d4a2dad4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "1f5671d266d2760f5641",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "b91e4af79325685c7467",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "82637e9d0bbcab015206",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "04c7be214f37858a0dcd",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "5f740ed24f42b65c8837",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "fa876836259a247615fb",
+      "type": "DataFilter"
+    },
+    {
+      "source": "615e7a7cbabedf1863cc",
+      "target": "524b5b9daa47c2ecfaf3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "e39ee6eb848a0fcf0e54",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "961f68a841f0d4a2dad4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "1f5671d266d2760f5641",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "b91e4af79325685c7467",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "82637e9d0bbcab015206",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "04c7be214f37858a0dcd",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "5f740ed24f42b65c8837",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "615e7a7cbabedf1863cc",
+      "type": "DataFilter"
+    },
+    {
+      "source": "fa876836259a247615fb",
+      "target": "524b5b9daa47c2ecfaf3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "e39ee6eb848a0fcf0e54",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "961f68a841f0d4a2dad4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "1f5671d266d2760f5641",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "b91e4af79325685c7467",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "82637e9d0bbcab015206",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "04c7be214f37858a0dcd",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "5f740ed24f42b65c8837",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "615e7a7cbabedf1863cc",
+      "type": "DataFilter"
+    },
+    {
+      "source": "524b5b9daa47c2ecfaf3",
+      "target": "fa876836259a247615fb",
+      "type": "DataFilter"
+    }
+  ]
+}

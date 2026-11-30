@@ -1,0 +1,91 @@
+table fSolicitacoes
+	lineageTag: d5017055-48df-5cf9-9594-8d106e271be9
+
+	column 'ID Solicitação'
+		dataType: string
+		lineageTag: 5e42826a-6c03-551c-a979-2bf065fa1b10
+		summarizeBy: none
+		sourceColumn: ID Solicitação
+
+	column Competência
+		dataType: string
+		isHidden
+		lineageTag: 87ee1b08-1b76-5190-a81c-0fc8b58b52fd
+		summarizeBy: none
+		sourceColumn: Competência
+
+	column 'Data Abertura'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 68d316ee-f7ff-527e-b0c8-97374e68e0a7
+		summarizeBy: none
+		sourceColumn: Data Abertura
+
+	column 'ID Colaborador'
+		dataType: int64
+		isHidden
+		lineageTag: 81675035-df33-53a1-8f0d-59df36751eba
+		summarizeBy: none
+		sourceColumn: ID Colaborador
+
+	column 'ID Centro Custo'
+		dataType: string
+		isHidden
+		lineageTag: b43a9fca-8acd-5307-94ac-2e86751ad69f
+		summarizeBy: none
+		sourceColumn: ID Centro Custo
+
+	column Tipo
+		dataType: string
+		lineageTag: bd01f37c-f6f1-5ae0-b0d2-5350a79b43b0
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column 'Dias Úteis Gestor'
+		dataType: int64
+		formatString: 0.0
+		lineageTag: b8c5b143-9121-5410-8bcd-baffa310a154
+		summarizeBy: average
+		sourceColumn: Dias Úteis Gestor
+
+	column 'Dias Úteis RH'
+		dataType: int64
+		formatString: 0.0
+		lineageTag: d84b55c1-3495-5e67-ac83-7026523a5058
+		summarizeBy: average
+		sourceColumn: Dias Úteis RH
+
+	column Situação
+		dataType: string
+		lineageTag: 4df7a0af-1915-5f11-9024-98fbae2be7e3
+		summarizeBy: none
+		sourceColumn: Situação
+
+	column 'No Prazo'
+		dataType: string
+		lineageTag: 9ed9311a-2e47-53a6-9edb-27735fabba80
+		summarizeBy: none
+		sourceColumn: No Prazo
+
+	column 'Etapa Atraso'
+		dataType: string
+		lineageTag: 962ba214-b10e-5e44-8649-18c833114b6f
+		summarizeBy: none
+		sourceColumn: Etapa Atraso
+
+	column 'Motivo Reprovação'
+		dataType: string
+		lineageTag: a632e97c-7a9c-5f4e-b766-d7c02b0e67af
+		summarizeBy: none
+		sourceColumn: Motivo Reprovação
+
+	partition fSolicitacoes = m
+		mode: import
+		source =
+				let
+						Origem = Csv.Document(File.Contents(pPastaDados & "\fSolicitacoes.csv"), [Delimiter = ";", Columns = 12, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+						Cabecalho = Table.PromoteHeaders(Origem, [PromoteAllScalars = true]),
+						Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_solicitacao", type text}, {"competencia", type text}, {"data_abertura", type date}, {"id_colaborador", Int64.Type}, {"id_centro_custo", type text}, {"tipo", type text}, {"dias_uteis_gestor", Int64.Type}, {"dias_uteis_rh", Int64.Type}, {"situacao", type text}, {"no_prazo", type text}, {"etapa_atraso", type text}, {"motivo_reprovacao", type text}}, "en-US"),
+						Renomeado = Table.RenameColumns(Tipos, {{"id_solicitacao", "ID Solicitação"}, {"competencia", "Competência"}, {"data_abertura", "Data Abertura"}, {"id_colaborador", "ID Colaborador"}, {"id_centro_custo", "ID Centro Custo"}, {"tipo", "Tipo"}, {"dias_uteis_gestor", "Dias Úteis Gestor"}, {"dias_uteis_rh", "Dias Úteis RH"}, {"situacao", "Situação"}, {"no_prazo", "No Prazo"}, {"etapa_atraso", "Etapa Atraso"}, {"motivo_reprovacao", "Motivo Reprovação"}})
+					in
+						Renomeado

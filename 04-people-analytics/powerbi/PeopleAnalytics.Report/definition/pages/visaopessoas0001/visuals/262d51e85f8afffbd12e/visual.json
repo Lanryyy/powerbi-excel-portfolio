@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "262d51e85f8afffbd12e",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 5400,
+    "height": 1080,
+    "width": 1920,
+    "tabOrder": 5400
+  },
+  "visualGroup": {
+    "displayName": "Trilho e cabeçalho (recolhido)",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}
