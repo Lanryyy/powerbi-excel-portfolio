@@ -30,7 +30,7 @@ Projeto PBIP com modelo semântico em TMDL (`ComercialCRM.SemanticModel`) e rela
   - Funil CRM e canais: 1.480 → 910 → 520 → 330 → 272 (conversão 18,38%, gargalo Qualificação → Proposta 57,1%, ciclo médio 24,33 dias); Indicação 30,91% / CAC R$ 900, Site 19,42% / R$ 1.600, Feiras 16,36% / R$ 2.400, Prospecção ativa 11,95% / R$ 2.900.
   - Estoque (31/12/2025): cobertura média 46,06 dias, giro 7,89×, 9 itens Classe A em ruptura (< 7 d, sendo 3 sem pedido aberto e R$ 1,34 mi em risco em 30 d), 19 itens Classe C em excesso (> 120 d pela regra Pareto).
   - Caso de borda 2024: Faturamento R$ 29.099.203,08 (7.071 pedidos, margem 25,69%, atingimento 97,60%), com `CAC` e `Taxa de Conversão` retornando em branco sem erros.
-- A conferência visual interativa no Desktop (hover, clique com filtro cruzado e alternância da barra retrátil) permanece pendente de revisão manual no destino.
+- Teste interativo no Desktop feito em 01/12/2026 (hover, clique com filtro cruzado, barra retrátil); resultado e correções em [`HOMOLOGACAO_VISUAL.md`](../../HOMOLOGACAO_VISUAL.md), seção 3.
 
 ## Observações
 

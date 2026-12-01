@@ -44,7 +44,7 @@ Portfólio público de freelancer (GitHub `Lanryyy`, ainda **sem push**) com pro
 
 Todas as etapas de construção (0 a 19) estão concluídas e validadas localmente. Ficam apenas ações manuais/opcionais caso desejado:
 
-1. **Conferência visual interativa opcional no Power BI Desktop** (P2 e P4: testar hover, clique com filtro cruzado, barra retrátil e *Exibir como função* diretamente na interface; ver checklist e evidências já homologadas de Excel/PDF/PBIR/Vitrine em [`HOMOLOGACAO_VISUAL.md`](HOMOLOGACAO_VISUAL.md)).
+1. **Teste interativo no Desktop:** feito em 01/12/2026 nos projetos 2 e 4 (resultado e correções em [`HOMOLOGACAO_VISUAL.md`](HOMOLOGACAO_VISUAL.md), seção 3). Opcional: repetir o "Exibir como função" do RLS pela interface.
 2. **Publicação no GitHub:** ainda **sem push**; executar `git push` apenas quando houver solicitação explícita do usuário.
 
 ## 4. Ferramentas desta máquina
@@ -82,7 +82,7 @@ Ambos precisam terminar com zero ocorrências/falhas. Commits em português, um 
 
 ## 6. Lições já aprendidas (evitam retrabalho)
 
-- **DAX:** medida que usa `ALLSELECTED` (como a classe ABC) perde o filtro externo dentro de `FILTER`/iteradores; calcule a tabela classificada uma vez e conte a partir dela.
+- **DAX:** `Desc` e `Asc` são palavras reservadas; não use como nome de variável (`VAR Desc` quebra a medida inteira). Medida que usa `ALLSELECTED` (como a classe ABC) perde o filtro externo dentro de `FILTER`/iteradores; calcule a tabela classificada uma vez e conte a partir dela.
 - **Regra ABC:** item é A enquanto o acumulado *anterior* a ele é < 80%, B < 95%, C no restante.
 - **PBIR:** `syncGroup` vai dentro de `visual`; no Vega puro não existe `labelExpr` (use `encode.labels.update.text`).
 - **Excel por script:** arredondar somas (`ROUND`) antes de rankings; desempate `RANK + COUNTIF`; não usar `TEXT(x,"yyyy")` (falha em pt-BR); totais independentes das classes (evita referência circular); string de fórmula sem aspas fechadas faz o Excel recusar o arquivo; colunas espaçadoras estreitas mostram `#` se receberem valor.

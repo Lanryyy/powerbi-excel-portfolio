@@ -47,7 +47,7 @@ Não salve pelo Desktop sem revisar o diff, pois a serialização automática al
   - Função `Gestor por Centro de Custo`: usa `USERPRINCIPALNAME()` para restringir `dCentroCusto` aos centros vinculados ao gestor em `dAcessoRLS`.
   - Função `RH Central`: acesso corporativo completo a todos os 36 centros de custo.
   - Simulação DAX dos perfis sintéticos de gestor: **Gestor 01** (`281` ativos, `84` admissões, `67` desligamentos, `2,28%` turnover, Custo HE 2025 `R$ 306.144,57`, Folha `202512` `R$ 1.143.341,38`, `5` férias vencidas, `4` exames vencidos, `1.392` solicitações, `19` pendentes gestor, `5` pendentes RH); **Gestor 02** (`216` ativos, `74` admissões, `61` desligamentos, `2,67%` turnover, Custo HE 2025 `R$ 264.168,81`, Folha `202512` `R$ 999.683,27`, `0` férias vencidas, `5` exames vencidos, `1.036` solicitações, `16` pendentes gestor, `6` pendentes RH) — 100% idêntico ao `gabarito.json`.
-- A conferência visual interativa no Desktop (hover, clique cruzado, barra retrátil e *Exibir como função* no UI) é opcional no ambiente de destino.
+- Teste interativo no Desktop feito em 01/12/2026 (hover, clique com filtro cruzado, barra retrátil); resultado e correções em [`HOMOLOGACAO_VISUAL.md`](../../HOMOLOGACAO_VISUAL.md), seção 3.
 
 ## Relatório (3 páginas)
 

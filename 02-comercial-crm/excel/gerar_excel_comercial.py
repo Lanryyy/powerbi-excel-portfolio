@@ -1243,7 +1243,8 @@ def construir_aba_apoio(
     ws.write("N134", "11. Apuração Bruta de Estoque (200 itens)", f["apoio_sec"])
     headers_ap_e = [
         "ID Produto", "Produto", "Categoria", "Cobertura (dias)", "Saldo", "Giro",
-        "VMD", "Pedido Aberto", "Rank Menor Cobertura", "Rank Maior Cobertura"
+        "VMD", "Pedido Aberto", "Rank Menor Cobertura", "Rank Maior Cobertura",
+        "Chave Ruptura (A primeiro)", "Chave Excesso (C primeiro)"
     ]
     for c_idx, h in enumerate(headers_ap_e):
         ws.write(134, 13 + c_idx, h, f["apoio_th"])
@@ -1260,15 +1261,18 @@ def construir_aba_apoio(
         ws.write_formula(r_idx, 18, f"=INDEX(tEstoque[Giro Anual],MATCH(N{r_num},tEstoque[ID Produto],0))", f["tbl_num_dec2"])
         ws.write_formula(r_idx, 19, f"=INDEX(tEstoque[Venda Média Diária],MATCH(N{r_num},tEstoque[ID Produto],0))", f["tbl_num_dec2"])
         ws.write_formula(r_idx, 20, f"=INDEX(tEstoque[Pedido Compra Aberto],MATCH(N{r_num},tEstoque[ID Produto],0))", f["tbl_text_c"])
-        # Rank 1 = menor cobertura (ascendente)
-        ws.write_formula(r_idx, 21, f"=RANK(Q{r_num},$Q$136:$Q$335,1)+COUNTIF($Q$136:Q{r_num},Q{r_num})-1", f["tbl_int_c"])
-        # Rank 1 = maior cobertura (descendente)
-        ws.write_formula(r_idx, 22, f"=RANK(Q{r_num},$Q$136:$Q$335,0)+COUNTIF($Q$136:Q{r_num},Q{r_num})-1", f["tbl_int_c"])
+        # Chaves: classe A vem antes na lista de ruptura; classe C vem antes na de excesso
+        ws.write_formula(r_idx, 23, f'=IF(INDEX(tEstoque[Classe ABC],MATCH(N{r_num},tEstoque[ID Produto],0))="A",Q{r_num},100000+Q{r_num})', f["tbl_num_dec"])
+        ws.write_formula(r_idx, 24, f'=IF(INDEX(tEstoque[Classe ABC],MATCH(N{r_num},tEstoque[ID Produto],0))="C",Q{r_num},Q{r_num}-100000)', f["tbl_num_dec"])
+        # Rank 1 = menor cobertura entre os itens classe A
+        ws.write_formula(r_idx, 21, f"=RANK(X{r_num},$X$136:$X$335,1)+COUNTIF($X$136:X{r_num},X{r_num})-1", f["tbl_int_c"])
+        # Rank 1 = maior cobertura entre os itens classe C
+        ws.write_formula(r_idx, 22, f"=RANK(Y{r_num},$Y$136:$Y$335,0)+COUNTIF($Y$136:Y{r_num},Y{r_num})-1", f["tbl_int_c"])
 
     # -------------------------------------------------------------------------
     # BLOCO 12: Top 10 Menores Coberturas (Alertas de Ruptura) (Linhas 440..449)
     # -------------------------------------------------------------------------
-    ws.write("A438", "12. Top 10 Menores Coberturas (Alertas de Ruptura)", f["apoio_sec"])
+    ws.write("A438", "12. Top 10 Classe A com Menores Coberturas (Alertas de Ruptura)", f["apoio_sec"])
     headers_top_rup = ["Posição", "ID Produto", "Produto", "Categoria", "Cobertura (dias)", "Saldo", "VMD", "Pedido Aberto"]
     for c_idx, h in enumerate(headers_top_rup):
         ws.write(438, c_idx, h, f["apoio_th"])
@@ -1288,7 +1292,7 @@ def construir_aba_apoio(
     # -------------------------------------------------------------------------
     # BLOCO 13: Top 10 Maiores Coberturas (Alertas de Excesso) (Linhas 455..464)
     # -------------------------------------------------------------------------
-    ws.write("A453", "13. Top 10 Maiores Coberturas (Alertas de Excesso)", f["apoio_sec"])
+    ws.write("A453", "13. Top 10 Classe C com Maiores Coberturas (Alertas de Excesso)", f["apoio_sec"])
     headers_top_exc = ["Posição", "ID Produto", "Produto", "Categoria", "Cobertura (dias)", "Saldo", "Giro Anual"]
     for c_idx, h in enumerate(headers_top_exc):
         ws.write(453, c_idx, h, f["apoio_th"])
@@ -1747,7 +1751,7 @@ def construir_aba_estoque(
     # -------------------------------------------------------------------------
     # BLOCO 3: Tabelas de Alertas (Top 10 Rupturas e Top 10 Excessos) (Linhas 21..32)
     # -------------------------------------------------------------------------
-    ws.merge_range("A20:H20", "Top 10 Menores Coberturas — Risco Crítico de Ruptura (< pLimiteRuptura dias)", f["sec_header"])
+    ws.merge_range("A20:H20", "Top 10 Classe A com Menor Cobertura — Risco de Ruptura (< pLimiteRuptura dias)", f["sec_header"])
     headers_top_r = ["Posição", "ID Produto", "Produto", "Categoria", "Cobertura (dias)", "Saldo", "VMD", "Pedido Aberto"]
     for c_idx, h in enumerate(headers_top_r):
         ws.write(20, c_idx, h, f["sec_sub"])
@@ -1766,7 +1770,7 @@ def construir_aba_estoque(
 
     # Top 10 Excessos (Colunas J..P)
     ws.set_column(8, 8, 3)  # Coluna I espaçador
-    ws.merge_range("J20:P20", "Top 10 Maiores Coberturas — Excesso de Estoque (> pLimiteExcesso dias)", f["sec_header"])
+    ws.merge_range("J20:P20", "Top 10 Classe C com Maior Cobertura — Excesso de Estoque (> pLimiteExcesso dias)", f["sec_header"])
     headers_top_e = ["Posição", "ID Produto", "Produto", "Categoria", "Cobertura (dias)", "Saldo", "Giro Anual"]
     for c_idx, h in enumerate(headers_top_e):
         ws.write(20, 9 + c_idx, h, f["sec_sub"])
@@ -2393,7 +2397,7 @@ def construir_aba_dashboard(
 
     # Tabelas de Alertas de Estoque no Painel 8 (Cols L..Y, Rows 40..49)
     # Bloco Esquerdo de Alertas: Rupturas Críticas (Cols L..Q)
-    ws.merge_range("L40:Q40", "Ruptura Crítica: Top Produtos com Menor Cobertura", f["sec_sub"])
+    ws.merge_range("L40:Q40", "Ruptura: Classe A com Menor Cobertura", f["sec_sub"])
     ws.merge_range("L41:M41", "Produto", f["tbl_hdr"])
     ws.write(40, 13, "Cobertura", f["tbl_hdr"])
     ws.write(40, 14, "Saldo", f["tbl_hdr"])
@@ -2414,7 +2418,7 @@ def construir_aba_dashboard(
     ws.set_column(17, 17, 1.5)
 
     # Bloco Direito de Alertas: Excessos de Estoque (Cols S..Y)
-    ws.merge_range("S40:Y40", "Excesso de Estoque: Top Produtos com Maior Cobertura", f["sec_sub"])
+    ws.merge_range("S40:Y40", "Excesso: Classe C com Maior Cobertura", f["sec_sub"])
     ws.merge_range("S41:U41", "Produto", f["tbl_hdr"])
     ws.write(40, 21, "Categoria", f["tbl_hdr"])
     ws.write(40, 22, "Cobertura", f["tbl_hdr"])

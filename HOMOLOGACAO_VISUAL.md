@@ -22,7 +22,27 @@ Executada auditoria automatizada diretamente nos arquivos JSON do PBIR (`definit
 - **Projeto 2 (`ComercialCRM.Report`):** `2` páginas (`1920×1080`), `114` visuais (`18` HTML Content, `12` Deneb/Vega-Lite), `3` bookmarks (`suppressData: true` preservando slicers). Resultado: `0` visuais fora da tela, `0` sobreposições entre cards/gráficos (> 2 px), `0` erros de JSON/Vega-Lite e `0` alvos quebrados nos bookmarks.
 - **Projeto 4 (`PeopleAnalytics.Report`):** `3` páginas (`1920×1080`), `155` visuais (`24` HTML Content, `16` Deneb/Vega-Lite), `3` bookmarks (`suppressData: true` preservando slicers). Resultado: `0` visuais fora da tela, `0` sobreposições entre cards/gráficos (> 2 px), `0` erros de JSON/Vega-Lite e `0` alvos quebrados nos bookmarks.
 
-## 3. Limitação técnica de captura da GUI do Power BI Desktop
+## 3. Teste interativo no Power BI Desktop (01/12/2026)
+
+Os projetos 2 e 4 foram abertos no Power BI Desktop, atualizados e conferidos na própria janela (captura só da janela do Power BI; cliques só com ela em primeiro plano e o usuário ausente do teclado).
+
+| Teste | P2 Comercial | P4 Pessoas |
+|---|---|---|
+| Todas as medidas sem erro (`INFO.MEASURES`) | **Falhou e foi corrigido:** `Card Margem` usava `VAR Desc`, palavra reservada do DAX (card com "Há algo errado em um ou mais campos"). Renomeada para `DescontoPct`; 82/82 OK | 68/68 OK |
+| Páginas renderizadas com dados | 2/2; números iguais ao gabarito | 3/3; números iguais ao gabarito |
+| Hover (categoria inteira, demais a 35%, dica explicativa) | OK (Vendas por regional) | — |
+| Clique com Ctrl filtrando os outros visuais | OK (Sul: R$ 8,1 mi, 3 vendedores, funil 341 → 62) | OK (Campinas: 211 ativos, turnover 2,4%) |
+| Clique no vazio limpa a seleção | OK | — |
+| Barra recolhe (trilho + cabeçalho com chips) e reabre mantendo filtros | OK | OK |
+| RLS | — | Simulação DAX do filtro da função com `gestor01`, `gestor02` e RH Central: solicitações, pendências, admissões e custo de HE iguais ao gabarito. A impersonação por e-mail fictício não roda no Desktop local (exige identidade Windows); "Exibir como função" pela interface fica opcional |
+
+**Outras correções feitas no teste:**
+- **P2 Pareto:** rótulos das 8 primeiras barras se sobrepunham; agora aparecem na 1ª e a cada 5 barras (alinhados ao eixo), e o rótulo "80% do faturamento" foi para o meio do gráfico (antes colidia com os pontos do acumulado à direita).
+- **P2 Excel:** a lista "Ruptura crítica" ordenava todos os produtos pela menor cobertura e incluía um item classe C; agora lista só classe A (e o excesso, só classe C), igual ao Power BI.
+
+**Pontos de realismo dos dados sintéticos (sem erro de cálculo):** no P2 todas as regionais crescem exatamente 11,3% sobre 2024; no P2 o LTV/CAC é alto demais e não é destacado.
+
+## 4. Registro anterior: limitação de captura (30/11/2026)
 
 Durante esta execução automatizada, o runner de comandos executa sem acesso a janelas gráficas visíveis da sessão do usuário (`Get-Process PBIDesktop` reporta `MainWindowHandle = 0`), embora o motor local (`msmdsrv.exe`) abra normalmente para atualização completa e validação DAX/RLS via XMLA/ADOMD.
 

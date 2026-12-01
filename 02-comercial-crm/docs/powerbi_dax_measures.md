@@ -1425,11 +1425,11 @@ VAR MargemFmt =
 		"R$ " & FORMAT(MargemVal, "#,0")
 	)
 VAR ContextoTxt = "margem bruta " & MargemFmt
-VAR Desc = [Desconto %]
+VAR DescontoPct = [Desconto %]
 VAR AlertaHtml =
 	IF(
-		Desc > 0.08,
-		"<div class='kpi-alerta-texto kpi-aviso-neg'>! desconto elevado em " & FORMAT(Desc, "0.0%") & "</div>",
+		DescontoPct > 0.08,
+		"<div class='kpi-alerta-texto kpi-aviso-neg'>! desconto elevado em " & FORMAT(DescontoPct, "0.0%") & "</div>",
 		IF(
 			ISBLANK(VarPP),
 			"<div class='kpi-alerta-texto kpi-aviso-neutro'>■ sem base comparativa</div>",

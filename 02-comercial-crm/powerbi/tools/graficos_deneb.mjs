@@ -840,8 +840,9 @@ export function graficoPareto() {
         interactive: false,
         encode: {
           update: {
-            x: { value: 8 },
+            x: sinal('width * 0.5'),
             y: sinal("scale('yAcum', 0.8) - 6"),
+            align: { value: 'center' },
             text: { value: '80% do faturamento' },
             fill: sinal(lit(COR.atencao)),
             fontSize: { value: 12 },
@@ -891,7 +892,7 @@ export function graficoPareto() {
             x: sinal("scale('x', datum['ranking']) + bandwidth('x') / 2"),
             y: sinal("scale('y', 0) - (scale('y', 0) - scale('y', datum['Valor'])) * k - 6"),
             text: sinal(
-              "datum['ranking'] <= 8 && isValid(datum['Valor']) ? replace(format(datum['Valor'] / 1000000, '.1f'), '.', ',') : ''"
+              "(datum['ranking'] == 1 || datum['ranking'] % 5 == 0) && isValid(datum['Valor']) ? replace(format(datum['Valor'] / 1000000, '.1f'), '.', ',') : ''"
             ),
             align: { value: 'center' },
             baseline: { value: 'bottom' },
@@ -899,7 +900,7 @@ export function graficoPareto() {
             fontWeight: { value: 'bold' },
             fontFamily: { value: 'Segoe UI' },
             fill: { value: COR.texto },
-            opacity: sinal(`datum['ranking'] <= 8 && isValid(datum['Valor']) ? (k * ${esmaece('Produto')}) : 0`),
+            opacity: sinal(`(datum['ranking'] == 1 || datum['ranking'] % 5 == 0) && isValid(datum['Valor']) ? (k * ${esmaece('Produto')}) : 0`),
           },
         },
       },
