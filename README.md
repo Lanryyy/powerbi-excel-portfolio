@@ -8,6 +8,8 @@ Portfólio público de projetos demonstrativos em **Power BI (PBIP / TMDL / PBIR
   <img src="03-vitrine/video/promo_portfolio_reel.gif" alt="Vídeo promocional Henry Santos — Power BI, Excel e Design Executivo" width="840" />
 </p>
 
+<p align="center">Vídeo completo (20 s, Full HD): <a href="https://github.com/Lanryyy/powerbi-excel-portfolio/releases/download/v1.0.0/promo_portfolio_reel_pt.mp4">português</a> · <a href="https://github.com/Lanryyy/powerbi-excel-portfolio/releases/download/v1.0.0/promo_portfolio_reel_en.mp4">English</a> · <a href="https://github.com/Lanryyy/powerbi-excel-portfolio/releases/tag/v1.0.0">Release v1.0.0</a></p>
+
 ## Projetos do portfólio
 
 | Módulo | Empresa fictícia | Entregáveis e escopo | Documentação |
