@@ -16,6 +16,14 @@ Cada tema possui variantes em:
 - Resoluções: `-1280x720` (YouTube / miniaturas) e `-1920x1080` (Full HD / apresentações)
 - Formatos: `.png` e `.webp`
 
+## Variante para o Fiverr (1280×769)
+
+A pasta [`fiverr/`](fiverr/) tem as quatro capas em inglês no tamanho pedido pelo Fiverr (1280×769). Elas saem da versão 1920×1080, reduzida para 769 px de altura e recortada no centro:
+
+```bash
+ffmpeg -i capa-1-dashboards-en-1920x1080.png -vf "scale=1367:769:flags=lanczos,crop=1280:769" fiverr/capa-1-dashboards-en-1280x769.png
+```
+
 ## Como regerar
 
 ```powershell
